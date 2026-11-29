@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "Psicología Clínica · SAIMAP Psicología",
+  "cover_title": "Psicología<br>Clínica",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades sobre cómo se evalúa, se formula y se trata un problema psicológico: la profesión en España y su historia, entrevista e instrumentos, formulación de casos, alianza, medición del cambio, factores comunes y sesgos de la investigación, y los tratamientos con evidencia para la depresión, el trastorno bipolar, la ansiedad, la psicosis y las adicciones, con su prevención. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Grado · 3.º",
+    "16 unidades",
+    "Ampliación PIR"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Psicología Clínica · SAIMAP Psicología",
+  "pdf": "Psicologia-Clinica_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#7A5BA8",
+      "#2D5A7B",
+      "#5FA47A",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-disciplina.md",
+    "02a-evaluacion.md",
+    "02b-evaluacion.md",
+    "03-animo.md",
+    "04-ansiedad.md",
+    "05-psicosis.md",
+    "06-sustancias.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-disciplina.md",
+    "02a-evaluacion.md",
+    "02b-evaluacion.md",
+    "03-animo.md",
+    "04-ansiedad.md",
+    "05-psicosis.md",
+    "06-sustancias.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

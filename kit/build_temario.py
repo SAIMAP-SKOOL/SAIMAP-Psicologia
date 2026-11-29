@@ -151,6 +151,7 @@ strong { font-weight: 700; }
 p.fig.small img { width: 78%; }
 p.fig.m img { width: 62%; }
 p.fig.s img { width: 46%; }
+p.fig.xs img { width: 30%; }
 figure { margin: 4mm 0 5mm; break-inside: avoid; }
 figure p.fig { margin: 0 0 1.5mm; }
 p.cap { font-size: 8pt; color: #6b767d; line-height: 1.35; text-align: center; margin: 0 6mm; }
