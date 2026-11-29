@@ -39,7 +39,7 @@ window.SP_CATALOG = {
     { id: 'psicopatologia', t: 'Psicopatología', area: 'clin', estado: 'ok', color: 1, hue: 70 },
     { id: 'intervencion', t: 'Intervención y Tratamientos Psicológicos', area: 'clin', estado: 'soon' },
     { id: 'metodos', t: 'Métodos y Diseños de Investigación', area: 'met', estado: 'soon' },
-    { id: 'clinica', t: 'Psicología Clínica', area: 'clin', estado: 'soon' },
+    { id: 'clinica', t: 'Psicología Clínica', area: 'clin', estado: 'ok', color: 2, hue: 205 },
     { id: 'salud', t: 'Psicología de la Salud', area: 'clin', estado: 'soon' },
     { id: 'pensamiento', t: 'Psicología del Pensamiento', area: 'basicos', estado: 'ok', color: 5, hue: 52 },
     { id: 'trabajo', t: 'Psicología del Trabajo y las Organizaciones', area: 'apl', estado: 'soon' },
