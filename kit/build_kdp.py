@@ -65,6 +65,7 @@ body { font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: 
 .panel { position: absolute; top: 0; height: 100%; }
 .front img { position: absolute; display: block; }
 .back .in { position: absolute; display: flex; flex-direction: column; }
+.back .in > * { flex-shrink: 0; }
 .flag { display: flex; width: 48mm; height: 4mm; margin-bottom: 9mm; } .flag i { flex: 1; }
 .serie { font-size: 10pt; font-weight: 700; letter-spacing: 1.6pt; text-transform: uppercase; color: A; }
 .vol { display: inline-block; margin-top: 3mm; font-size: 10pt; font-weight: 700; color: #fff; background: P; padding: 1.3mm 3mm; border-radius: 1.6mm; align-self: flex-start; }
@@ -177,6 +178,19 @@ with sync_playwright() as pw:
                 name = f'{base}-cubierta-dura'
             pg = br.new_page()
             pg.set_content(html, wait_until='load')
+            # Si el texto de la contraportada no cabe, invade la zona del código de barras: se reduce hasta que quepa.
+            k, over, bh = pg.evaluate('''() => {
+              const inn = document.querySelector('.back .in'), bc = inn.querySelector('.barcode');
+              const els = [...inn.querySelectorAll('h1,.blurb,ul.inc,ol.col,h2')];
+              const base = els.map(e => parseFloat(getComputedStyle(e).fontSize));
+              const over = () => inn.scrollHeight > inn.clientHeight + 0.5 ||
+                bc.getBoundingClientRect().bottom > inn.getBoundingClientRect().bottom + 0.5 || bc.offsetHeight < 1.3 * 96 - 1;
+              let k = 1;
+              while (over() && k > 0.7) { k -= 0.02; els.forEach((e, i) => e.style.fontSize = base[i] * k + 'px'); }
+              return [k, over(), bc.offsetHeight / 96];
+            }''')
+            if over: sys.exit(f'{bid} {tapa}: la contraportada no cabe ni reduciendo el texto al 70 %')
+            if k < 1: print(f'  {bid} {tapa}: texto de contraportada al {k:.0%} para dejar libre el código de barras')
             cover = os.path.join(OUT, f'{name}.pdf')
             pg.pdf(path=cover, width=f'{W}in', height=f'{Hh}in', print_background=True)
             cr = PdfReader(cover); cw = PdfWriter(); p0 = cr.pages[0]     # tamaño exacto (Chromium redondea a píxeles)
