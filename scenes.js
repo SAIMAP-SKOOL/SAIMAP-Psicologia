@@ -2198,6 +2198,91 @@
   };
 
 
+  const IT = {
+    // 1 · Qué es la psicoterapia: dos sillas enfrentadas y llama de un ritual
+    1: () => { let s = `<rect width="400" height="600" fill="#F3EFE8"/>`;
+      s += `<g opacity=".5"><rect x="200" y="160" width="64" height="64" rx="12" fill="#2D5A7B"/><rect x="200" y="215" width="10" height="56" fill="#2D5A7B"/><rect x="254" y="215" width="10" height="56" fill="#2D5A7B"/><rect x="316" y="160" width="64" height="64" rx="12" fill="#C8553D"/><rect x="316" y="215" width="10" height="56" fill="#C8553D"/><rect x="370" y="215" width="10" height="56" fill="#C8553D"/></g>`;
+      s += `<g opacity=".5"><path d="M290 140C270 110 300 95 290 66C320 90 318 120 290 140Z" fill="#E0A83A"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 475)"><rect x="-18" y="-10" width="36" height="70" rx="6" fill="#7A5BA8"/><path d="M0 -14C-16 -34 6 -46 0 -68C22 -48 18 -28 0 -14Z" fill="#E0A83A"/></g>`;
+      return { tint: '#F3EFE8', road: 'ink', svg: svg(s) }; },
+    // 2 · Escuelas y olas: tres olas y línea de tiempo
+    2: () => { let s = `<rect width="400" height="600" fill="#EEF4F6"/>`;
+      s += sine(190, 110, 200, 18, 2, '#2D5A7B', 8, .5) + sine(190, 170, 200, 18, 2, '#5FA47A', 8, .5) + sine(190, 230, 200, 18, 2, '#7A5BA8', 8, .5);
+      s += `<g opacity=".5" transform="translate(30 480)"><path d="M0 0H160" stroke="#26323A" stroke-width="5"/>${[0, 50, 100, 150].map((x, i) => `<circle cx="${x}" cy="0" r="11" fill="${['#2D5A7B', '#5FA47A', '#7A5BA8', '#E0A83A'][i]}"/>`).join('')}</g>`;
+      return { tint: '#EEF4F6', road: 'wave', svg: svg(s) }; },
+    // 3 · Proceso y alianza: dos personas y un puente
+    3: () => { let s = `<rect width="400" height="600" fill="#F1F5F1"/>`;
+      s += pers(230, 200, 2.2, '#2D5A7B', .5) + pers(350, 200, 2.2, '#5FA47A', .5);
+      s += `<path d="M250 250Q290 200 330 250" stroke="#E0A83A" stroke-width="10" fill="none" opacity=".55"/>`;
+      s += `<g opacity=".45" transform="translate(90 480)"><path d="M-70 30H70" stroke="#26323A" stroke-width="6"/>${[-55, -20, 15, 50].map((x, i) => `<rect x="${x - 12}" y="${30 - (i + 1) * 18}" width="24" height="${(i + 1) * 18}" rx="4" fill="${['#C8553D', '#E0A83A', '#5FA47A', '#2D5A7B'][i]}"/>`).join('')}</g>`;
+      return { tint: '#F1F5F1', road: 'rope', svg: svg(s) }; },
+    // 4 · Habilidades del terapeuta: escucha (oreja) y bocadillos
+    4: () => { let s = `<rect width="400" height="600" fill="#F5F0F5"/>`;
+      s += bubble(190, 80, 160, 56, '#7A5BA8', .5) + bubble(230, 160, 140, 52, '#2D5A7B', .45, 'r');
+      s += `<g opacity=".45" transform="translate(95 470)"><path d="M10 -60C-40 -60 -50 -10 -30 20C-18 38 -22 58 0 60C20 62 26 44 30 30C36 10 54 0 54 -24C54 -46 36 -60 10 -60Z" fill="none" stroke="#C8553D" stroke-width="9"/><path d="M8 -36C-10 -36 -14 -14 0 -4" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+      return { tint: '#F5F0F5', road: 'talk', svg: svg(s) }; },
+    // 5 · Modelo transteórico: espiral ascendente y escalones
+    5: () => { let s = `<rect width="400" height="600" fill="#F4F2EA"/>`;
+      let d = ''; for (let i = 0; i <= 120; i++) { const t = i / 120 * Math.PI * 5, r = 20 + i * .7; d += (i ? 'L' : 'M') + f(290 + Math.cos(t) * r) + ' ' + f(250 - i * 1.3 + Math.sin(t) * r * .35); }
+      s += `<path d="${d}" stroke="#2D5A7B" stroke-width="7" fill="none" opacity=".5" stroke-linecap="round"/>`;
+      s += bars(30, 530, [30, 60, 90, 120, 150], 26, 6, ['#C8553D', '#E0A83A', '#7A5BA8', '#5FA47A', '#2D5A7B'], .5);
+      return { tint: '#F4F2EA', road: 'trail', svg: svg(s) }; },
+    // 6 · Entrevista motivacional: brújula y bocadillo
+    6: () => { let s = `<rect width="400" height="600" fill="#EEF3F0"/>`;
+      s += `<g opacity=".5" transform="translate(290 170)"><circle r="78" fill="none" stroke="#2D5A7B" stroke-width="9"/><path d="M0 -60L16 0L0 60L-16 0Z" fill="#C8553D"/><path d="M0 0L16 0L0 60L-16 0Z" fill="#26323A"/><circle r="8" fill="#F5EFE4"/></g>`;
+      s += bubble(30, 440, 140, 60, '#5FA47A', .5);
+      return { tint: '#EEF3F0', road: 'talk', svg: svg(s) }; },
+    // 7 · Psicodinámica: diván e iceberg
+    7: () => { let s = `<rect width="400" height="600" fill="#F5EFE6"/>`;
+      s += `<g opacity=".5"><path d="M190 230H380V260H190Z" fill="#7A5BA8"/><path d="M190 230C190 190 210 175 240 180L250 230Z" fill="#7A5BA8"/><rect x="200" y="258" width="12" height="26" fill="#26323A"/><rect x="360" y="258" width="12" height="26" fill="#26323A"/><rect x="270" y="205" width="90" height="25" rx="10" fill="#C8553D"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><path d="M-70 -10H70" stroke="#2D5A7B" stroke-width="4"/><path d="M-20 -10L0 -50L20 -10Z" fill="#fff" stroke="#2D5A7B" stroke-width="5"/><path d="M-50 -10L-30 60H30L55 -10Z" fill="#2D5A7B"/></g>`;
+      return { tint: '#F5EFE6', road: 'ink', svg: svg(s) }; },
+    // 8 · Conducta: escalera de exposición y fichas
+    8: () => { let s = paper('#F1F4F8', '#DFE6EE', 30);
+      s += `<g opacity=".5">${[0, 1, 2, 3, 4].map(i => `<rect x="${200 + i * 36}" y="${250 - i * 34}" width="36" height="${34 + i * 34}" fill="${['#5FA47A', '#5FA47A', '#E0A83A', '#E0A83A', '#C8553D'][i]}"/>`).join('')}</g>`;
+      s += `<g opacity=".45" transform="translate(90 475)">${[-50, -10, 30].map((x, i) => `<circle cx="${x}" cy="${i % 2 ? -12 : 10}" r="22" fill="${['#E0A83A', '#2D5A7B', '#5FA47A'][i]}"/><circle cx="${x}" cy="${i % 2 ? -12 : 10}" r="12" fill="none" stroke="#fff" stroke-width="4"/>`).join('')}</g>`;
+      return { tint: '#F1F4F8', road: 'pegs', svg: svg(s) }; },
+    // 9 · Humanistas y existenciales: flor que crece y silla vacía
+    9: () => { let s = `<rect width="400" height="600" fill="#F4F6EE"/>`;
+      s += `<g opacity=".5" transform="translate(290 170)"><path d="M0 110V0" stroke="#5FA47A" stroke-width="8"/><path d="M0 60C-30 50 -40 30 -36 20C-14 22 0 40 0 60Z" fill="#5FA47A"/>${[0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-28" rx="16" ry="30" fill="#E0A83A" transform="rotate(${a})"/>`).join('')}<circle r="16" fill="#C8553D"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><rect x="-36" y="-70" width="72" height="70" rx="10" fill="none" stroke="#7A5BA8" stroke-width="8"/><rect x="-44" y="-4" width="88" height="20" rx="6" fill="#7A5BA8"/><path d="M-36 16V60M36 16V60" stroke="#7A5BA8" stroke-width="8"/></g>`;
+      return { tint: '#F4F6EE', road: 'vine', svg: svg(s) }; },
+    // 10 · Cognitivas: cadena ABC y nube de pensamiento
+    10: () => { let s = `<rect width="400" height="600" fill="#EEF2F6"/>`;
+      s += `<g opacity=".5">${['A', 'B', 'C'].map((l, i) => `<circle cx="${220 + i * 70}" cy="150" r="30" fill="${['#2D5A7B', '#C8553D', '#7A5BA8'][i]}"/><text x="${220 + i * 70}" y="162" font-family="sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#fff">${l}</text>`).join('')}<path d="M252 150H258M322 150H328" stroke="#26323A" stroke-width="6"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><circle cx="-30" cy="0" r="30" fill="#5FA47A"/><circle cx="10" cy="-18" r="36" fill="#5FA47A"/><circle cx="44" cy="4" r="28" fill="#5FA47A"/><rect x="-40" y="0" width="90" height="30" fill="#5FA47A"/><circle cx="-30" cy="58" r="10" fill="#5FA47A"/><circle cx="-44" cy="82" r="6" fill="#5FA47A"/></g>`;
+      return { tint: '#EEF2F6', road: 'chain', svg: svg(s) }; },
+    // 11 · Sistémicas: genograma y círculos conectados
+    11: () => { let s = `<rect width="400" height="600" fill="#F6F1EB"/>`;
+      s += `<g opacity=".5" stroke="#26323A" stroke-width="5"><path d="M240 110H340M290 110V170M240 170H340M240 170V200M340 170V200"/></g><g opacity=".5"><rect x="214" y="84" width="52" height="52" fill="#2D5A7B"/><circle cx="340" cy="110" r="27" fill="#C8553D"/><rect x="216" y="200" width="48" height="48" fill="#5FA47A"/><circle cx="340" cy="224" r="24" fill="#E0A83A"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)">${[[0, -40], [-40, 30], [40, 30]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="24" fill="${['#7A5BA8', '#2D5A7B', '#C8553D'][i]}"/>`).join('')}<path d="M0 -16L-30 12M0 -16L30 12M-16 30H16" stroke="#26323A" stroke-width="5"/></g>`;
+      return { tint: '#F6F1EB', road: 'chain', svg: svg(s) }; },
+    // 12 · ACT y DBT: hexágono y balanza dialéctica
+    12: () => { let s = `<rect width="400" height="600" fill="#F2F0F7"/>`;
+      s += `<g opacity=".5" transform="translate(290 165)">${[0, 1, 2, 3, 4, 5].map(i => { const a = Math.PI / 3 * i - Math.PI / 2; return `<circle cx="${f(Math.cos(a) * 80)}" cy="${f(Math.sin(a) * 80)}" r="22" fill="${['#2D5A7B', '#5FA47A', '#E0A83A', '#7A5BA8', '#C8553D', '#26323A'][i]}"/>`; }).join('')}<circle r="30" fill="none" stroke="#26323A" stroke-width="6"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><path d="M0 -60V50M-40 50H40" stroke="#26323A" stroke-width="7"/><path d="M-70 -50H70" stroke="#26323A" stroke-width="6"/><path d="M-70 -50L-90 0H-50Z" fill="#5FA47A"/><path d="M70 -50L50 0H90Z" fill="#C8553D"/></g>`;
+      return { tint: '#F2F0F7', road: 'beam', svg: svg(s) }; },
+    // 13 · Mindfulness y compasión: círculos concéntricos y corazón
+    13: () => { let s = `<rect width="400" height="600" fill="#EFF5F3"/>`;
+      s += `<g opacity=".5" fill="none" stroke="#5FA47A" stroke-width="7">${[24, 48, 72, 96].map(r => `<circle cx="290" cy="170" r="${r}"/>`).join('')}</g><circle cx="290" cy="170" r="10" fill="#2D5A7B" opacity=".55"/>`;
+      s += heart(95, 470, 3.6, '#C8553D', .45);
+      return { tint: '#EFF5F3', road: 'water', svg: svg(s) }; },
+    // 14 · Tecnología e integración: móvil y casco de realidad virtual
+    14: () => { let s = paper('#F0F3F7', '#E0E6EE', 34);
+      s += `<g opacity=".5"><rect x="240" y="80" width="110" height="190" rx="18" fill="#26323A"/><rect x="252" y="100" width="86" height="140" rx="6" fill="#EEF3F6"/>${[0, 1, 2].map(i => `<rect x="262" y="${114 + i * 40}" width="66" height="28" rx="6" fill="${['#2D5A7B', '#5FA47A', '#E0A83A'][i]}"/>`).join('')}</g>`;
+      s += `<g opacity=".45" transform="translate(95 475)"><rect x="-70" y="-30" width="140" height="62" rx="24" fill="#7A5BA8"/><circle cx="-30" cy="0" r="16" fill="#EEF3F6"/><circle cx="30" cy="0" r="16" fill="#EEF3F6"/><path d="M-70 -6C-92 -6 -92 10 -70 10M70 -6C92 -6 92 10 70 10" stroke="#7A5BA8" stroke-width="8" fill="none"/></g>`;
+      return { tint: '#F0F3F7', road: 'grid', svg: svg(s) }; },
+    // 15 · Evidencia: pirámide y lupa
+    15: () => { let s = `<rect width="400" height="600" fill="#F4F2EC"/>`;
+      s += `<g opacity=".5">${[0, 1, 2, 3].map(i => `<rect x="${290 - (50 + i * 42) / 2}" y="${80 + i * 45}" width="${50 + i * 42}" height="40" fill="${['#2D5A7B', '#5FA47A', '#E0A83A', '#C8553D'][i]}"/>`).join('')}</g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><circle cx="-10" cy="-10" r="40" fill="none" stroke="#26323A" stroke-width="10"/><path d="M20 20L60 60" stroke="#26323A" stroke-width="14" stroke-linecap="round"/></g>`;
+      return { tint: '#F4F2EC', road: 'ruler', svg: svg(s) }; },
+    // 16 · Sesgos y daños: gráfico de embudo y señal de precaución
+    16: () => { let s = `<rect width="400" height="600" fill="#F5EFEF"/>`;
+      s += `<g opacity=".5"><path d="M290 80L200 270M290 80L380 270" stroke="#26323A" stroke-width="5" stroke-dasharray="10 8"/>${[[290, 110], [275, 150], [305, 160], [260, 200], [300, 215], [320, 230], [330, 250], [345, 255]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="#2D5A7B"/>`).join('')}${[[240, 240], [255, 255]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="#C8553D" stroke-width="4"/>`).join('')}</g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><path d="M0 -64L64 50H-64Z" fill="#E0A83A"/><rect x="-7" y="-26" width="14" height="44" rx="5" fill="#26323A"/><circle cx="0" cy="32" r="8" fill="#26323A"/></g>`;
+      return { tint: '#F5EFEF', road: 'dots', svg: svg(s) }; }
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2221,5 +2306,6 @@
     'penitenciaria': n => cache['j' + n] || (cache['j' + n] = PN[n] ? PN[n]() : null),
     'desarrollo-adulto': n => cache['ad' + n] || (cache['ad' + n] = DA[n] ? DA[n]() : null),
     'estadistica-2': n => cache['e2-' + n] || (cache['e2-' + n] = E2[n] ? E2[n]() : null),
-    'clinica': n => cache['cl' + n] || (cache['cl' + n] = CL[n] ? CL[n]() : null) };
+    'clinica': n => cache['cl' + n] || (cache['cl' + n] = CL[n] ? CL[n]() : null),
+    'intervencion': n => cache['it' + n] || (cache['it' + n] = IT[n] ? IT[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
