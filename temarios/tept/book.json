@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "title": "Trastorno de Estrés Postraumático · SAIMAP Psicología",
+  "cover_title": "Trastorno de<br>Estrés<br>Postraumático",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades para entender y tratar el trauma psicológico: historia del diagnóstico, estrés y trauma, síntomas y trastornos relacionados, epidemiología con datos de España (11-M, DANA), mecanismos biológicos y psicológicos, riesgo y resiliencia, DSM-5-TR frente a CIE-11 y TEPT complejo, diagnóstico diferencial, infancia, evaluación y tratamientos con apoyo empírico. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Curso independiente",
+    "16 unidades",
+    "Ampliación PIR"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Trastorno de Estrés Postraumático · SAIMAP Psicología",
+  "pdf": "Trastorno-de-Estres-Postraumatico_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#7A5BA8",
+      "#2D5A7B",
+      "#5FA47A",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-bases.md",
+    "02-clinica.md",
+    "03-mecanismos.md",
+    "04-diagnostico.md",
+    "05-infancia-evaluacion.md",
+    "06-tratamiento.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-bases.md",
+    "02-clinica.md",
+    "03-mecanismos.md",
+    "04-diagnostico.md",
+    "05-infancia-evaluacion.md",
+    "06-tratamiento.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

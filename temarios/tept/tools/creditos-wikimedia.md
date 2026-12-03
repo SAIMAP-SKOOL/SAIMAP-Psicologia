@@ -1,0 +1,13 @@
+# Créditos de Wikimedia Commons · Trastorno de Estrés Postraumático
+
+| Archivo local | Autoría | Licencia | Título en Commons | URL | Cambios |
+| --- | --- | --- | --- | --- | --- |
+| wm-charcot.jpg | André Brouillet (1887) | Dominio público | Une leçon clinique à la Salpêtrière.jpg | https://commons.wikimedia.org/wiki/File:Une_le%C3%A7on_clinique_%C3%A0_la_Salp%C3%AAtri%C3%A8re.jpg | Miniatura (reutilizada del temario de Intervención) |
+| wm-shellshock.jpg | Wellcome Collection (fotografía de 1916, King George V Military Hospital) | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) | Chronic movements due to shell shock. Wellcome L0025839.jpg | https://commons.wikimedia.org/wiki/File:Chronic_movements_due_to_shell_shock._Wellcome_L0025839.jpg | Miniatura de 1.280 px |
+| wm-vietnam.jpg | Carol M. Highsmith (Library of Congress) | Dominio público | Memorial Day, Vietnam Memorial, Washington, D.C LCCN2010630875.tif | https://commons.wikimedia.org/wiki/File:Memorial_Day,_Vietnam_Memorial,_Washington,_D.C_LCCN2010630875.tif | Miniatura de 1.280 px convertida a JPG |
+| wm-cannon.jpg | Bachrach (1934), Wellcome Collection | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) | Walter Bradford Cannon 1934.jpg | https://commons.wikimedia.org/wiki/File:Walter_Bradford_Cannon_1934.jpg | Miniatura de 1.280 px |
+| wm-selye.jpg | Chris Lund (Library and Archives Canada) | Dominio público | Dr. Hans Selye 1956.jpg | https://commons.wikimedia.org/wiki/File:Dr._Hans_Selye_1956.jpg | Sin cambios (reutilizada de Personalidad II) |
+| wm-atocha.jpg | Emilio J. Rodríguez Posada | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | Monumento 11M Atocha 01.jpg | https://commons.wikimedia.org/wiki/File:Monumento_11M_Atocha_01.jpg | Miniatura de 1.280 px |
+| wm-limbico.png | BruceBlaus (Blausen.com staff, 2014) | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) | Blausen 0614 LimbicSystem.png | https://commons.wikimedia.org/wiki/File:Blausen_0614_LimbicSystem.png | Miniatura (reutilizada de Psicología Fisiológica) |
+| wm-amigdala-rm.png | Amber Rieder, Jenna Traynor y Geoffrey B. Hall | CC0 (https://creativecommons.org/publicdomain/zero/1.0/) | MRI Location Amygdala up.png | https://commons.wikimedia.org/wiki/File:MRI_Location_Amygdala_up.png | Ninguna (reutilizada de Psicología Fisiológica) |
+| wm-hipocampo.jpg | Amber Rieder y Jenna Traynor | CC0 (https://creativecommons.org/publicdomain/zero/1.0/) | MRI Location Hippocampus up..png | https://commons.wikimedia.org/wiki/File:MRI_Location_Hippocampus_up..png | Convertida a JPG (reutilizada de Desarrollo Adulto) |
