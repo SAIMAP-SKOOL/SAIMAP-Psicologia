@@ -2369,6 +2369,90 @@
       s += `<g opacity=".45" transform="translate(95 475) rotate(-30)"><rect x="-70" y="-24" width="140" height="48" rx="24" fill="#7A5BA8"/><path d="M0 -24H46A24 24 0 0 1 46 24H0Z" fill="#fff"/><rect x="-70" y="-24" width="140" height="48" rx="24" fill="none" stroke="#7A5BA8" stroke-width="5"/></g>`;
       return { tint: '#F4F2EC', road: 'water', svg: svg(s) }; }
   };
+  // ---------- escenarios de Psicología de la Salud ----------
+  const SA = {
+    // 1 · Salud y enfermedad: columna griega y círculos biopsicosociales
+    1: () => { let s = `<rect width="400" height="600" fill="#EEF4F1"/>`;
+      s += `<g opacity=".45"><circle cx="270" cy="150" r="58" fill="#2D5A7B"/><circle cx="330" cy="150" r="58" fill="#5FA47A"/><circle cx="300" cy="200" r="58" fill="#E0A83A"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)" fill="#C8553D"><rect x="-50" y="-90" width="100" height="16" rx="4"/><rect x="-34" y="-74" width="68" height="130"/><rect x="-50" y="56" width="100" height="16" rx="4"/></g><g opacity=".5" transform="translate(95 470)" stroke="#EEF4F1" stroke-width="5"><path d="M-18 -70V52M0 -70V52M18 -70V52"/></g>`;
+      return { tint: '#EEF4F1', road: 'ink', svg: svg(s) }; },
+    // 2 · Disciplina y profesión: credencial y equipo de salud
+    2: () => { let s = `<rect width="400" height="600" fill="#F1F2F8"/>`;
+      s += pers(250, 190, 1.8, '#2D5A7B', .5) + pers(320, 200, 1.8, '#7A5BA8', .5) + pers(285, 150, 1.5, '#5FA47A', .45);
+      s += `<g opacity=".45" transform="translate(95 470)"><rect x="-60" y="-40" width="120" height="80" rx="10" fill="#fff" stroke="#26323A" stroke-width="6"/><path d="M-36 -10h20M-26 -20v20" stroke="#C8553D" stroke-width="7" stroke-linecap="round"/><path d="M4 -14H44M4 4H38M-44 24H44" stroke="#26323A" stroke-width="6" stroke-linecap="round"/></g>`;
+      return { tint: '#F1F2F8', road: 'dots', svg: svg(s) }; },
+    // 3 · Prevención: escudo y cruz sanitaria
+    3: () => { let s = `<rect width="400" height="600" fill="#ECF4EE"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)"><path d="M0 -90L70 -64V0C70 46 36 76 0 92C-36 76 -70 46 -70 0V-64Z" fill="#5FA47A"/><path d="M-10 -40h20v28h28v20h-28v28h-20v-28h-28v-20h28z" fill="#fff" opacity=".9"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)">${[0, 1, 2, 3].map(i => `<rect x="${-60 + i * 32}" y="${30 - i * 26}" width="26" height="${30 + i * 26}" rx="4" fill="${['#2D5A7B', '#5FA47A', '#E0A83A', '#C8553D'][i]}"/>`).join('')}</g>`;
+      return { tint: '#ECF4EE', road: 'ruler', svg: svg(s) }; },
+    // 4 · Creencias y actitudes: persona pensativa con balanza de pros y contras
+    4: () => { let s = `<rect width="400" height="600" fill="#F4F1EA"/>`;
+      s += pers(330, 230, 2, '#2D5A7B', .45) + bubble(200, 70, 130, 56, '#E0A83A', .5, 'r');
+      s += `<g opacity=".5" transform="translate(95 470)" stroke="#26323A" stroke-width="5" fill="none" stroke-linecap="round"><path d="M0 -70V50M-50 50H50M-70 -50H70"/><path d="M-70 -50l-18 40h36zM70 -50l-18 30h36z" fill="#C8553D" stroke="none"/><path d="M70 -50l-18 30h36z" fill="#5FA47A" stroke="none"/></g>`;
+      return { tint: '#F4F1EA', road: 'talk', svg: svg(s) }; },
+    // 5 · Etapas de cambio: escalera ascendente y bandera de meta
+    5: () => { let s = `<rect width="400" height="600" fill="#EEF0F7"/>`;
+      s += `<g opacity=".5">${[0, 1, 2, 3, 4].map(i => `<rect x="${190 + i * 38}" y="${250 - i * 36}" width="38" height="${36 + i * 36}" fill="${['#C8553D', '#E0A83A', '#5FA47A', '#2D5A7B', '#7A5BA8'][i]}"/>`).join('')}<path d="M368 70V106" stroke="#26323A" stroke-width="4"/><path d="M368 70l26 9-26 9z" fill="#C8553D"/></g>`;
+      s += `<g opacity=".45" transform="translate(95 470)"><path d="M-60 30C-40 -50 40 -50 60 0C70 30 20 50 0 20" stroke="#2D5A7B" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M0 20l-4-18 16 8z" fill="#2D5A7B"/></g>`;
+      return { tint: '#EEF0F7', road: 'crumbs', svg: svg(s) }; },
+    // 6 · Promoción: megáfono y comunidad
+    6: () => { const r = rng(61); let s = `<rect width="400" height="600" fill="#F5F0E8"/>`;
+      s += `<g opacity=".5" transform="translate(300 150) rotate(-15)"><path d="M-60 -18L30 -60V60L-60 18Z" fill="#C8553D"/><rect x="-80" y="-20" width="24" height="40" rx="6" fill="#26323A"/><path d="M50 -40q24 40 0 80M66 -56q36 56 0 112" stroke="#E0A83A" stroke-width="6" fill="none" stroke-linecap="round"/></g>`;
+      s += crowd(r, 7, 30, 430, 150, 70, ['#2D5A7B', '#5FA47A', '#7A5BA8', '#E0A83A'], 1.1, .45);
+      return { tint: '#F5F0E8', road: 'street', svg: svg(s) }; },
+    // 7 · Estrés: rayo y reloj de arena
+    7: () => { let s = `<rect width="400" height="600" fill="#F7EFEA"/>`;
+      s += `<g opacity=".5"><path d="M300 60L240 180H290L260 280L350 140H300L330 60Z" fill="#E0A83A"/></g>`;
+      s += `<g opacity=".5" transform="translate(95 470)"><path d="M-40 -70H40M-40 70H40" stroke="#26323A" stroke-width="7" stroke-linecap="round"/><path d="M-32 -66C-32 -20 32 -20 32 -66ZM-32 66C-32 20 32 20 32 66Z" fill="#C8553D"/><path d="M-32 -66C-32 -10 -4 -6 -4 0C-4 6 -32 10 -32 66M32 -66C32 -10 4 -6 4 0C4 6 32 10 32 66" stroke="#26323A" stroke-width="5" fill="none"/></g>`;
+      return { tint: '#F7EFEA', road: 'ecg', svg: svg(s) }; },
+    // 8 · Mecanismos biológicos: glándula suprarrenal estilizada y células inmunitarias
+    8: () => { const r = rng(81); let s = `<rect width="400" height="600" fill="#F3EEF5"/>`;
+      s += `<g opacity=".5" transform="translate(300 170)"><ellipse cx="0" cy="30" rx="44" ry="70" fill="#C8553D"/><path d="M-50 -30Q0 -100 50 -30Q0 -50 -50 -30Z" fill="#E0A83A"/></g>`;
+      s += `<g opacity=".5">${[[70, 450, 30], [130, 500, 22], [80, 530, 16]].map(([x, y, rr]) => `<circle cx="${x}" cy="${y}" r="${rr}" fill="#7A5BA8"/>${Array.from({ length: 8 }, (_, i) => { const a = i / 8 * Math.PI * 2; return `<path d="M${f(x + Math.cos(a) * rr)} ${f(y + Math.sin(a) * rr)}l${f(Math.cos(a) * 9)} ${f(Math.sin(a) * 9)}" stroke="#7A5BA8" stroke-width="4" stroke-linecap="round"/>`; }).join('')}`).join('')}</g>`;
+      s += dots(r, 14, '#5FA47A', 3, 7, .3);
+      return { tint: '#F3EEF5', road: 'vessel', svg: svg(s) }; },
+    // 9 · Personalidad y apoyo: corazones y personas que se sostienen
+    9: () => { let s = `<rect width="400" height="600" fill="#F7EEEF"/>`;
+      s += pers(260, 230, 1.9, '#2D5A7B', .5) + pers(330, 230, 1.9, '#5FA47A', .5) + `<path d="M276 200Q295 186 314 200" stroke="#26323A" stroke-width="6" fill="none" opacity=".45"/>` + heart(295, 110, 3, '#C8553D', .5);
+      s += heart(70, 470, 2.2, '#E0A83A', .45) + heart(130, 500, 1.6, '#7A5BA8', .45) + face(90, 540, 22, 'joy', '#2D5A7B', .45);
+      return { tint: '#F7EEEF', road: 'rope', svg: svg(s) }; },
+    // 10 · Afrontamiento y relajación: hojas y ondas de respiración
+    10: () => { let s = `<rect width="400" height="600" fill="#EAF4F2"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)"><circle r="70" fill="none" stroke="#5FA47A" stroke-width="8"/><circle r="46" fill="none" stroke="#5FA47A" stroke-width="6" opacity=".8"/><circle r="22" fill="#5FA47A"/></g>`;
+      s += sine(20, 470, 160, 22, 2, '#2D5A7B', 6, .45) + sine(20, 520, 160, 14, 2, '#7A5BA8', 5, .4);
+      return { tint: '#EAF4F2', road: 'wave', svg: svg(s) }; },
+    // 11 · Síntomas y búsqueda de ayuda: termómetro y bocadillo
+    11: () => { let s = `<rect width="400" height="600" fill="#F2F4F8"/>`;
+      s += `<g opacity=".5" transform="translate(310 170) rotate(20)"><rect x="-14" y="-100" width="28" height="160" rx="14" fill="#fff" stroke="#26323A" stroke-width="5"/><rect x="-6" y="-40" width="12" height="100" fill="#C8553D"/><circle cy="74" r="24" fill="#C8553D"/></g>`;
+      s += bubble(40, 440, 130, 60, '#2D5A7B', .45) + `<text x="105" y="481" font-size="38" font-weight="700" fill="#fff" text-anchor="middle" opacity=".7">?</text>`;
+      return { tint: '#F2F4F8', road: 'talk', svg: svg(s) }; },
+    // 12 · Adherencia: pastillero semanal y calendario
+    12: () => { let s = `<rect width="400" height="600" fill="#F4F3EC"/>`;
+      s += `<g opacity=".5" transform="translate(290 170)">${[0, 1, 2, 3, 4, 5, 6].map(i => `<rect x="${-98 + i * 28}" y="-24" width="24" height="48" rx="6" fill="${i < 4 ? '#5FA47A' : '#E0A83A'}"/>`).join('')}<circle cx="-86" cy="0" r="6" fill="#fff"/><circle cx="-58" cy="0" r="6" fill="#fff"/></g>`;
+      s += card(95, 480, 120, 110, -5, '#2D5A7B', .5, 0) + `<g opacity=".45">${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => `<circle cx="${f(62 + (i % 3) * 32)}" cy="${f(452 + Math.floor(i / 3) * 28)}" r="7" fill="${i % 4 === 3 ? '#C8553D' : '#5FA47A'}"/>`).join('')}</g>`;
+      return { tint: '#F4F3EC', road: 'dots', svg: svg(s) }; },
+    // 13 · Enfermedades crónicas: corazón con pulso, inhalador y gota de glucosa
+    13: () => { let s = `<rect width="400" height="600" fill="#F6EFEF"/>`;
+      s += heart(300, 150, 5, '#C8553D', .45) + `<path d="M210 160h40l14-34 18 64 14-30h90" stroke="#26323A" stroke-width="5" fill="none" opacity=".45" stroke-linejoin="round"/>`;
+      s += `<g opacity=".5" transform="translate(95 470)"><path d="M-40 -40C-40 -40 -10 0 -10 22A30 30 0 0 1 -70 22C-70 0 -40 -40 -40 -40Z" fill="#C8553D"/><rect x="10" y="-60" width="36" height="70" rx="8" fill="#2D5A7B"/><rect x="0" y="10" width="56" height="26" rx="8" fill="#2D5A7B"/></g>`;
+      return { tint: '#F6EFEF', road: 'ecg', svg: svg(s) }; },
+    // 14 · Dolor: compuerta medular y rayos de dolor
+    14: () => { let s = `<rect width="400" height="600" fill="#F3EFF6"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)"><rect x="-70" y="-80" width="18" height="160" fill="#7A5BA8"/><rect x="52" y="-80" width="18" height="160" fill="#7A5BA8"/><path d="M-52 -40L0 -10L52 -40" stroke="#26323A" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M-52 20L52 20" stroke="#26323A" stroke-width="8" stroke-linecap="round"/></g>`;
+      s += `<g opacity=".5" transform="translate(95 470)">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => { const a = i / 8 * Math.PI * 2; return `<path d="M${f(Math.cos(a) * 26)} ${f(Math.sin(a) * 26)}L${f(Math.cos(a) * 58)} ${f(Math.sin(a) * 58)}" stroke="#C8553D" stroke-width="7" stroke-linecap="round"/>`; }).join('')}<circle r="18" fill="#E0A83A"/></g>`;
+      return { tint: '#F3EFF6', road: 'nerve', svg: svg(s) }; },
+    // 15 · Psicooncología: lazo de concienciación y manos que acompañan
+    15: () => { let s = `<rect width="400" height="600" fill="#F8EEF2"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)"><path d="M0 -10C-30 -50 -40 -90 0 -96C40 -90 30 -50 0 -10L-40 80M0 -10L40 80" stroke="#D8708C" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      s += pers(70, 500, 1.6, '#2D5A7B', .45) + pers(125, 505, 1.5, '#5FA47A', .45) + heart(98, 440, 1.6, '#C8553D', .45);
+      return { tint: '#F8EEF2', road: 'ribbon', svg: svg(s) }; },
+    // 16 · Final de la vida y duelo: vela y hojas que caen
+    16: () => { const r = rng(161); let s = `<rect width="400" height="600" fill="#EFEFF3"/>`;
+      s += `<g opacity=".5" transform="translate(300 170)"><rect x="-22" y="-20" width="44" height="110" rx="6" fill="#E0A83A"/><path d="M0 -26C-14 -40 -6 -66 0 -80C6 -66 14 -40 0 -26Z" fill="#C8553D"/><circle cy="-50" r="44" fill="#E0A83A" opacity=".25"/></g>`;
+      s += `<g opacity=".45">${Array.from({ length: 6 }, () => { const x = f(30 + r() * 150), y = f(420 + r() * 140), a = f(r() * 180); return `<path transform="translate(${x} ${y}) rotate(${a})" d="M0 -16C12 -8 12 8 0 16C-12 8 -12 -8 0 -16Z" fill="${['#7A5BA8', '#5FA47A', '#E0A83A'][Math.floor(r() * 3)]}"/>`; }).join('')}</g>`;
+      return { tint: '#EFEFF3', road: 'night', svg: svg(s) }; }
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2394,5 +2478,6 @@
     'estadistica-2': n => cache['e2-' + n] || (cache['e2-' + n] = E2[n] ? E2[n]() : null),
     'clinica': n => cache['cl' + n] || (cache['cl' + n] = CL[n] ? CL[n]() : null),
     'intervencion': n => cache['it' + n] || (cache['it' + n] = IT[n] ? IT[n]() : null),
-    'tept': n => cache['tp' + n] || (cache['tp' + n] = TP[n] ? TP[n]() : null) };
+    'tept': n => cache['tp' + n] || (cache['tp' + n] = TP[n] ? TP[n]() : null),
+    'salud': n => cache['sa' + n] || (cache['sa' + n] = SA[n] ? SA[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
