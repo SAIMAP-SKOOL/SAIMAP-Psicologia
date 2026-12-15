@@ -1,0 +1,78 @@
+{
+  "lang": "es",
+  "title": "Psicofarmacología · SAIMAP Psicología",
+  "cover_title": "Psicofarmacología",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Los fármacos de la mente, vistos desde la psicología. 16 unidades sobre su historia, los ensayos clínicos, los receptores y el viaje del fármaco por el cuerpo, y los tratamientos de la depresión, la bipolaridad, la ansiedad, el insomnio, el TOC, el trauma, la psicosis, el neurodesarrollo, las demencias y las adicciones. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Grado · 3.º",
+    "16 unidades",
+    "Ampliación PIR"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Psicofarmacología · SAIMAP Psicología",
+  "pdf": "Psicofarmacologia_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#C8553D",
+      "#7A5BA8",
+      "#2D5A7B",
+      "#5FA47A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-que-es-historia.md",
+    "02-como-se-prueba.md",
+    "03a-cerebro-sinapsis.md",
+    "03b-cinetica-dinamia.md",
+    "04-animo.md",
+    "05-ansiedad.md",
+    "06-psicosis.md",
+    "07-desarrollo-declive.md",
+    "08-adicciones.md",
+    "09-apendices.md"
+  ],
+  "unit_files": [
+    "01-que-es-historia.md",
+    "02-como-se-prueba.md",
+    "03a-cerebro-sinapsis.md",
+    "03b-cinetica-dinamia.md",
+    "04-animo.md",
+    "05-ansiedad.md",
+    "06-psicosis.md",
+    "07-desarrollo-declive.md",
+    "08-adicciones.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
