@@ -2453,6 +2453,94 @@
       s += `<g opacity=".45">${Array.from({ length: 6 }, () => { const x = f(30 + r() * 150), y = f(420 + r() * 140), a = f(r() * 180); return `<path transform="translate(${x} ${y}) rotate(${a})" d="M0 -16C12 -8 12 8 0 16C-12 8 -12 -8 0 -16Z" fill="${['#7A5BA8', '#5FA47A', '#E0A83A'][Math.floor(r() * 3)]}"/>`; }).join('')}</g>`;
       return { tint: '#EFEFF3', road: 'night', svg: svg(s) }; }
   };
+  // ---------- escenarios de Psicofarmacología ----------
+  const pastilla = (x, y, s, rot, a, b, op) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" opacity="${op || .5}"><path d="M0 -18H-30A18 18 0 0 0 -30 18H0Z" fill="${a}"/><path d="M0 -18H30A18 18 0 0 1 30 18H0Z" fill="${b}"/><path d="M-32 -9H32" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/></g>`;
+  const tableta = (x, y, s, rot, col, op) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" opacity="${op || .5}"><circle r="24" fill="${col}"/><path d="M-15 0H15" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>`;
+  const frasco = (x, y, s, col, op) => `<g transform="translate(${x} ${y}) scale(${s})" opacity="${op || .5}"><rect x="-28" y="-62" width="56" height="22" rx="5" fill="#26323A"/><rect x="-36" y="-38" width="72" height="104" rx="12" fill="${col}"/><rect x="-36" y="-12" width="72" height="46" fill="#fff" opacity=".85"/><path d="M-22 2H22M-22 18H8" stroke="${col}" stroke-width="5" stroke-linecap="round"/></g>`;
+  const receptor = (x, y, s, rot, col, op) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" opacity="${op || .5}"><path d="M-26 -34V-8Q-26 12 -8 12V46M26 -34V-8Q26 12 8 12V46" stroke="${col}" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+  const ejes = (x, y, w, h, op) => `<path d="M${x} ${y - h}V${y}H${x + w}" stroke="#26323A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="${op || .5}"/>`;
+  const PF = {
+    // 1 · Fármaco, cerebro y persona
+    1: () => { let s = `<rect width="400" height="600" fill="#EAF1F6"/>`;
+      s += brain(300, 150, 1.35, '#C8553D', .42) + pastilla(225, 250, 1.1, -28, '#2D5A7B', '#E0A83A', .5);
+      s += pers(80, 505, 2, '#5FA47A', .48) + bubble(110, 415, 90, 48, '#2D5A7B', .42);
+      return { tint: '#EAF1F6', road: 'dots', svg: svg(s) }; },
+    // 2 · Historia: cuaderno antiguo, matraz y molécula
+    2: () => { let s = paper('#F6EFE0', '#E8DCC2', 40);
+      s += `<g opacity=".5" transform="translate(305 150)"><path d="M-16 -80H16M-12 -78V-26L-54 56Q-58 74 -38 74H38Q58 74 54 56L12 -26V-78" fill="#fff" stroke="#26323A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-36 24H36L52 58Q54 70 38 70H-38Q-54 70 -52 58Z" fill="#7A5BA8"/><circle cx="-8" cy="46" r="6" fill="#fff"/><circle cx="14" cy="54" r="4" fill="#fff"/></g>`;
+      s += `<g opacity=".5">${hexmol(95, 470, 1.9, 8, '#2D5A7B')}</g>`;
+      return { tint: '#F6EFE0', road: 'ink', svg: svg(s) }; },
+    // 3 · Del laboratorio a la farmacia: embudo y frasco
+    3: () => { let s = `<rect width="400" height="600" fill="#ECF4EE"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)">${[['#2D5A7B', 78], ['#5FA47A', 58], ['#E0A83A', 38], ['#C8553D', 18]].map(([c, w], i) => `<path d="M${-w} ${-76 + i * 40}H${w}L${w - 18} ${-42 + i * 40}H${-w + 18}Z" fill="${c}"/>`).join('')}</g>`;
+      s += frasco(90, 480, 1.05, '#2D5A7B', .5);
+      return { tint: '#ECF4EE', road: 'trail', svg: svg(s) }; },
+    // 4 · Leer la evidencia: lupa sobre barras
+    4: () => { let s = paper('#EEF2F8', '#DCE4EF', 25);
+      s += bars(225, 230, [60, 88, 120, 74], 28, 10, ['#2D5A7B', '#5FA47A', '#E0A83A', '#7A5BA8'], .45) + lens(285, 130, 1.35, '#26323A', .5);
+      s += `<g opacity=".5" stroke-width="6" stroke-linecap="round"><path d="M100 400V550" stroke="#26323A" stroke-dasharray="4 12"/><path d="M40 425H95M55 465H130M30 505H80" stroke="#2D5A7B"/><path d="M50 540l28 -11 28 11 -28 11z" fill="#C8553D"/></g>`;
+      return { tint: '#EEF2F8', road: 'ruler', svg: svg(s) }; },
+    // 5 · Sinapsis: botón terminal, vesículas y receptores
+    5: () => { const r = rng(505); let s = `<rect width="400" height="600" fill="#F1EDF7"/>`;
+      s += `<g opacity=".48"><path d="M275 0V70C215 90 200 150 235 185H365C400 150 385 90 325 70V0Z" fill="#7A5BA8"/>${Array.from({ length: 9 }, (_, i) => `<circle cx="${250 + (i % 5) * 25}" cy="${i < 5 ? 120 : 152}" r="9" fill="#fff" opacity=".8"/>`).join('')}${Array.from({ length: 12 }, () => `<circle cx="${f(235 + r() * 130)}" cy="${f(196 + r() * 34)}" r="4.5" fill="#E0A83A"/>`).join('')}</g>`;
+      s += receptor(60, 480, .9, 0, '#2D5A7B', .48) + receptor(130, 480, .9, 0, '#C8553D', .48) + `<path d="M0 505H185" stroke="#26323A" stroke-width="6" opacity=".3"/>`;
+      return { tint: '#F1EDF7', road: 'axon', svg: svg(s) }; },
+    // 6 · Agonistas y antagonistas: llave y receptor
+    6: () => { let s = `<rect width="400" height="600" fill="#F8F0E6"/>`;
+      s += receptor(300, 190, 1.7, 0, '#2D5A7B', .48) + `<circle cx="300" cy="132" r="26" fill="#E0A83A" opacity=".55"/>` + `<path d="M300 60V92M289 82L300 94L311 82" stroke="#26323A" stroke-width="5" fill="none" opacity=".45" stroke-linecap="round"/>`;
+      s += keyc(95, 455, 1.15, '#5FA47A', .55) + keyc(100, 520, 1.15, '#C8553D', .5);
+      return { tint: '#F8F0E6', road: 'chain', svg: svg(s) }; },
+    // 7 · Farmacocinética: curva de concentración y reloj
+    7: () => { let s = paper('#EBF4F4', '#D5E6E6', 25);
+      s += ejes(215, 240, 160, 150, .5) + `<path d="M217 238C235 110 262 95 284 125S340 220 375 228" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round" opacity=".5"/><path d="M217 165H372" stroke="#5FA47A" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round" opacity=".6"/>`;
+      s += clock(90, 480, 1.25, '#2D5A7B', .5);
+      return { tint: '#EBF4F4', road: 'water', svg: svg(s) }; },
+    // 8 · Dosis y seguridad: curva dosis-respuesta y balanza
+    8: () => { let s = `<rect width="400" height="600" fill="#FAF1EA"/>`;
+      s += ejes(215, 240, 160, 150, .5) + `<path d="M218 236C275 234 265 110 330 106H372" stroke="#2D5A7B" stroke-width="7" fill="none" stroke-linecap="round" opacity=".5"/><path d="M255 238C318 236 318 160 372 146" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round" opacity=".45"/>`;
+      s += `<g opacity=".5" transform="translate(95 480)"><path d="M0 -62V56M-30 58H30M-58 -38L58 -54" stroke="#26323A" stroke-width="7" stroke-linecap="round"/><path d="M-84 2A26 20 0 0 0 -32 2ZM32 -14A26 20 0 0 0 84 -14Z" fill="#5FA47A"/><path d="M-58 -38L-84 2M-58 -38L-32 2M58 -54L32 -14M58 -54L84 -14" stroke="#26323A" stroke-width="3"/></g>`;
+      return { tint: '#FAF1EA', road: 'spread', svg: svg(s) }; },
+    // 9 · Depresión y antidepresivos: nube que se abre y cápsulas
+    9: () => { let s = `<rect width="400" height="600" fill="#E9EEF6"/>`;
+      s += `<circle cx="325" cy="115" r="46" fill="#E0A83A" opacity=".5"/><g opacity=".5" fill="#2D5A7B"><circle cx="250" cy="165" r="32"/><circle cx="290" cy="148" r="40"/><circle cx="332" cy="168" r="30"/><rect x="222" y="166" width="140" height="32" rx="16"/></g>` + drop(255, 235, 1, '#2D5A7B', .4) + drop(300, 248, 1, '#2D5A7B', .35);
+      s += pastilla(80, 460, 1.2, 30, '#5FA47A', '#F3F6FA', .55) + pastilla(120, 520, 1.1, -18, '#7A5BA8', '#E0A83A', .5);
+      return { tint: '#E9EEF6', road: 'vine', svg: svg(s) }; },
+    // 10 · Bipolaridad: onda entre polos y tabla periódica del litio
+    10: () => { let s = `<rect width="400" height="600" fill="#F3EFF8"/>`;
+      s += sine(205, 160, 175, 58, 1.5, '#7A5BA8', 9, .48) + `<path d="M205 160H380" stroke="#26323A" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round" opacity=".45"/>` + face(345, 82, 18, 'joy', '#E0A83A', .55) + face(290, 238, 18, 'sad', '#2D5A7B', .5);
+      s += `<g opacity=".52" transform="translate(95 480)"><rect x="-52" y="-58" width="104" height="116" rx="8" fill="#fff" stroke="#C8553D" stroke-width="6"/><text x="0" y="20" font-size="56" font-weight="700" fill="#C8553D" text-anchor="middle" font-family="sans-serif">Li</text><text x="-38" y="-32" font-size="20" font-weight="700" fill="#26323A" font-family="sans-serif">3</text></g>`;
+      return { tint: '#F3EFF8', road: 'wave', svg: svg(s) }; },
+    // 11 · Ansiedad e insomnio: luna, estrellas y alarma
+    11: () => { let s = `<rect width="400" height="600" fill="#E6EAF5"/>`;
+      s += `<path d="M330 70A68 68 0 1 0 372 182A54 54 0 1 1 330 70Z" fill="#E0A83A" opacity=".52"/>` + star(225, 90, 13, '#2D5A7B', .45) + star(370, 85, 10, '#7A5BA8', .5) + star(235, 235, 9, '#2D5A7B', .4);
+      s += `<g opacity=".5" transform="translate(95 485)"><path d="M-44 30C-34 16 -36 -8 -32 -22A32 32 0 0 1 32 -22C36 -8 34 16 44 30Z" fill="#C8553D"/><circle cy="42" r="10" fill="#C8553D"/><path d="M-58 -44Q-70 -20 -60 4M58 -44Q70 -20 60 4" stroke="#26323A" stroke-width="6" fill="none" stroke-linecap="round"/></g>`;
+      return { tint: '#E6EAF5', road: 'night', svg: svg(s) }; },
+    // 12 · TOC y trauma: bucle y escalones de exposición
+    12: () => { let s = `<rect width="400" height="600" fill="#EDF5F0"/>`;
+      s += `<g opacity=".5" transform="translate(300 155)" fill="none" stroke-width="13" stroke-linecap="round"><path d="M50 -38A62 62 0 1 0 62 14" stroke="#2D5A7B"/><path d="M26 -20A32 32 0 1 0 32 8" stroke="#C8553D"/><path d="M30 -46L54 -36L58 -62" stroke="#2D5A7B" stroke-width="9" stroke-linejoin="round"/></g>`;
+      s += `<path d="M25 550V515H65V480H105V445H145V550Z" fill="#5FA47A" opacity=".45"/>` + pers(125, 432, .95, '#26323A', .5);
+      return { tint: '#EDF5F0', road: 'crumbs', svg: svg(s) }; },
+    // 13 · Psicosis: ondas de voz y regulador de volumen
+    13: () => { let s = `<rect width="400" height="600" fill="#F6EDF0"/>`;
+      s += `<g opacity=".48" transform="translate(255 160)"><path d="M-24 34C-48 10 -44 -46 2 -50C44 -52 54 -8 34 12C22 24 24 44 4 48" stroke="#2D5A7B" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-12 4C-18 -20 14 -32 18 -8C20 4 8 6 8 18" stroke="#2D5A7B" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M62 -34Q80 0 62 34M84 -50Q110 0 84 50M106 -66Q140 0 106 66" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+      s += `<g opacity=".5" transform="translate(95 485)"><circle r="40" fill="#7A5BA8"/><path d="M0 0L-24 -20" stroke="#fff" stroke-width="8" stroke-linecap="round"/>${Array.from({ length: 9 }, (_, i) => `<path d="M0 -50V-60" stroke="#26323A" stroke-width="5" stroke-linecap="round" transform="rotate(${-120 + i * 30})"/>`).join('')}</g>`;
+      return { tint: '#F6EDF0', road: 'talk', svg: svg(s) }; },
+    // 14 · TDAH, autismo y discapacidad intelectual: diana, bloques y cometa
+    14: () => { let s = `<rect width="400" height="600" fill="#FBF4E3"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)"><circle r="68" fill="#2D5A7B"/><circle r="50" fill="#fff"/><circle r="33" fill="#2D5A7B"/><circle r="15" fill="#E0A83A"/><path d="M0 0L64 -70M50 -72L64 -70L66 -54" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      s += `<g opacity=".5"><rect x="35" y="500" width="50" height="50" rx="7" fill="#C8553D"/><rect x="91" y="500" width="50" height="50" rx="7" fill="#5FA47A"/><rect x="62" y="444" width="50" height="50" rx="7" fill="#7A5BA8"/></g>`;
+      return { tint: '#FBF4E3', road: 'pegs', svg: svg(s) }; },
+    // 15 · Neurodegeneración: neurona con placas y árbol que pierde hojas
+    15: () => { const r = rng(1515); let s = `<rect width="400" height="600" fill="#EEF1EC"/>`;
+      s += neuron(r, 300, 150, 1.8, '#2D5A7B', { op: .45 }) + `<g opacity=".5" fill="#C8553D">${blot(225, 235, .42, '#C8553D', 1)}${blot(372, 235, .34, '#C8553D', 1)}</g>`;
+      s += `<g opacity=".48"><path d="M95 555V470M95 500L66 462M95 490L128 448M95 470L92 432" stroke="#7A6248" stroke-width="9" fill="none" stroke-linecap="round"/>${[[60, 450], [92, 420], [132, 436], [74, 432], [116, 458]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="14" fill="${i % 2 ? '#E0A83A' : '#5FA47A'}"/>`).join('')}<circle cx="45" cy="530" r="8" fill="#E0A83A"/><circle cx="145" cy="545" r="8" fill="#E0A83A"/><circle cx="135" cy="505" r="7" fill="#C8553D"/></g>`;
+      return { tint: '#EEF1EC', road: 'tract', svg: svg(s) }; },
+    // 16 · Adicciones: ciclo de tres etapas y eslabón que se abre
+    16: () => { let s = `<rect width="400" height="600" fill="#EAF3F5"/>`;
+      s += `<g opacity=".5" transform="translate(300 160)" fill="none" stroke-width="16" stroke-linecap="round">${['#C8553D', '#2D5A7B', '#E0A83A'].map((c, i) => `<g transform="rotate(${i * 120})"><path d="M8 -60A60 60 0 0 1 54 20" stroke="${c}"/><path d="M38 12L54 24L66 8" stroke="${c}" stroke-width="8" stroke-linejoin="round"/></g>`).join('')}</g>`;
+      s += `<g opacity=".5" fill="none" stroke="#26323A" stroke-width="10" stroke-linecap="round" transform="translate(95 490) rotate(-25)"><rect x="-76" y="-18" width="62" height="36" rx="18"/><path d="M34 -18H62A18 18 0 0 1 62 18H20"/><path d="M4 -34L-2 -50M18 -38L24 -54" stroke="#5FA47A" stroke-width="7"/></g>`;
+      return { tint: '#EAF3F5', road: 'ribbon', svg: svg(s) }; }
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2479,5 +2567,6 @@
     'clinica': n => cache['cl' + n] || (cache['cl' + n] = CL[n] ? CL[n]() : null),
     'intervencion': n => cache['it' + n] || (cache['it' + n] = IT[n] ? IT[n]() : null),
     'tept': n => cache['tp' + n] || (cache['tp' + n] = TP[n] ? TP[n]() : null),
-    'salud': n => cache['sa' + n] || (cache['sa' + n] = SA[n] ? SA[n]() : null) };
+    'salud': n => cache['sa' + n] || (cache['sa' + n] = SA[n] ? SA[n]() : null),
+    'psicofarmacologia': n => cache['pf' + n] || (cache['pf' + n] = PF[n] ? PF[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
