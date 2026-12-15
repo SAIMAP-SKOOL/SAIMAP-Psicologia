@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "title": "Psicometría · SAIMAP Psicología",
+  "cover_title": "Psicometría",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Cómo se mide lo que no se ve y cuánto podemos fiarnos de una puntuación. 16 unidades sobre la construcción de test, la fiabilidad, el análisis de ítems, la validez, la exactitud diagnóstica, los baremos, la equidad, la teoría de respuesta al ítem y los test adaptativos. Con ejemplos resueltos, recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Grado · 3.º",
+    "16 unidades",
+    "Ampliación PIR"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Psicometría · SAIMAP Psicología",
+  "pdf": "Psicometria_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#7A5BA8",
+      "#2D5A7B",
+      "#5FA47A",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-medir.md",
+    "02-construir.md",
+    "03a-precision.md",
+    "03b-precision.md",
+    "04a-items-validez.md",
+    "04b-items-validez.md",
+    "05-baremos.md",
+    "06-rasgo-tai.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-medir.md",
+    "02-construir.md",
+    "03a-precision.md",
+    "03b-precision.md",
+    "04a-items-validez.md",
+    "04b-items-validez.md",
+    "05-baremos.md",
+    "06-rasgo-tai.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
