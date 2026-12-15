@@ -43,7 +43,7 @@ window.SP_CATALOG = {
     { id: 'salud', t: 'Psicología de la Salud', area: 'clin', estado: 'ok', color: 1, hue: 162 },
     { id: 'pensamiento', t: 'Psicología del Pensamiento', area: 'basicos', estado: 'ok', color: 5, hue: 52 },
     { id: 'trabajo', t: 'Psicología del Trabajo y las Organizaciones', area: 'apl', estado: 'soon' },
-    { id: 'psicofarmacologia', t: 'Psicofarmacología', area: 'bio', estado: 'soon' },
+    { id: 'psicofarmacologia', t: 'Psicofarmacología', area: 'bio', estado: 'ok', color: 3, hue: 142 },
     { id: 'psicometria', t: 'Psicometría', area: 'met', estado: 'soon' },
     { id: 'infantil', t: 'Valoración e Intervención en Psicología Infantil', area: 'clin', estado: 'soon' },
     { id: 'penitenciaria', t: 'Psicología Penitenciaria', area: 'apl', estado: 'ok', color: 5, hue: 110 },
