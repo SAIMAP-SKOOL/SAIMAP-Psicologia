@@ -44,7 +44,7 @@ window.SP_CATALOG = {
     { id: 'pensamiento', t: 'Psicología del Pensamiento', area: 'basicos', estado: 'ok', color: 5, hue: 52 },
     { id: 'trabajo', t: 'Psicología del Trabajo y las Organizaciones', area: 'apl', estado: 'soon' },
     { id: 'psicofarmacologia', t: 'Psicofarmacología', area: 'bio', estado: 'ok', color: 3, hue: 142 },
-    { id: 'psicometria', t: 'Psicometría', area: 'met', estado: 'soon' },
+    { id: 'psicometria', t: 'Psicometría', area: 'met', estado: 'ok', color: 2, hue: 82 },
     { id: 'infantil', t: 'Valoración e Intervención en Psicología Infantil', area: 'clin', estado: 'soon' },
     { id: 'penitenciaria', t: 'Psicología Penitenciaria', area: 'apl', estado: 'ok', color: 5, hue: 110 },
     { id: 'tept', t: 'Trastorno de Estrés Postraumático', area: 'clin', estado: 'ok', color: 3, hue: 330 }
