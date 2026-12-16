@@ -2541,6 +2541,93 @@
       s += `<g opacity=".5" fill="none" stroke="#26323A" stroke-width="10" stroke-linecap="round" transform="translate(95 490) rotate(-25)"><rect x="-76" y="-18" width="62" height="36" rx="18"/><path d="M34 -18H62A18 18 0 0 1 62 18H20"/><path d="M4 -34L-2 -50M18 -38L24 -54" stroke="#5FA47A" stroke-width="7"/></g>`;
       return { tint: '#EAF3F5', road: 'ribbon', svg: svg(s) }; }
   };
+  // ---------- escenarios de Psicometría ----------
+  const regla = (x, y, rot, len, col) => `<g transform="translate(${x} ${y}) rotate(${rot})" opacity=".5"><rect x="${-len / 2}" y="-18" width="${len}" height="36" rx="5" fill="${col}"/>${Array.from({ length: Math.floor((len - 16) / 14) + 1 }, (_, i) => `<path d="M${f(-len / 2 + 8 + i * 14)} -18v${i % 4 ? 10 : 20}" stroke="#26323A" stroke-width="3"/>`).join('')}</g>`;
+  const sigm = (x0, y0, w, h, b, a, c, col, sw, op) => { let d = ''; for (let i = 0; i <= 50; i++) { const t = -3 + i * .12, p = c + (1 - c) / (1 + Math.exp(-1.7 * a * (t - b))); d += (i ? 'L' : 'M') + f(x0 + i / 50 * w) + ' ' + f(y0 - p * h); } return `<path d="${d}" stroke="${col}" stroke-width="${sw}" fill="none" stroke-linecap="round" opacity="${op || .5}"/>`; };
+  const opciones = (x, y, s, ok, col, op) => `<g transform="translate(${x} ${y}) scale(${s})" opacity="${op || .5}">${[0, 1, 2].map(i => `<circle cy="${i * 38}" r="13" fill="${i === ok ? col : '#fff'}" stroke="${col}" stroke-width="5"/><path d="M26 ${i * 38}H${92 - (i % 2) * 22}" stroke="#26323A" stroke-width="7" stroke-linecap="round"/>`).join('')}</g>`;
+  const diana = (x, y, s, col, pts, op) => `<g transform="translate(${x} ${y}) scale(${s})" opacity="${op || .5}">${[66, 48, 30, 12].map((r, i) => `<circle r="${r}" fill="${i % 2 ? '#fff' : col}"/>`).join('')}${pts.map(([a, b]) => `<circle cx="${a}" cy="${b}" r="6.5" fill="#26323A"/>`).join('')}</g>`;
+  const PM = {
+    // 1 · De la idea al número: nube de idea y regla
+    1: () => { let s = `<rect width="400" height="600" fill="#F5F1E8"/>`;
+      s += cloud(290, 130, 1.25, '#7A5BA8', .45) + star(270, 125, 13, '#fff', .9) + star(312, 118, 10, '#fff', .9) + regla(290, 250, -8, 180, '#E0A83A');
+      s += bars(45, 550, [35, 65, 95, 125], 22, 8, ['#2D5A7B', '#5FA47A', '#E0A83A', '#C8553D'], .5);
+      return { tint: '#F5F1E8', road: 'ruler', svg: svg(s) }; },
+    // 2 · Laboratorios sensoriales: diapasón con ondas y pesas
+    2: () => { let s = `<rect width="400" height="600" fill="#EAF2F4"/>`;
+      s += `<g opacity=".5" fill="none" stroke-linecap="round" transform="translate(290 160)"><path d="M-24 -80V-14A24 24 0 0 0 24 -14V-80M0 10V86" stroke="#2D5A7B" stroke-width="13"/><path d="M48 -72Q62 -44 48 -16M68 -84Q90 -44 68 -4M-48 -72Q-62 -44 -48 -16M-68 -84Q-90 -44 -68 -4" stroke="#C8553D" stroke-width="6"/></g>`;
+      s += `<g opacity=".5">${[[45, 24, '#5FA47A'], [88, 34, '#E0A83A'], [143, 46, '#7A5BA8']].map(([x, h, c]) => `<rect x="${x - h * .45}" y="${540 - h * 1.5}" width="${h * .9}" height="${h * 1.5}" rx="5" fill="${c}"/><circle cx="${x}" cy="${540 - h * 1.5 - 8}" r="9" fill="none" stroke="${c}" stroke-width="6"/>`).join('')}</g>`;
+      return { tint: '#EAF2F4', road: 'wave', svg: svg(s) }; },
+    // 3 · Los test y sus variedades: hojas distintas y cronómetro
+    3: () => { let s = `<rect width="400" height="600" fill="#F3EFF7"/>`;
+      s += card(250, 170, 100, 140, -10, '#7A5BA8', .48, 6) + card(325, 150, 100, 140, 9, '#2D5A7B', .5, 0) + opciones(296, 112, .62, 1, '#C8553D', .55);
+      s += clock(95, 485, 1.15, '#C8553D', .5);
+      return { tint: '#F3EFF7', road: 'pegs', svg: svg(s) }; },
+    // 4 · Diseñar desde cero: plano cuadriculado y piezas
+    4: () => { let s = paper('#E8F0F7', '#D3E1ED', 25);
+      s += `<g opacity=".5" transform="translate(290 165)" fill="#fff" stroke="#2D5A7B" stroke-width="5"><rect x="-76" y="-76" width="152" height="152" rx="6"/><path d="M-76 -38H76M-76 0H76M-76 38H76M-25 -76V76M26 -76V76"/><rect x="-22" y="-35" width="45" height="32" fill="#E0A83A" stroke="none"/><rect x="29" y="3" width="44" height="32" fill="#5FA47A" stroke="none"/><rect x="-73" y="41" width="45" height="32" fill="#C8553D" stroke="none"/></g>`;
+      s += `<g opacity=".5" fill="none" stroke="#26323A" stroke-width="9" stroke-linecap="round" transform="translate(95 480)"><circle cy="-56" r="10" fill="#26323A"/><path d="M-4 -44L-36 54M4 -44L36 54"/><path d="M-52 50Q0 84 52 50" stroke="#C8553D" stroke-width="6"/></g>`;
+      return { tint: '#E8F0F7', road: 'grid', svg: svg(s) }; },
+    // 5 · Escribir buenas preguntas: bocadillo con interrogación y lápiz
+    5: () => { let s = `<rect width="400" height="600" fill="#FBF3E6"/>`;
+      s += bubble(205, 70, 170, 120, '#2D5A7B', .48, 'r') + `<path d="M270 112Q272 92 291 92Q312 92 312 111Q312 124 291 132V142" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="291" cy="162" r="6" fill="#fff"/>` + opciones(225, 235, .75, 0, '#C8553D', .5);
+      s += `<g opacity=".52" transform="translate(95 485) rotate(38)"><rect x="-13" y="-72" width="26" height="104" fill="#E0A83A"/><path d="M-13 32L0 64L13 32Z" fill="#F0DDBB"/><path d="M-5 52L0 64L5 52Z" fill="#26323A"/><rect x="-13" y="-90" width="26" height="20" rx="6" fill="#C8553D"/></g>`;
+      return { tint: '#FBF3E6', road: 'ink', svg: svg(s) }; },
+    // 6 · Verdad más error: barra en dos partes y dardos dispersos
+    6: () => { let s = `<rect width="400" height="600" fill="#EDF4F1"/>`;
+      s += `<g opacity=".5"><rect x="205" y="80" width="170" height="44" rx="8" fill="#26323A"/><rect x="205" y="150" width="118" height="44" rx="8" fill="#2D5A7B"/><rect x="329" y="150" width="46" height="44" rx="8" fill="#C8553D"/></g><path d="M326 225V265M306 245H346" stroke="#5FA47A" stroke-width="12" stroke-linecap="round" opacity=".5"/>`;
+      s += diana(95, 485, 1, '#2D5A7B', [[-22, -14], [18, 10], [4, -34], [-8, 28], [36, -18]], .48);
+      return { tint: '#EDF4F1', road: 'dots', svg: svg(s) }; },
+    // 7 · Repetir, comparar y partir: dos formas gemelas y hoja partida
+    7: () => { let s = `<rect width="400" height="600" fill="#F2F1FA"/>`;
+      s += card(240, 130, 80, 110, 0, '#2D5A7B', .5, 5) + card(340, 130, 80, 110, 0, '#2D5A7B', .5, 5) + `<path d="M248 214Q290 252 332 214M318 210L334 212L330 228M262 210L246 212L250 228" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>`;
+      s += `<g opacity=".5"><path d="M40 430H88L78 450L92 470L78 490L92 510L80 545H40Z" fill="#5FA47A"/><path d="M104 430H152V545H96L108 510L94 490L108 470L94 450Z" fill="#E0A83A"/></g>`;
+      return { tint: '#F2F1FA', road: 'beam', svg: svg(s) }; },
+    // 8 · Alfa y omega: letras griegas e ítems enlazados
+    8: () => { let s = `<rect width="400" height="600" fill="#FAF0EC"/>`;
+      s += `<g opacity=".5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"><path d="M290 80C270 130 250 160 226 152C200 142 206 92 232 90C262 88 268 150 296 156" stroke="#C8553D"/><path d="M318 190C296 214 304 262 328 258C342 256 344 236 344 222C344 236 346 256 360 258C384 262 392 214 370 190" stroke="#2D5A7B"/></g>`;
+      s += `<g opacity=".5"><path d="M50 460L95 500L145 455L140 530L60 535L50 460M95 500L60 535M95 500L140 530" stroke="#26323A" stroke-width="5" fill="none"/>${[[50, 460, '#5FA47A'], [95, 500, '#7A5BA8'], [145, 455, '#E0A83A'], [140, 530, '#2D5A7B'], [60, 535, '#C8553D']].map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="16" fill="${c}"/>`).join('')}</g>`;
+      return { tint: '#FAF0EC', road: 'chain', svg: svg(s) }; },
+    // 9 · Precisión para personas y grupos: intervalos y persona
+    9: () => { let s = `<rect width="400" height="600" fill="#EEF4F8"/>`;
+      s += `<path d="M292 60V285" stroke="#26323A" stroke-width="4" stroke-dasharray="8 8" opacity=".4"/><g opacity=".52" stroke-linecap="round">${[[290, 85, 80, '#C8553D'], [302, 130, 60, '#E0A83A'], [284, 175, 44, '#5FA47A'], [296, 220, 30, '#2D5A7B'], [291, 262, 18, '#7A5BA8']].map(([x, y, w, c]) => `<path d="M${x - w} ${y}H${x + w}" stroke="${c}" stroke-width="10"/><circle cx="${x}" cy="${y}" r="11" fill="#fff" stroke="${c}" stroke-width="6"/>`).join('')}</g>`;
+      s += pers(95, 505, 1.7, '#2D5A7B', .5) + pers(45, 530, .95, '#5FA47A', .45) + pers(148, 530, .95, '#E0A83A', .45);
+      return { tint: '#EEF4F8', road: 'ci', svg: svg(s) }; },
+    // 10 · Examinar los ítems: lupa sobre la hoja y grupos alto y bajo
+    10: () => { let s = `<rect width="400" height="600" fill="#F1F5EC"/>`;
+      s += card(290, 160, 140, 190, 4, '#5FA47A', .48, 10) + lens(300, 165, 1.15, '#2D5A7B', .6) + `<path d="M284 164l11 13l21 -25" stroke="#C8553D" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>`;
+      s += bars(45, 550, [112, 46], 42, 18, ['#2D5A7B', '#C8553D'], .5);
+      return { tint: '#F1F5EC', road: 'trail', svg: svg(s) }; },
+    // 11 · Validez: cinco fuentes hacia el centro y balanza de pruebas
+    11: () => { let s = `<rect width="400" height="600" fill="#F4F0F6"/>`;
+      s += `<g opacity=".5" transform="translate(290 165)">${['#2D5A7B', '#5FA47A', '#E0A83A', '#C8553D', '#7A5BA8'].map((c, i) => `<g transform="rotate(${i * 72})"><path d="M0 -60V-36" stroke="#26323A" stroke-width="5"/><circle cy="-76" r="19" fill="${c}"/></g>`).join('')}<circle r="33" fill="#26323A"/></g>`;
+      s += `<g opacity=".48" transform="translate(95 485)" stroke="#26323A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -60V52M-55 -45H55M-30 52H30"/><path d="M-55 -45L-76 4H-34ZM55 -45L34 4H76Z" fill="#5FA47A"/></g>`;
+      return { tint: '#F4F0F6', road: 'spread', svg: svg(s) }; },
+    // 12 · Predecir y decidir: curva ROC y cruce de caminos
+    12: () => { let s = paper('#EEF3F2', '#DDE7E5', 30);
+      s += ejes(215, 270, 165, 190, .5) + `<path d="M219 266L376 88" stroke="#26323A" stroke-width="4" stroke-dasharray="8 8" opacity=".4"/><path d="M219 266C226 150 270 92 376 88" stroke="#C8553D" stroke-width="9" fill="none" stroke-linecap="round" opacity=".52"/><circle cx="252" cy="142" r="12" fill="#2D5A7B" opacity=".6"/>`;
+      s += `<g opacity=".5"><rect x="90" y="420" width="12" height="135" rx="5" fill="#7A6248"/><path d="M60 430H138L156 447L138 464H60Z" fill="#5FA47A"/><path d="M134 474H56L38 491L56 508H134Z" fill="#C8553D"/></g>`;
+      return { tint: '#EEF3F2', road: 'street', svg: svg(s) }; },
+    // 13 · La estructura que hay detrás: factores y sus ítems, y cajas anidadas
+    13: () => { let s = `<rect width="400" height="600" fill="#EDF1F8"/>`;
+      s += `<g opacity=".52"><path d="M245 110L212 218M245 110L245 218M245 110L278 218M340 110L311 218M340 110L344 218M340 110L377 218" stroke="#26323A" stroke-width="5"/><path d="M262 78Q292 50 323 78" stroke="#26323A" stroke-width="5" fill="none"/><circle cx="245" cy="102" r="29" fill="#2D5A7B"/><circle cx="340" cy="102" r="29" fill="#C8553D"/>${[212, 245, 278, 311, 344, 377].map((x, i) => `<rect x="${x - 13}" y="216" width="26" height="26" rx="5" fill="${i < 3 ? '#2D5A7B' : '#C8553D'}"/>`).join('')}</g>`;
+      s += `<g opacity=".48"><rect x="35" y="430" width="122" height="122" rx="12" fill="#7A5BA8"/><rect x="53" y="466" width="86" height="86" rx="10" fill="#E0A83A"/><rect x="71" y="502" width="50" height="50" rx="8" fill="#5FA47A"/></g>`;
+      return { tint: '#EDF1F8', road: 'maze', svg: svg(s) }; },
+    // 14 · Comparación justa: campana con marcas y balanza
+    14: () => { let s = `<rect width="400" height="600" fill="#FBF5E6"/>`;
+      s += bell(195, 240, 190, 150, '#2D5A7B', 8, .52, 'rgba(45,90,123,.15)') + `<path d="M195 240H385M227 240v16M258 240v16M290 240v22M322 240v16M353 240v16" stroke="#26323A" stroke-width="5" stroke-linecap="round" opacity=".48"/><path d="M322 148V238" stroke="#C8553D" stroke-width="7" opacity=".52"/><circle cx="322" cy="140" r="11" fill="#C8553D" opacity=".55"/>`;
+      s += `<g opacity=".5" transform="translate(95 480)"><path d="M0 -50V58M-32 58H32M-56 -36H56" stroke="#26323A" stroke-width="7" stroke-linecap="round"/><path d="M-82 -4H-30A26 26 0 0 1 -82 -4ZM30 -4H82A26 26 0 0 1 30 -4Z" fill="#5FA47A"/><path d="M-56 -36L-80 -4M-56 -36L-32 -4M56 -36L32 -4M56 -36L80 -4" stroke="#26323A" stroke-width="4"/></g>`;
+      return { tint: '#FBF5E6', road: 'bars', svg: svg(s) }; },
+    // 15 · Rasgo latente: curvas características e iceberg
+    15: () => { let s = paper('#EAF3F3', '#D7E7E7', 30);
+      s += ejes(205, 270, 180, 200, .5) + sigm(212, 264, 168, 180, -1, 1.1, 0, '#5FA47A', 8, .52) + sigm(212, 264, 168, 180, .3, 1.5, 0, '#2D5A7B', 8, .52) + sigm(212, 264, 168, 180, 1.2, 1.2, .2, '#C8553D', 8, .5);
+      s += `<g opacity=".5"><path d="M95 425L128 480H60Z" fill="#fff" stroke="#2D5A7B" stroke-width="5" stroke-linejoin="round"/><path d="M42 488H150L130 540L98 572L58 538Z" fill="#2D5A7B"/><path d="M15 484Q35 474 55 484T95 484T135 484T175 484" stroke="#5FA47A" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+      return { tint: '#EAF3F3', road: 'water', svg: svg(s) }; },
+    // 16 · Test a medida: pantalla adaptativa y escudo
+    16: () => { let s = `<rect width="400" height="600" fill="#F0F2F9"/>`;
+      s += `<g opacity=".52"><rect x="205" y="75" width="170" height="120" rx="12" fill="#26323A"/><rect x="217" y="87" width="146" height="96" rx="6" fill="#fff"/><path d="M272 195L264 226H316L308 195Z" fill="#26323A"/><path d="M228 160L252 120L276 145L300 112L324 132L350 125" stroke="#C8553D" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      s += `<g opacity=".52" transform="translate(95 485)"><path d="M0 -64L54 -44V4C54 36 28 56 0 68C-28 56 -54 36 -54 4V-44Z" fill="#5FA47A"/><path d="M-22 0l16 18l30 -36" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      return { tint: '#F0F2F9', road: 'crumbs', svg: svg(s) }; }
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2568,5 +2655,6 @@
     'intervencion': n => cache['it' + n] || (cache['it' + n] = IT[n] ? IT[n]() : null),
     'tept': n => cache['tp' + n] || (cache['tp' + n] = TP[n] ? TP[n]() : null),
     'salud': n => cache['sa' + n] || (cache['sa' + n] = SA[n] ? SA[n]() : null),
-    'psicofarmacologia': n => cache['pf' + n] || (cache['pf' + n] = PF[n] ? PF[n]() : null) };
+    'psicofarmacologia': n => cache['pf' + n] || (cache['pf' + n] = PF[n] ? PF[n]() : null),
+    'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
