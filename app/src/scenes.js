@@ -2702,6 +2702,73 @@
       + xg(290, 160, `<path d="M-76 -40H-8V-14A14 14 0 1 1 -8 14V40H-76Z" fill="${XC.P}"/><path d="M0 -40H76V40H0V22A22 22 0 1 0 0 -22Z" fill="${XC.A}" transform="translate(8 0)"/>`)
       + xg(95, 480, xl('M0 -40V-18M-42 14V-18H42V14', XC.K, 6) + xr(-24, -66, 48, 30, XC.V, 7) + xr(-64, 12, 44, 34, XC.G, 7) + xr(20, 12, 44, 34, XC.Y, 7))) }),
   };
+  // ===== Psicología del Trabajo y las Organizaciones =====
+  const XO = {
+    // 1 · La psicología en el lugar de trabajo: edificio de oficinas y equipo
+    1: () => ({ tint: '#EEF3F8', road: 'street', svg: svg(xbg('#EEF3F8')
+      + xg(290, 165, xr(-62, -86, 124, 168, XC.P, 8) + [0, 1, 2].map(i => [0, 1, 2].map(j => xr(-46 + j * 34, -68 + i * 36, 24, 24, (i + j) % 2 ? XC.Y : '#fff', 4)).join('')).join('') + xr(-15, 44, 30, 38, XC.K, 4) + xl('M-88 84H88', XC.K, 7))
+      + pers(52, 505, 1.1, XC.A, .5) + pers(100, 490, 1.35, XC.G, .5) + pers(150, 505, 1.1, XC.V, .5)) }),
+    // 2 · Del cronómetro al algoritmo: cronómetro y tranvía
+    2: () => ({ tint: '#FBF3E6', road: 'ruler', svg: svg(xbg('#FBF3E6')
+      + xg(290, 165, xr(-12, -92, 24, 24, XC.K, 5) + xl('M54 -54L68 -68', XC.K, 11) + `<circle r="68" fill="#fff" stroke="${XC.A}" stroke-width="12"/>` + xl('M0 -54V-44M0 44V54M-54 0H-44M44 0H54', XC.K, 6) + xl('M0 0V-36', XC.K, 8) + xl('M0 0L26 18', XC.P, 8) + xc(0, 0, 8, XC.K))
+      + xg(95, 480, xl('M0 -50L-18 -72H18L0 -50M-70 46H70', XC.K, 5) + xr(-62, -48, 124, 80, XC.G, 12) + xr(-50, -36, 28, 30, '#fff', 4) + xr(-14, -36, 28, 30, '#fff', 4) + xr(22, -36, 28, 30, '#fff', 4) + xc(-32, 34, 12, XC.K) + xc(32, 34, 12, XC.K))) }),
+    // 3 · Tareas y puestos: engranajes y llave inglesa
+    3: () => { const gear = (x, y, r, c, n) => `<g transform="translate(${x} ${y})">${Array.from({ length: n }, (_, i) => `<rect x="${-r * .2}" y="${-r * 1.28}" width="${r * .4}" height="${r * .5}" rx="3" fill="${c}" transform="rotate(${i * 360 / n})"/>`).join('')}<circle r="${r}" fill="${c}"/><circle r="${r * .4}" fill="#fff"/></g>`; return { tint: '#EDF4F1', road: 'pegs', svg: svg(xbg('#EDF4F1')
+      + xg(290, 165, gear(-26, -26, 46, XC.P, 8) + gear(48, 42, 32, XC.Y, 8))
+      + xg(95, 480, [0, 1, 2].map(i => xr(-58, -56 + i * 40, 30, 30, [XC.A, XC.G, XC.V][i], 6) + xl(`M-12 ${-41 + i * 40}H${56 - i * 12}`, XC.K, 8)).join(''))) }; },
+    // 4 · Horarios, papeles y estructura: sol y luna del turno, organigrama
+    4: () => ({ tint: '#F2F1FA', road: 'night', svg: svg(xbg('#F2F1FA')
+      + xg(290, 165, `<path d="M0 -74A74 74 0 0 0 0 74Z" fill="${XC.Y}"/><path d="M0 -74A74 74 0 0 1 0 74Z" fill="${XC.K}"/>` + xc(-30, 0, 17, '#fff') + xl('M-30 -32V-26M-30 26V32M-62 0H-56', '#fff', 5) + `<path d="M40 -22A24 24 0 1 0 52 18A20 20 0 1 1 40 -22Z" fill="#fff"/>`)
+      + xg(95, 480, xl('M0 -34V-2M-48 22V-2H48V22M0 -2V22', XC.K, 6) + xr(-26, -66, 52, 34, XC.A, 7) + xr(-68, 18, 40, 34, XC.P, 7) + xr(-20, 18, 40, 34, XC.G, 7) + xr(28, 18, 40, 34, XC.V, 7))) }),
+    // 5 · El sentido de trabajar: persona con brújula y casco
+    5: () => ({ tint: '#FAF0EC', road: 'trail', svg: svg(xbg('#FAF0EC')
+      + xg(290, 165, `<circle r="72" fill="#fff" stroke="${XC.P}" stroke-width="12"/>` + xl('M0 -56V-48M0 48V56M-56 0H-48M48 0H56', XC.K, 6) + `<g transform="rotate(32)"><path d="M0 -44L14 0H-14Z" fill="${XC.A}"/><path d="M0 44L14 0H-14Z" fill="${XC.K}"/></g>` + xc(0, 0, 7, '#fff'))
+      + xg(95, 485, `<path d="M-52 16A52 52 0 0 1 52 16Z" fill="${XC.Y}"/><path d="M-12 -36H12V4H-12Z" fill="#fff"/>` + xl('M-66 22H66', XC.Y, 14))) }),
+    // 6 · Lo que sentimos hacia el trabajo: caras de satisfacción y apretón de manos
+    6: () => ({ tint: '#EEF6F0', road: 'vine', svg: svg(xbg('#EEF6F0')
+      + face(240, 120, 36, 'sad', XC.A, .5) + face(325, 150, 42, 'neutral', XC.Y, .5) + face(260, 225, 48, 'joy', XC.G, .5)
+      + xg(95, 485, `<path d="M-40 -52H22L44 -30V56H-40Z" fill="#fff" stroke="${XC.P}" stroke-width="7"/>` + xl('M-22 -24H14M-22 -4H24', XC.K, 6) + xl('M-24 36Q-14 14 -8 32T10 30T28 28', XC.A, 6)) + heart(150, 455, 1.1, XC.A, .5)) }),
+    // 7 · Qué nos mueve a trabajar: montaña con meta y tres piezas
+    7: () => ({ tint: '#FBF5EA', road: 'crumbs', svg: svg(xbg('#FBF5EA')
+      + xg(290, 170, `<path d="M-96 72L-20 -44L14 8L36 -22L96 72Z" fill="${XC.P}"/><path d="M-20 -44L-42 -10L-22 -18L-8 -4L2 -10Z" fill="#fff"/>` + xl('M-20 -46V-92', XC.K, 6) + `<path d="M-18 -92H26L14 -76L26 -60H-18Z" fill="${XC.A}"/>`)
+      + xg(95, 480, `<circle cx="0" cy="-26" r="34" fill="${XC.Y}" opacity=".85"/><circle cx="-26" cy="20" r="34" fill="${XC.G}" opacity=".85"/><circle cx="26" cy="20" r="34" fill="${XC.V}" opacity=".85"/>`)) }),
+    // 8 · Motivar, elegir y evaluar: lupa sobre candidaturas y monedas
+    8: () => ({ tint: '#EEF1FA', road: 'bars', svg: svg(xbg('#EEF1FA')
+      + [0, 1, 2].map(i => pers(228 + i * 58, 190, 1.15, [XC.P, XC.A, XC.P][i], .5)).join('') + xg(286, 168, `<circle r="54" stroke="${XC.K}" stroke-width="11"/>` + xl('M40 40L82 82', XC.K, 16))
+      + xg(95, 485, [0, 1, 2].map(i => Array.from({ length: i + 1 }, (_, k) => `<ellipse cx="${-46 + i * 46}" cy="${40 - k * 22}" rx="21" ry="11" fill="${XC.Y}" stroke="${XC.K}" stroke-width="4"/>`).join('')).join('') + star(46, -34, 20, XC.A, 1))) }),
+    // 9 · Dirigir e influir: pieza de ajedrez y megáfono
+    9: () => ({ tint: '#FAF1F3', road: 'talk', svg: svg(xbg('#FAF1F3')
+      + xg(290, 165, xl('M0 -92V-64M-13 -79H13', XC.K, 9) + `<path d="M-40 -52Q0 -72 40 -52L22 42H-22Z" fill="${XC.V}"/>` + xr(-34, 42, 68, 16, XC.K, 5) + xr(-50, 60, 100, 20, XC.V, 7))
+      + xg(95, 480, `<path d="M-50 -16H-14L40 -48V48L-14 16H-50Z" fill="${XC.A}"/>` + xl('M-34 18L-24 50', XC.K, 13) + xl('M58 -26Q72 0 58 26', XC.Y, 8))) }),
+    // 10 · Líderes, situaciones y seguidores: bandada en V y timón
+    10: () => ({ tint: '#EAF3F6', road: 'water', svg: svg(xbg('#EAF3F6')
+      + xg(290, 160, [[0, -56, XC.A], [-36, -18, XC.P], [36, -18, XC.P], [-72, 20, XC.P], [72, 20, XC.P]].map(([x, y, c]) => xl(`M${x - 22} ${y - 8}Q${x - 10} ${y - 18} ${x} ${y}Q${x + 10} ${y - 18} ${x + 22} ${y - 8}`, c, 9)).join(''))
+      + xg(95, 480, [0, 45, 90, 135].map(a => `<g transform="rotate(${a})">${xl('M0 -66V66', XC.K, 8)}</g>`).join('') + `<circle r="42" stroke="${XC.Y}" stroke-width="14"/>` + xc(0, 0, 14, XC.Y))) }),
+    // 11 · Demandas y recursos: balanza con peso y batería
+    11: () => ({ tint: '#F1F5EC', road: 'beam', svg: svg(xbg('#F1F5EC')
+      + xg(290, 160, `<path d="M0 10L34 72H-34Z" fill="${XC.K}"/>` + xl('M-88 24L88 -8', XC.K, 10) + `<path d="M-82 -34H-40L-32 12L-90 22Z" fill="${XC.A}"/>` + xl('M-72 -34Q-72 -54 -61 -54Q-50 -54 -50 -34', XC.A, 8) + `<circle cx="62" cy="-34" r="28" fill="${XC.G}"/>` + xl('M50 -34L59 -24L75 -44', '#fff', 7))
+      + xg(95, 480, `<rect x="-60" y="-32" width="110" height="64" rx="10" fill="#fff" stroke="${XC.K}" stroke-width="7"/>` + xr(52, -13, 13, 26, XC.K, 4) + xr(-50, -22, 24, 44, XC.G, 4) + xr(-20, -22, 24, 44, XC.G, 4))) }),
+    // 12 · Explicar y prevenir el estrés laboral: cuerda tensa y paraguas
+    12: () => ({ tint: '#EFEFF8', road: 'ecg', svg: svg(xbg('#EFEFF8')
+      + xg(290, 165, `<path d="M-84 0A84 84 0 0 1 84 0Q70 -16 56 0Q42 -16 28 0Q14 -16 0 0Q-14 -16 -28 0Q-42 -16 -56 0Q-70 -16 -84 0Z" fill="${XC.P}"/>` + xl('M0 -84V-94M0 0V60Q0 78 -16 78T-32 62', XC.K, 8))
+      + xg(95, 480, xl('M-62 34H62', XC.K, 7) + xl('M-58 14H-32L-20 -44L0 26L16 -18L26 14H58', XC.A, 8))) }),
+    // 13 · Quemarse por el trabajo: cerilla consumida y hoja de bajas
+    13: () => ({ tint: '#FBEFE6', road: 'ink', svg: svg(xbg('#FBEFE6')
+      + xg(290, 165, [[-58, 1], [0, .66], [58, .32]].map(([x, k]) => xl(`M${x} 76V${f(76 - 104 * k)}`, XC.Y, 13) + (k > .9 ? xc(x, -30, 13, XC.K) : `<path d="M${x} ${f(34 - 104 * k)}Q${x + 22} ${f(62 - 104 * k)} ${x + 12} ${f(78 - 104 * k)}Q${x} ${f(88 - 104 * k)} ${x - 12} ${f(78 - 104 * k)}Q${x - 22} ${f(62 - 104 * k)} ${x} ${f(34 - 104 * k)}Z" fill="${XC.A}"/>`)).join(''))
+      + xg(95, 480, `<rect x="-60" y="-32" width="110" height="64" rx="10" fill="#fff" stroke="${XC.K}" stroke-width="7"/>` + xr(52, -13, 13, 26, XC.K, 4) + xr(-50, -22, 15, 44, XC.A, 4))) }),
+    // 14 · Trabajar con energía: rayo y espiral ascendente
+    14: () => ({ tint: '#FCF6E3', road: 'wave', svg: svg(xbg('#FCF6E3')
+      + xg(290, 165, xc(0, 0, 78, XC.G) + `<path d="M16 -60L-34 10H-4L-16 60L36 -14H6Z" fill="#fff"/>`)
+      + xg(95, 480, xl('M-8 52Q44 50 40 26Q34 6 -10 14Q-44 22 -34 0Q-24 -18 8 -14Q32 -10 26 -28Q20 -42 4 -40', XC.V, 9) + `<path d="M8 -62L-20 -40L8 -22Z" fill="${XC.V}"/>`)) }),
+    // 15 · Cultura y clima: iceberg y sol con nube
+    15: () => ({ tint: '#E8F2F6', road: 'dots', svg: svg(xbg('#E8F2F6')
+      + xg(290, 165, `<path d="M-30 -18L-8 -74L14 -52L34 -18Z" fill="#fff" stroke="${XC.P}" stroke-width="6"/><path d="M-66 -10H70L48 46L6 86L-40 52Z" fill="${XC.P}"/>` + xl('M-98 -14H98', XC.G, 7))
+      + xg(95, 480, xc(24, -20, 28, XC.Y) + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<g transform="translate(24 -20) rotate(${a})">${xl('M0 -38V-48', XC.Y, 6)}</g>`).join('') + `<path d="M-46 36A22 22 0 0 1 -42 -8A30 30 0 0 1 14 -6A22 22 0 0 1 26 36Z" fill="${XC.V}"/>`)) }),
+    // 16 · Cambiar una organización: mariposa y puente
+    16: () => ({ tint: '#F3EFF7', road: 'ribbon', svg: svg(xbg('#F3EFF7')
+      + xg(290, 160, `<path d="M0 -6Q-30 -74 -72 -54Q-92 -14 0 8Z" fill="${XC.A}"/><path d="M0 -6Q30 -74 72 -54Q92 -14 0 8Z" fill="${XC.A}"/><path d="M0 8Q-60 10 -50 48Q-24 76 0 18Z" fill="${XC.Y}"/><path d="M0 8Q60 10 50 48Q24 76 0 18Z" fill="${XC.Y}"/>` + xl('M0 -24V44M0 -24L-16 -52M0 -24L16 -52', XC.K, 8))
+      + xg(95, 485, xl('M-76 20H76', XC.K, 9) + xl('M-38 -44V48M38 -44V48', XC.P, 11) + xl('M-76 14Q-52 -8 -38 -44Q0 34 38 -44Q52 -8 76 14M-18 4V18M0 10V18M18 4V18', XC.P, 5))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2731,5 +2798,6 @@
     'salud': n => cache['sa' + n] || (cache['sa' + n] = SA[n] ? SA[n]() : null),
     'psicofarmacologia': n => cache['pf' + n] || (cache['pf' + n] = PF[n] ? PF[n]() : null),
     'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null),
-    'metodos': n => cache['mt' + n] || (cache['mt' + n] = XM[n] ? XM[n]() : null) };
+    'metodos': n => cache['mt' + n] || (cache['mt' + n] = XM[n] ? XM[n]() : null),
+    'trabajo': n => cache['tr' + n] || (cache['tr' + n] = XO[n] ? XO[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);

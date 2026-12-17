@@ -42,7 +42,7 @@ window.SP_CATALOG = {
     { id: 'clinica', t: 'Psicología Clínica', area: 'clin', estado: 'ok', color: 2, hue: 205 },
     { id: 'salud', t: 'Psicología de la Salud', area: 'clin', estado: 'ok', color: 1, hue: 162 },
     { id: 'pensamiento', t: 'Psicología del Pensamiento', area: 'basicos', estado: 'ok', color: 5, hue: 52 },
-    { id: 'trabajo', t: 'Psicología del Trabajo y las Organizaciones', area: 'apl', estado: 'soon' },
+    { id: 'trabajo', t: 'Psicología del Trabajo y las Organizaciones', area: 'apl', estado: 'ok', color: 4, hue: 341 },
     { id: 'psicofarmacologia', t: 'Psicofarmacología', area: 'bio', estado: 'ok', color: 3, hue: 142 },
     { id: 'psicometria', t: 'Psicometría', area: 'met', estado: 'ok', color: 2, hue: 82 },
     { id: 'infantil', t: 'Valoración e Intervención en Psicología Infantil', area: 'clin', estado: 'soon' },
@@ -65,7 +65,7 @@ window.SP_CATALOG = {
         { t: 'Clínica, salud e intervención', courses: ['clinica', 'intervencion', 'tept', 'salud', 'infantil'] },
         { t: 'Evaluación y personalidad', courses: ['evaluacion-1', 'evaluacion-2', 'personalidad-1', 'personalidad-2'] },
         { t: 'Procesos básicos', courses: ['aprendizaje', 'memoria', 'atencion-percepcion', 'motivacion-emocion', 'pensamiento', 'lenguaje'] },
-        { t: 'Desarrollo y social', courses: ['desarrollo-infancia', 'desarrollo-adulto', 'social', 'interaccion-social', 'educativa'] },
+        { t: 'Desarrollo y social', courses: ['desarrollo-infancia', 'desarrollo-adulto', 'social', 'interaccion-social', 'trabajo', 'educativa'] },
         { t: 'Metodología', courses: ['metodos', 'estadistica-1', 'estadistica-2', 'psicometria'] },
         { t: 'Historia, profesión y deontología', courses: ['historia'] }
       ] },
