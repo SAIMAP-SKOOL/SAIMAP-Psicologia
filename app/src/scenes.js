@@ -2628,6 +2628,80 @@
       s += `<g opacity=".52" transform="translate(95 485)"><path d="M0 -64L54 -44V4C54 36 28 56 0 68C-28 56 -54 36 -54 4V-44Z" fill="#5FA47A"/><path d="M-22 0l16 18l30 -36" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
       return { tint: '#F0F2F9', road: 'crumbs', svg: svg(s) }; }
   };
+  // ---------- Métodos y Diseños de Investigación ----------
+  const XC = { P: '#2D5A7B', A: '#C8553D', G: '#5FA47A', Y: '#E0A83A', V: '#7A5BA8', K: '#26323A' };
+  const xbg = c => `<rect width="400" height="600" fill="${c}"/>`;
+  const xg = (x, y, body, s, rot) => `<g transform="translate(${x} ${y}) scale(${s || 1}) rotate(${rot || 0})" opacity=".5" fill="none" stroke-linecap="round" stroke-linejoin="round">${body}</g>`;
+  const xc = (x, y, r, c) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+  const xr = (x, y, w, h, c, rx) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx || 5}" fill="${c}"/>`;
+  const xl = (d, c, w) => `<path d="${d}" stroke="${c}" stroke-width="${w || 7}"/>`;
+  const xt = (x, y, t, c, z) => `<text x="${x}" y="${y}" font-family="Arial, sans-serif" font-weight="700" font-size="${z || 34}" fill="${c}" text-anchor="middle">${t}</text>`;
+  const XM = {
+    // 1 · Pensar como científico: lupa sobre una interrogación y matraz
+    1: () => ({ tint: '#EEF3F8', road: 'crumbs', svg: svg(xbg('#EEF3F8')
+      + xg(290, 155, `<circle r="60" fill="#fff" stroke="${XC.P}" stroke-width="12"/>` + xl('M44 44L88 92', XC.P, 18) + xl('M-18 -16Q-18 -36 1 -36Q21 -36 21 -18Q21 -4 1 4V13', XC.A, 10) + xc(1, 32, 6, XC.A))
+      + xg(92, 480, `<path d="M-14 -62V-20L-46 44Q-52 58 -36 58H36Q52 58 46 44L14 -20V-62" fill="#fff" stroke="${XC.K}" stroke-width="7"/><path d="M-30 18H30L42 44Q46 52 36 52H-36Q-46 52 -42 44Z" fill="${XC.G}"/>` + xl('M-22 -64H22', XC.K, 8) + xc(-8, 34, 6, '#fff') + xc(12, 28, 4, '#fff'))) }),
+    // 2 · De la pregunta a la hipótesis: ciclo de flechas y camino entre variables
+    2: () => ({ tint: '#FBF3E6', road: 'trail', svg: svg(xbg('#FBF3E6')
+      + xg(290, 165, [[XC.P, 0], [XC.A, 90], [XC.G, 180], [XC.Y, 270]].map(([c, a]) => `<g transform="rotate(${a})">${xl('M12 -66A67 67 0 0 1 62 -26', c, 13)}<path d="M74 -32L50 -24L68 -6Z" fill="${c}"/></g>`).join('') + xc(0, 0, 18, XC.V))
+      + xg(95, 480, xl('M-38 0H32M20 -12L34 0L20 12', XC.K, 6) + xc(-52, 0, 24, XC.P) + xc(58, 0, 24, XC.A) + xt(-52, 10, 'X', '#fff', 28) + xt(58, 10, 'Y', '#fff', 28))) }),
+    // 3 · Ética e informe: hoja firmada y candado abierto
+    3: () => ({ tint: '#F3EFF7', road: 'ink', svg: svg(xbg('#F3EFF7')
+      + card(290, 160, 128, 168, 6, XC.V, .5, 6) + xg(290, 160, xl('M-34 58Q-22 34 -14 56T10 54T38 48', XC.A, 6))
+      + xg(95, 485, xl('M-24 -12V-40A25 25 0 0 1 25 -46', XC.K, 11) + xr(-40, -14, 80, 66, XC.Y, 10) + xc(0, 14, 9, XC.K) + xl('M0 16V32', XC.K, 8))) }),
+    // 4 · Qué significa causar: fichas de dominó y confundido
+    4: () => ({ tint: '#EDF4F1', road: 'chain', svg: svg(xbg('#EDF4F1')
+      + xg(285, 170, [[-72, 38, XC.A], [-34, 26, XC.Y], [2, 14, XC.G], [36, 4, XC.P], [68, 0, XC.V]].map(([x, a, c]) => `<g transform="translate(${x} 50) rotate(${a})">${xr(-9, -86, 18, 86, c, 5)}</g>`).join('') + xl('M-92 54H92', XC.K, 6))
+      + xg(95, 480, xl('M-8 -36L-36 22M8 -36L36 22', XC.K, 6) + xc(0, -48, 24, XC.A) + xc(-44, 38, 22, XC.P) + xc(44, 38, 22, XC.G))) }),
+    // 5 · Caja de herramientas: maletín, y dado del sorteo
+    5: () => ({ tint: '#FAF0EC', road: 'dice', svg: svg(xbg('#FAF0EC')
+      + xg(290, 165, xl('M-28 -34V-54Q-28 -64 -18 -64H18Q28 -64 28 -54V-34', XC.K, 10) + xr(-82, -34, 164, 98, XC.A, 12) + xr(-82, 2, 164, 12, XC.K, 1) + xr(-14, -6, 28, 30, XC.Y, 5))
+      + die(72, 470, 1.5, -12, 5, XC.P) + die(140, 515, 1.2, 14, 3, XC.G)) }),
+    // 6 · Cuánto vale una conclusión: balanza y escudo
+    6: () => ({ tint: '#F2F1FA', road: 'beam', svg: svg(xbg('#F2F1FA')
+      + xg(290, 160, xl('M0 -66V70M-40 72H40M-70 -44L70 -58', XC.K, 8) + xl('M-70 -44L-92 14M-70 -44L-48 14M70 -58L48 -2M70 -58L92 -2', XC.K, 4) + `<path d="M-98 14H-42Q-46 42 -70 42T-98 14Z" fill="${XC.P}"/><path d="M42 -2H98Q94 26 70 26T42 -2Z" fill="${XC.Y}"/>`)
+      + xg(95, 480, `<path d="M0 -62Q28 -44 54 -44Q56 28 0 62Q-56 28 -54 -44Q-28 -44 0 -62Z" fill="${XC.G}"/>` + xl('M-22 0L-5 18L26 -18', '#fff', 11))) }),
+    // 7 · Decidir qué y cómo observar: prismáticos y plantilla
+    7: () => ({ tint: '#EAF2F4', road: 'pegs', svg: svg(xbg('#EAF2F4')
+      + xg(290, 155, `<path d="M-66 -58H-26L-12 34H-84Z" fill="${XC.P}"/><path d="M26 -58H66L84 34H12Z" fill="${XC.P}"/>` + xr(-16, -34, 32, 30, XC.K, 5) + `<circle cx="-48" cy="38" r="36" fill="#fff" stroke="${XC.K}" stroke-width="9"/><circle cx="48" cy="38" r="36" fill="#fff" stroke="${XC.K}" stroke-width="9"/>` + xc(-48, 38, 14, XC.A) + xc(48, 38, 14, XC.A))
+      + xg(95, 480, xr(-58, -64, 116, 128, '#fff', 9) + [-42, -8, 26].map((y, i) => xr(-44, y, 24, 24, [XC.G, XC.Y, XC.A][i], 5) + xl(`M-8 ${y + 12}H${40 - i * 8}`, XC.K, 6)).join('') + xl('M-40 -30L-34 -24L-24 -38', '#fff', 5))) }),
+    // 8 · Datos fiables: dos observadores de acuerdo y tira de registro
+    8: () => ({ tint: '#FBF5EA', road: 'talk', svg: svg(xbg('#FBF5EA')
+      + pers(240, 190, 1.5, XC.P, .5) + pers(340, 190, 1.5, XC.A, .5) + bubble(215, 70, 66, 46, XC.P, .45) + bubble(307, 70, 66, 46, XC.A, .45, 'r') + xg(290, 93, xl('M-52 0L-44 8L-30 -8M40 0L48 8L62 -8', '#fff', 6))
+      + xg(98, 480, [0, 1].map(j => [0, 1, 2, 3, 4].map(i => xr(-68 + i * 28, -36 + j * 40, 24, 32, [[1, 0, 1, 1, 0], [1, 0, 1, 0, 0]][j][i] ? [XC.P, XC.A][j] : '#fff', 4)).join('')).join(''))) }),
+    // 9 · Comparar grupos distintos: dos grupos y tubos de ensayo
+    9: () => ({ tint: '#EEF6F0', road: 'street', svg: svg(xbg('#EEF6F0')
+      + [0, 1, 2, 3].map(i => pers(215 + (i % 2) * 38, 120 + (i >> 1) * 66, .95, XC.P, .5) + pers(322 + (i % 2) * 38, 120 + (i >> 1) * 66, .95, XC.Y, .5)).join('') + xg(288, 145, xl('M0 -70V82', XC.K, 5))
+      + xg(95, 480, [[-40, XC.A, 8], [0, XC.G, -14], [40, XC.V, 22]].map(([x, c, h]) => `<path d="M${x - 13} -58V36A13 13 0 0 0 ${x + 13} 36V-58" fill="#fff" stroke="${XC.K}" stroke-width="5"/><path d="M${x - 10} ${h}V36A10 10 0 0 0 ${x + 10} 36V${h}Z" fill="${c}"/>`).join('') + xl('M-64 -60H64', XC.K, 7))) }),
+    // 10 · Cada persona, su propio control: persona que se repite y cuadrado latino
+    10: () => ({ tint: '#EEF1FA', road: 'ribbon', svg: svg(xbg('#EEF1FA')
+      + pers(290, 165, 2, XC.V, .5) + xg(290, 150, xl('M-72 26A78 78 0 0 1 60 -50M72 -6A78 78 0 0 1 -20 72', XC.A, 10) + `<path d="M48 -70L76 -46L44 -32Z" fill="${XC.A}"/><path d="M-12 54L-38 76L-8 90Z" fill="${XC.A}"/>`)
+      + xg(95, 480, [0, 1, 2].map(i => [0, 1, 2].map(j => xr(-57 + j * 40, -57 + i * 40, 34, 34, [XC.P, XC.Y, XC.G][(i + j) % 3], 6) + xt(-40 + j * 40, -32 + i * 40, 'ABC'[(i + j) % 3], '#fff', 22)).join('')).join(''))) }),
+    // 11 · Varios factores a la vez: líneas que se cruzan y tabla 2 × 2
+    11: () => ({ tint: '#FAF1F3', road: 'grid', svg: svg(paper('#FAF1F3', '#F0DFE4', 25)
+      + xg(290, 165, xl('M-78 -78V74H82', XC.K, 7) + xl('M-50 40L56 -52', XC.P, 9) + xl('M-50 -44L56 34', XC.A, 9) + [[-50, 40, XC.P], [56, -52, XC.P], [-50, -44, XC.A], [56, 34, XC.A]].map(a => xc(a[0], a[1], 12, a[2])).join(''))
+      + xg(95, 480, xr(-58, -58, 55, 55, XC.G, 8) + xr(3, -58, 55, 55, XC.Y, 8) + xr(-58, 3, 55, 55, XC.V, 8) + xr(3, 3, 55, 55, XC.P, 8))) }),
+    // 12 · Evaluar sin asignación aleatoria: serie con corte y escalón
+    12: () => ({ tint: '#F1F5EC', road: 'ruler', svg: svg(xbg('#F1F5EC')
+      + xg(290, 165, xl('M-84 -34L-62 -42L-40 -32L-18 -44', XC.A, 8) + xl('M18 30L40 22L62 36L84 24', XC.G, 8) + [[-84, -34], [-62, -42], [-40, -32], [-18, -44]].map(p => xc(p[0], p[1], 9, XC.A)).join('') + [[18, 30], [40, 22], [62, 36], [84, 24]].map(p => xc(p[0], p[1], 9, XC.G)).join('') + `<path d="M0 -82V82" stroke="${XC.K}" stroke-width="6" stroke-dasharray="10 12"/>`)
+      + xg(95, 480, xl('M-60 44H60M-60 44V-50', XC.K, 6) + xl('M-50 28L-4 6', XC.P, 8) + xl('M6 -26L54 -48', XC.Y, 8))) }),
+    // 13 · Experimentar con un solo caso: una persona y fases ABAB
+    13: () => ({ tint: '#FBF3E6', road: 'bars', svg: svg(xbg('#FBF3E6')
+      + xg(290, 150, ['A', 'B', 'A', 'B'].map((t, i) => xr(-88 + i * 45, -70, 41, 140, i % 2 ? XC.Y : '#fff', 6) + xt(-68 + i * 45, -42, t, XC.K, 24)).join('') + xl('M-80 6L-66 -4L-54 4M-36 46L-22 54L-10 48M10 8L24 -2L36 6M54 48L68 56L80 50', XC.A, 7))
+      + pers(95, 500, 2, XC.P, .5)) }),
+    // 14 · Partir de diferencias que ya existen: reloj de arena y tres edades
+    14: () => ({ tint: '#EFEFF8', road: 'vine', svg: svg(xbg('#EFEFF8')
+      + xg(290, 160, `<path d="M-44 -70H44Q44 -22 8 0Q44 22 44 70H-44Q-44 22 -8 0Q-44 -22 -44 -70Z" fill="#fff" stroke="${XC.P}" stroke-width="8"/><path d="M-32 -40H32Q24 -18 0 -4Q-24 -18 -32 -40ZM-34 62Q-28 32 0 30T34 62Z" fill="${XC.Y}"/>` + xl('M0 0V30', XC.Y, 5) + xl('M-56 -74H56M-56 74H56', XC.K, 10))
+      + pers(45, 525, .8, XC.G, .5) + pers(92, 515, 1.15, XC.A, .5) + pers(150, 505, 1.5, XC.V, .5)) }),
+    // 15 · Preguntar a una población: urna con papeleta y muestra
+    15: () => { const r = rng(1315); return { tint: '#EAF3F6', road: 'dots', svg: svg(xbg('#EAF3F6')
+      + xg(290, 165, `<g transform="rotate(8)">${xr(-30, -92, 60, 66, '#fff', 4)}${xl('M-14 -72H14M-14 -56H8', XC.A, 6)}</g>` + xr(-70, -34, 140, 100, XC.P, 8) + xr(-38, -28, 76, 10, XC.K, 4) + xl('M-22 22L-6 38L26 4', '#fff', 11))
+      + crowd(r, 9, 40, 445, 120, 85, [XC.G, XC.Y, XC.V, XC.A], .62, .5)) }; },
+    // 16 · Analizar e integrar: piezas que encajan y árbol de decisión
+    16: () => ({ tint: '#F5F1E8', road: 'rope', svg: svg(xbg('#F5F1E8')
+      + xg(290, 160, `<path d="M-76 -40H-8V-14A14 14 0 1 1 -8 14V40H-76Z" fill="${XC.P}"/><path d="M0 -40H76V40H0V22A22 22 0 1 0 0 -22Z" fill="${XC.A}" transform="translate(8 0)"/>`)
+      + xg(95, 480, xl('M0 -40V-18M-42 14V-18H42V14', XC.K, 6) + xr(-24, -66, 48, 30, XC.V, 7) + xr(-64, 12, 44, 34, XC.G, 7) + xr(20, 12, 44, 34, XC.Y, 7))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2656,5 +2730,6 @@
     'tept': n => cache['tp' + n] || (cache['tp' + n] = TP[n] ? TP[n]() : null),
     'salud': n => cache['sa' + n] || (cache['sa' + n] = SA[n] ? SA[n]() : null),
     'psicofarmacologia': n => cache['pf' + n] || (cache['pf' + n] = PF[n] ? PF[n]() : null),
-    'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null) };
+    'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null),
+    'metodos': n => cache['mt' + n] || (cache['mt' + n] = XM[n] ? XM[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);

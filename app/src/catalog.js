@@ -38,7 +38,7 @@ window.SP_CATALOG = {
     { id: 'fisiologica', t: 'Psicología Fisiológica', area: 'bio', estado: 'ok', color: 3, hue: 215 },
     { id: 'psicopatologia', t: 'Psicopatología', area: 'clin', estado: 'ok', color: 1, hue: 70 },
     { id: 'intervencion', t: 'Intervención y Tratamientos Psicológicos', area: 'clin', estado: 'ok', color: 4, hue: 307 },
-    { id: 'metodos', t: 'Métodos y Diseños de Investigación', area: 'met', estado: 'soon' },
+    { id: 'metodos', t: 'Métodos y Diseños de Investigación', area: 'met', estado: 'ok', color: 5, hue: 240 },
     { id: 'clinica', t: 'Psicología Clínica', area: 'clin', estado: 'ok', color: 2, hue: 205 },
     { id: 'salud', t: 'Psicología de la Salud', area: 'clin', estado: 'ok', color: 1, hue: 162 },
     { id: 'pensamiento', t: 'Psicología del Pensamiento', area: 'basicos', estado: 'ok', color: 5, hue: 52 },

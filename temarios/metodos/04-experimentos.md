@@ -240,7 +240,7 @@ Ante un arrastre previsible hay tres salidas:
 - **Intercalar una tarea neutra** que ayude a borrar la estrategia o el estado previos.
 - **Pasar a un diseño entre grupos**, la opción más segura si el cambio es duradero.
 
-Una comprobación sencilla consiste en mirar los resultados **por orden**. Si la diferencia entre A y B cambia mucho según cuál fue primero, hay motivos para sospechar. También puede compararse solo la primera condición de cada persona: equivale a un diseño entre grupos, libre de arrastre aunque con menos potencia.
+Una comprobación sencilla consiste en mirar los resultados **por orden**. Si la diferencia entre A y B cambia mucho según cuál fue primero, hay motivos para sospechar de un efecto de posición o de un arrastre. También puede compararse solo la primera condición de cada persona: equivale a un diseño entre grupos, libre de arrastre aunque con menos potencia.
 
 ### 10.3 Contrabalancear
 
