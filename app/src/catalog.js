@@ -18,7 +18,7 @@ window.SP_CATALOG = {
   // estado: 'ok' (disponible) | 'soon' (próximamente) · hue: tono (0-360) del color propio de la asignatura
   courses: [
     { id: 'bases-biologicas', t: 'Bases Biológicas del Comportamiento', area: 'bio', estado: 'ok', color: 1, hue: 201 },
-    { id: 'estadistica-1', t: 'Fundamentos de Estadística', area: 'met', estado: 'ok', color: 2, hue: 168 },
+    { id: 'estadistica-1', t: 'Fundamentos de Estadística', area: 'met', estado: 'ok', color: 2, hue: 177 },
     { id: 'motivacion-emocion', t: 'Motivación y Emoción', area: 'basicos', estado: 'ok', color: 3, hue: 352 },
     { id: 'atencion-percepcion', t: 'Psicología de la Atención y la Percepción', area: 'basicos', estado: 'ok', color: 4, hue: 272 },
     { id: 'interaccion-social', t: 'Psicología de la Interacción Social', area: 'soc', estado: 'ok', color: 5, hue: 186 },
@@ -45,7 +45,7 @@ window.SP_CATALOG = {
     { id: 'trabajo', t: 'Psicología del Trabajo y las Organizaciones', area: 'apl', estado: 'ok', color: 4, hue: 341 },
     { id: 'psicofarmacologia', t: 'Psicofarmacología', area: 'bio', estado: 'ok', color: 3, hue: 142 },
     { id: 'psicometria', t: 'Psicometría', area: 'met', estado: 'ok', color: 2, hue: 82 },
-    { id: 'infantil', t: 'Valoración e Intervención en Psicología Infantil', area: 'clin', estado: 'soon' },
+    { id: 'infantil', t: 'Valoración e Intervención en Psicología Infantil', area: 'clin', estado: 'ok', color: 2, hue: 177 },
     { id: 'penitenciaria', t: 'Psicología Penitenciaria', area: 'apl', estado: 'ok', color: 5, hue: 110 },
     { id: 'tept', t: 'Trastorno de Estrés Postraumático', area: 'clin', estado: 'ok', color: 3, hue: 330 }
   ],

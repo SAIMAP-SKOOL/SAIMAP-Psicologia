@@ -2769,6 +2769,74 @@
       + xg(290, 160, `<path d="M0 -6Q-30 -74 -72 -54Q-92 -14 0 8Z" fill="${XC.A}"/><path d="M0 -6Q30 -74 72 -54Q92 -14 0 8Z" fill="${XC.A}"/><path d="M0 8Q-60 10 -50 48Q-24 76 0 18Z" fill="${XC.Y}"/><path d="M0 8Q60 10 50 48Q24 76 0 18Z" fill="${XC.Y}"/>` + xl('M0 -24V44M0 -24L-16 -52M0 -24L16 -52', XC.K, 8))
       + xg(95, 485, xl('M-76 20H76', XC.K, 9) + xl('M-38 -44V48M38 -44V48', XC.P, 11) + xl('M-76 14Q-52 -8 -38 -44Q0 34 38 -44Q52 -8 76 14M-18 4V18M0 10V18M18 4V18', XC.P, 5))) }),
   };
+  // ===== Valoración e Intervención en Psicología Infantil =====
+  const XI = {
+    // 1 · Cómo se ordena el malestar infantil: cajones etiquetados y flechas hacia dentro y hacia fuera
+    1: () => ({ tint: '#EEF3F8', road: 'grid', svg: svg(xbg('#EEF3F8')
+      + xg(290, 165, xr(-74, -84, 148, 168, XC.P, 10) + [0, 1, 2].map(i => xr(-60, -70 + i * 52, 120, 42, '#fff', 6) + xr(-16, -54 + i * 52, 32, 10, [XC.A, XC.Y, XC.G][i], 4)).join(''))
+      + xg(95, 480, `<circle r="30" fill="${XC.V}"/>` + xl('M-70 -40L-36 -16M-70 40L-36 16', XC.P, 7) + xl('M36 -16L70 -40M36 16L70 40', XC.A, 7) + `<path d="M-38 -26L-30 -10L-46 -8Z" fill="${XC.P}"/><path d="M72 -46L68 -28L56 -40Z" fill="${XC.A}"/>`)) }),
+    // 2 · Evaluar es evaluar un contexto: tres bocadillos de informantes y casa con escuela
+    2: () => ({ tint: '#FBF3E6', road: 'talk', svg: svg(xbg('#FBF3E6')
+      + bubble(200, 80, 120, 56, XC.P, .5) + bubble(262, 160, 120, 56, XC.A, .5, 'r') + bubble(210, 240, 110, 52, XC.G, .5)
+      + xg(95, 480, `<path d="M-70 -10L-40 -40L-10 -10V44H-70Z" fill="${XC.Y}"/>` + xr(-48, 14, 16, 30, XC.K, 3) + `<path d="M6 -18H74V44H6Z" fill="${XC.V}"/><path d="M0 -18L40 -50L80 -18Z" fill="${XC.V}"/>` + [0, 1].map(i => xr(16 + i * 30, -4, 18, 18, '#fff', 3)).join('') + xl('M40 -50V-70', XC.K, 5) + `<path d="M40 -70H58L52 -62L58 -54H40Z" fill="${XC.A}"/>`)) }),
+    // 3 · Anorexia y bulimia: plato con cubiertos y familia en la mesa
+    3: () => ({ tint: '#F3EFF7', road: 'dots', svg: svg(xbg('#F3EFF7')
+      + xg(278, 165, `<circle r="70" fill="#fff" stroke="${XC.V}" stroke-width="10"/><circle r="40" fill="none" stroke="${XC.V}" stroke-width="5"/>` + xl('M-100 -50V50M-110 -50V-14M-90 -50V-14', XC.K, 6) + xl('M100 -50V50', XC.K, 7) + `<path d="M100 -50Q116 -20 100 4Z" fill="${XC.K}"/>`)
+      + pers(50, 500, 1.05, XC.A, .5) + pers(100, 488, 1.3, XC.P, .5) + pers(150, 500, 1.05, XC.G, .5) + xg(100, 530, xl('M-80 0H80', XC.K, 9))) }),
+    // 4 · Más allá de la delgadez: manzana y cuchara con lupa
+    4: () => ({ tint: '#EDF4F1', road: 'crumbs', svg: svg(xbg('#EDF4F1')
+      + xg(290, 170, `<path d="M0 -40Q-40 -70 -66 -30Q-86 20 -40 64Q-18 82 0 66Q18 82 40 64Q86 20 66 -30Q40 -70 0 -40Z" fill="${XC.A}"/>` + xl('M0 -40Q-2 -66 10 -84', XC.K, 7) + `<path d="M8 -70Q36 -90 50 -70Q30 -56 8 -70Z" fill="${XC.G}"/>`)
+      + xg(95, 480, `<ellipse cx="-24" cy="-20" rx="26" ry="34" fill="${XC.Y}"/>` + xl('M-14 10L40 56', XC.Y, 12) + `<circle cx="40" cy="-30" r="22" stroke="${XC.P}" stroke-width="8"/>` + xl('M56 -14L72 2', XC.P, 10))) }),
+    // 5 · Mojar la cama: luna con estrellas y gota
+    5: () => ({ tint: '#ECEEF8', road: 'night', svg: svg(xbg('#ECEEF8')
+      + xg(290, 160, `<path d="M20 -74A74 74 0 1 0 60 44A60 60 0 1 1 20 -74Z" fill="${XC.Y}"/>`) + star(220, 90, 16, XC.V, .5) + star(360, 250, 12, XC.P, .5) + star(230, 250, 10, XC.Y, .5)
+      + xg(95, 480, `<path d="M0 -56Q34 -6 34 20A34 34 0 0 1 -34 20Q-34 -6 0 -56Z" fill="${XC.P}"/>` + `<path d="M-14 10Q-16 26 -2 30" stroke="#fff" stroke-width="6"/>`)) }),
+    // 6 · Escapes de heces: calendario de pegatinas y reloj
+    6: () => ({ tint: '#FBF0EA', road: 'ruler', svg: svg(xbg('#FBF0EA')
+      + xg(290, 165, xr(-80, -76, 160, 152, '#fff', 10) + `<rect x="-80" y="-76" width="160" height="152" rx="10" stroke="${XC.K}" stroke-width="7"/>` + xr(-80, -76, 160, 30, XC.A, 8) + xl('M-50 -88V-64M50 -88V-64', XC.K, 8))
+      + [0, 1, 2, 3].map(i => [0, 1, 2].map(j => (i + j) % 3 ? star(240 + i * 34, 152 + j * 36, 12, [XC.Y, XC.G][(i + j) % 2], .5) : '').join('')).join('')
+      + xg(95, 480, `<circle r="50" fill="#fff" stroke="${XC.P}" stroke-width="10"/>` + xl('M0 0V-32M0 0L22 12', XC.K, 7) + xc(0, 0, 6, XC.K))) }),
+    // 7 · Entender el TDAH: remolino y chispas de energía
+    7: () => ({ tint: '#FCF5E4', road: 'wave', svg: svg(xbg('#FCF5E4')
+      + xg(290, 165, xl('M4 6Q-14 6 -14 -10Q-14 -32 10 -32Q40 -32 40 0Q40 36 0 36Q-48 36 -48 -10Q-48 -66 8 -66Q72 -66 74 0', XC.P, 11) + `<path d="M64 6L86 6L74 -14Z" fill="${XC.P}"/>`)
+      + xg(95, 480, `<path d="M10 -64L-26 4H0L-10 64L34 -12H8Z" fill="${XC.Y}" stroke="${XC.K}" stroke-width="4"/>`) + star(160, 455, 12, XC.A, .5) + star(40, 420, 9, XC.V, .5)) }),
+    // 8 · Ayudar en el TDAH: semáforo y estrella de recompensa
+    8: () => ({ tint: '#EEF6F0', road: 'chain', svg: svg(xbg('#EEF6F0')
+      + xg(290, 160, xr(-38, -96, 76, 176, XC.K, 16) + xc(0, -58, 22, XC.A) + xc(0, -8, 22, XC.Y) + xc(0, 42, 22, XC.G) + xl('M0 80V110', XC.K, 10))
+      + star(95, 480, 52, XC.Y, .55) + xg(95, 480, xl('M-60 60H60', XC.K, 6))) }),
+    // 9 · Miedos y ansiedad: sombra bajo la cama y linterna
+    9: () => ({ tint: '#E9EAF5', road: 'night', svg: svg(xbg('#E9EAF5')
+      + xg(290, 165, xr(-90, -10, 180, 40, XC.P, 8) + xr(-90, -44, 40, 34, '#fff', 8) + xl('M-80 30V60M80 30V60', XC.K, 8) + `<path d="M-50 60Q-40 34 -20 46Q0 30 20 46Q40 34 50 60Z" fill="${XC.K}"/>` + xc(-14, 50, 4, '#fff') + xc(14, 50, 4, '#fff'))
+      + xg(95, 480, `<path d="M-50 -14L-10 -14L-10 14L-50 14Z" fill="${XC.V}"/><path d="M-10 -22L10 -30V30L-10 22Z" fill="${XC.V}"/><path d="M14 -30L78 -60V60L14 30Z" fill="${XC.Y}" opacity=".7"/>`)) }),
+    // 10 · Tratar la ansiedad: escalera con termómetro del miedo
+    10: () => ({ tint: '#EAF3F6', road: 'ruler', svg: svg(xbg('#EAF3F6')
+      + xg(290, 165, [0, 1, 2, 3, 4].map(i => xr(-90 + i * 36, 40 - i * 30, 40, 30 + i * 30, [XC.G, XC.G, XC.Y, XC.A, XC.A][i], 4)).join('') + pers(-70, 24, .7, XC.K, 1))
+      + xg(95, 480, xr(-12, -70, 24, 110, '#fff', 12) + `<rect x="-12" y="-70" width="24" height="110" rx="12" stroke="${XC.K}" stroke-width="6"/>` + xc(0, 46, 22, XC.A) + xr(-5, -20, 10, 60, XC.A, 4) + xl('M18 -50H32M18 -20H32M18 10H32', XC.K, 5))) }),
+    // 11 · Depresión en la infancia y la adolescencia: nube con lluvia y sol que asoma
+    11: () => ({ tint: '#EEF1F6', road: 'water', svg: svg(xbg('#EEF1F6')
+      + xg(300, 150, xc(40, -30, 34, XC.Y) + `<path d="M-80 30A28 28 0 0 1 -66 -22A40 40 0 0 1 8 -30A30 30 0 0 1 40 30Z" fill="${XC.P}"/>` + [-50, -20, 10].map(x => xl(`M${x} 50L${x - 8} 74`, XC.P, 6)).join(''))
+      + xg(95, 480, `<path d="M0 50V-10" stroke="${XC.G}" stroke-width="7"/><path d="M0 0Q-40 -10 -40 -44Q-4 -40 0 0Z" fill="${XC.G}"/><path d="M0 -14Q30 -24 34 -54Q4 -50 0 -14Z" fill="${XC.G}"/>` + xl('M-40 52H40', XC.K, 7))) }),
+    // 12 · Suicidio y autolesión: faro y teléfono de ayuda
+    12: () => ({ tint: '#F6F0EE', road: 'beam', svg: svg(xbg('#F6F0EE')
+      + xg(290, 165, `<path d="M-26 80L-16 -40H16L26 80Z" fill="#fff" stroke="${XC.A}" stroke-width="7"/>` + xr(-18, 0, 36, 16, XC.A, 2) + xr(-22, 40, 44, 16, XC.A, 2) + xr(-22, -66, 44, 26, XC.Y, 4) + `<path d="M-12 -80H12L0 -94Z" fill="${XC.K}"/><path d="M22 -60L100 -92V-20Z" fill="${XC.Y}" opacity=".7"/>`)
+      + xg(95, 480, `<path d="M-40 -40Q-50 -30 -40 -10Q-20 30 20 46Q36 52 44 40L30 24Q22 18 14 26Q-10 16 -22 -8Q-14 -16 -20 -24L-30 -42Q-36 -46 -40 -40Z" fill="${XC.G}"/>` + xt(30, -16, '024', XC.K, 28))) }),
+    // 13 · Comprender el autismo: símbolo de infinito y auriculares
+    13: () => ({ tint: '#F4EFF8', road: 'vine', svg: svg(xbg('#F4EFF8')
+      + xg(290, 165, xl('M0 0C-30 -50 -90 -50 -90 0C-90 50 -30 50 0 0C30 -50 90 -50 90 0C90 50 30 50 0 0', XC.V, 16))
+      + xg(95, 480, xl('M-44 10V-6A44 44 0 0 1 44 -6V10', XC.K, 10) + xr(-58, 2, 28, 44, XC.A, 10) + xr(30, 2, 28, 44, XC.A, 10))) }),
+    // 14 · Apoyos en el autismo: tablero de pictogramas y agenda visual
+    14: () => ({ tint: '#EDF5F1', road: 'grid', svg: svg(xbg('#EDF5F1')
+      + xg(290, 160, xr(-90, -76, 180, 152, '#fff', 12) + `<rect x="-90" y="-76" width="180" height="152" rx="12" stroke="${XC.P}" stroke-width="7"/>` + [0, 1, 2].map(i => [0, 1].map(j => xr(-74 + i * 54, -60 + j * 64, 42, 50, [XC.A, XC.G, XC.Y, XC.V, XC.P, XC.A][i + j * 3], 6)).join('')).join(''))
+      + xg(95, 480, [0, 1, 2].map(i => xr(-24, -60 + i * 40, 48, 32, [XC.Y, XC.G, XC.V][i], 6) + xl(`M34 ${-44 + i * 40}H54`, XC.K, 5)).join('') + xl('M-40 -60V60', XC.K, 6))) }),
+    // 15 · Infancias adversas: árbol con raíces y paraguas
+    15: () => ({ tint: '#F5F1E8', road: 'vine', svg: svg(xbg('#F5F1E8')
+      + xg(290, 160, xc(0, -40, 60, XC.G) + xc(-44, -10, 36, XC.G) + xc(44, -10, 36, XC.G) + xl('M0 0V70', XC.K, 16) + xl('M0 70Q-30 76 -50 96M0 70Q30 76 50 96M0 70V100', XC.K, 7))
+      + xg(95, 480, `<path d="M-66 0A66 66 0 0 1 66 0Q55 -12 44 0Q33 -12 22 0Q11 -12 0 0Q-11 -12 -22 0Q-33 -12 -44 0Q-55 -12 -66 0Z" fill="${XC.A}"/>` + xl('M0 0V50Q0 62 -12 62', XC.K, 7))) }),
+    // 16 · Psicosis de inicio temprano: ondas de sonido y brújula
+    16: () => ({ tint: '#EDF0F7', road: 'wave', svg: svg(xbg('#EDF0F7')
+      + xg(270, 165, xc(-40, 0, 26, XC.P) + [40, 70, 100].map((r, i) => xl(`M${-40 + r * .7} ${-r * .7}A${r} ${r} 0 0 1 ${-40 + r * .7} ${r * .7}`, [XC.V, XC.A, XC.Y][i], 8)).join(''))
+      + xg(95, 480, `<circle r="56" fill="#fff" stroke="${XC.K}" stroke-width="9"/>` + `<g transform="rotate(-28)"><path d="M0 -42L12 0H-12Z" fill="${XC.A}"/><path d="M0 42L12 0H-12Z" fill="${XC.P}"/></g>` + xc(0, 0, 6, '#fff'))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -2799,5 +2867,6 @@
     'psicofarmacologia': n => cache['pf' + n] || (cache['pf' + n] = PF[n] ? PF[n]() : null),
     'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null),
     'metodos': n => cache['mt' + n] || (cache['mt' + n] = XM[n] ? XM[n]() : null),
-    'trabajo': n => cache['tr' + n] || (cache['tr' + n] = XO[n] ? XO[n]() : null) };
+    'trabajo': n => cache['tr' + n] || (cache['tr' + n] = XO[n] ? XO[n]() : null),
+    'infantil': n => cache['in' + n] || (cache['in' + n] = XI[n] ? XI[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
