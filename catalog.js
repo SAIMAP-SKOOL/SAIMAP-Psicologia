@@ -13,12 +13,13 @@ window.SP_CATALOG = {
     { id: 'met', t: 'Metodología y psicometría', ico: 'chart' },
     { id: 'pers', t: 'Personalidad y evaluación', ico: 'id' },
     { id: 'clin', t: 'Psicopatología, clínica y salud', ico: 'heart' },
-    { id: 'apl', t: 'Psicología aplicada', ico: 'compass' }
+    { id: 'apl', t: 'Psicología aplicada', ico: 'compass' },
+    { id: 'trauma', t: 'Trauma e intervención especializada', ico: 'heart' }
   ],
   // estado: 'ok' (disponible) | 'soon' (próximamente) · hue: tono (0-360) del color propio de la asignatura
   courses: [
     { id: 'bases-biologicas', t: 'Bases Biológicas del Comportamiento', area: 'bio', estado: 'ok', color: 1, hue: 201 },
-    { id: 'estadistica-1', t: 'Fundamentos de Estadística', area: 'met', estado: 'ok', color: 2, hue: 177 },
+    { id: 'estadistica-1', t: 'Fundamentos de Estadística', area: 'met', estado: 'ok', color: 2, hue: 168 },
     { id: 'motivacion-emocion', t: 'Motivación y Emoción', area: 'basicos', estado: 'ok', color: 3, hue: 352 },
     { id: 'atencion-percepcion', t: 'Psicología de la Atención y la Percepción', area: 'basicos', estado: 'ok', color: 4, hue: 272 },
     { id: 'interaccion-social', t: 'Psicología de la Interacción Social', area: 'soc', estado: 'ok', color: 5, hue: 186 },
@@ -47,7 +48,30 @@ window.SP_CATALOG = {
     { id: 'psicometria', t: 'Psicometría', area: 'met', estado: 'ok', color: 2, hue: 82 },
     { id: 'infantil', t: 'Valoración e Intervención en Psicología Infantil', area: 'clin', estado: 'ok', color: 2, hue: 177 },
     { id: 'penitenciaria', t: 'Psicología Penitenciaria', area: 'apl', estado: 'ok', color: 5, hue: 110 },
-    { id: 'tept', t: 'Trastorno de Estrés Postraumático', area: 'clin', estado: 'ok', color: 3, hue: 330 }
+    { id: 'tept', t: 'Trastorno de Estrés Postraumático', area: 'clin', estado: 'ok', color: 3, hue: 330 },
+    { id: 'emdr', t: 'EMDR: fundamentos y protocolo básico', area: 'trauma', estado: 'soon' },
+    { id: 'emdr-avanzado', t: 'EMDR en casos complejos', area: 'trauma', estado: 'soon' },
+    { id: 'apego-adulto', t: 'Apego en la vida adulta: vínculos y relaciones', area: 'trauma', estado: 'soon' },
+    { id: 'abuso-infantil', t: 'Abuso sexual en la infancia: detectar e intervenir', area: 'trauma', estado: 'soon' },
+    { id: 'violencia-sexual-adultos', t: 'Violencia sexual en la edad adulta: intervención', area: 'trauma', estado: 'soon' },
+    { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'soon' },
+    { id: 'violencia-genero', t: 'Atención psicológica a mujeres víctimas de violencia de género', area: 'trauma', estado: 'soon' },
+    { id: 'adversidad-temprana', t: 'Huellas de la adversidad infantil en la vida adulta', area: 'trauma', estado: 'soon' },
+    { id: 'neuro-trauma', t: 'Neurociencia del trauma', area: 'trauma', estado: 'soon' },
+    { id: 'acoso-escolar', t: 'Acoso escolar y ciberacoso', area: 'trauma', estado: 'soon' },
+    { id: 'duelo', t: 'Duelo prolongado: evaluación y tratamiento', area: 'trauma', estado: 'soon' },
+    { id: 'trauma-complejo', t: 'Trauma complejo y TEPT complejo', area: 'trauma', estado: 'soon' },
+    { id: 'disociacion', t: 'Trastornos disociativos: evaluación e intervención', area: 'trauma', estado: 'soon' },
+    { id: 'mindfulness', t: 'Mindfulness en la práctica clínica', area: 'trauma', estado: 'soon' },
+    { id: 'emergencias', t: 'Intervención psicológica en emergencias y catástrofes', area: 'trauma', estado: 'soon' },
+    { id: 'suicidio', t: 'Conducta suicida: prevención e intervención', area: 'trauma', estado: 'soon' },
+    { id: 'act', t: 'Terapia de aceptación y compromiso', area: 'trauma', estado: 'soon' },
+    { id: 'terapia-cognitiva', t: 'Terapia cognitiva', area: 'trauma', estado: 'soon' },
+    { id: 'compasion', t: 'Terapia centrada en la compasión', area: 'trauma', estado: 'soon' },
+    { id: 'tdc', t: 'Terapia dialéctico-conductual', area: 'trauma', estado: 'soon' },
+    { id: 'trauma-fases', t: 'Tratamiento del trauma por fases', area: 'trauma', estado: 'soon' },
+    { id: 'trauma-cuerpo', t: 'El cuerpo en el trauma: enfoques somáticos', area: 'trauma', estado: 'soon' },
+    { id: 'primeros-auxilios', t: 'Primeros auxilios psicológicos', area: 'trauma', estado: 'soon' }
   ],
   routes: [
     { id: 'grado', t: 'Grado en Psicología', sub: 'Las asignaturas de la carrera, curso a curso', ico: 'cap',
@@ -68,6 +92,13 @@ window.SP_CATALOG = {
         { t: 'Desarrollo y social', courses: ['desarrollo-infancia', 'desarrollo-adulto', 'social', 'interaccion-social', 'trabajo', 'educativa'] },
         { t: 'Metodología', courses: ['metodos', 'estadistica-1', 'estadistica-2', 'psicometria'] },
         { t: 'Historia, profesión y deontología', courses: ['historia'] }
+      ] },
+    { id: 'trauma', t: 'Especialización en trauma', sub: 'Evaluar e intervenir en trauma, de la crisis a la terapia', ico: 'heart',
+      groups: [
+        { t: 'Comprender el trauma', courses: ['tept', 'neuro-trauma', 'trauma-complejo', 'disociacion', 'apego-adulto', 'adversidad-temprana'] },
+        { t: 'Víctimas y situaciones', courses: ['abuso-infantil', 'violencia-sexual-adultos', 'violencia-genero', 'acoso-escolar', 'duelo', 'suicidio', 'tlp'] },
+        { t: 'Crisis y emergencias', courses: ['primeros-auxilios', 'emergencias'] },
+        { t: 'Terapias y herramientas', courses: ['trauma-fases', 'terapia-cognitiva', 'emdr', 'emdr-avanzado', 'act', 'compasion', 'tdc', 'mindfulness', 'trauma-cuerpo', 'psicofarmacologia'] }
       ] },
     { id: 'libre', t: 'Explorar por mi cuenta', sub: 'Todo el catálogo por áreas', ico: 'compass', groups: null }
   ]
