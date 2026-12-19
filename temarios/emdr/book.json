@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "title": "EMDR: fundamentos y protocolo básico · SAIMAP Psicología",
+  "cover_title": "EMDR<br>Fundamentos y<br>protocolo básico",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades para entender qué es el EMDR, de dónde viene y qué dice la evidencia: el trauma y la ventana de tolerancia, la historia de Francine Shapiro, el modelo de procesamiento adaptativo, los mecanismos en debate, los metaanálisis y las guías clínicas, las ocho fases del protocolo estándar paso a paso, la regulación, el cuerpo y la disociación, y los límites y la ética de su uso. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "EMDR: fundamentos y protocolo básico · SAIMAP Psicología",
+  "pdf": "EMDR-Fundamentos-y-Protocolo-Basico_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-trauma.md",
+    "02a-origen.md",
+    "02b-mecanismos.md",
+    "03a-protocolo.md",
+    "03b-preparacion.md",
+    "03c-procesamiento.md",
+    "04-regulacion.md",
+    "05-actualidad.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-trauma.md",
+    "02a-origen.md",
+    "02b-mecanismos.md",
+    "03a-protocolo.md",
+    "03b-preparacion.md",
+    "03c-procesamiento.md",
+    "04-regulacion.md",
+    "05-actualidad.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
