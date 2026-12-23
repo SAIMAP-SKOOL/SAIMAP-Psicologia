@@ -492,6 +492,8 @@
     fillContinue($app.querySelector('#cont'));
     scrollTop();
   }
+  // franja de la unidad: las escenas miden 400×600 y sus dos motivos están abajo a la izquierda y arriba a la derecha; se encuadra cada uno a su lado
+  const sceneBand = svg => ['0 370 210 210', '165 35 235 260'].map(vb => svg.replace(/viewBox="[^"]*"/, `viewBox="${vb}"`).replace('xMidYMid slice', 'xMidYMid meet')).join('');
   function showCourses() {
     if (!G.route) return showWelcome();
     setHue(null);
@@ -579,7 +581,7 @@
         let dn = 0; for (let m = 1; m <= 5; m++) if (S.done[E.modId(n, m)]) dn++;
         const sc = window.SP_SCENES && window.SP_SCENES[id] ? window.SP_SCENES[id](n) : null;
         html += `<details class="unit" id="u${n}" ${n === cur ? 'open' : ''}><summary class="uhead ${open ? '' : 'locked'} ${dn === 5 ? 'alldone' : ''}"><span class="badge">${n}</span><div><h2>${esc(u.t)}</h2><small>Unidad ${n}${dn === 5 ? ', completada' : dn ? `, ${dn} de 5 lecciones` : ''}${u.pir ? `<span class="pirtag"> · frecuencia en el PIR: ${esc(u.pir)}</span>` : ''}</small></div>${I.chev}</summary>` +
-          (sc && n === cur ? `<div class="scn" style="--tint:${sc.tint}" aria-hidden="true"><div class="scene">${sc.svg}</div></div>` : '');
+          (sc && n === cur ? `<div class="scn" style="--tint:${sc.tint}" aria-hidden="true"><div class="scene">${sceneBand(sc.svg)}</div></div>` : '');
         for (let m = 1; m <= 5; m++) {
           const id2 = E.modId(n, m), d = S.done[id2], op = E.unlocked(S, n, m), now = nx && nx.u === n && nx.m === m;
           const t = m <= 4 ? u.mods[m - 1].t : 'Repaso de la unidad';
