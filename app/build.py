@@ -37,9 +37,12 @@ import build_teoria
 build_teoria.build(DIST)
 
 # iconos: Ψ blanca sobre azul petróleo
+FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'
+if not os.path.exists(FONT):   # Windows: la misma tipografía viene con matplotlib
+    import matplotlib; FONT = os.path.join(matplotlib.get_data_path(), 'fonts', 'ttf', 'DejaVuSerif-Bold.ttf')
 def icon(size, pad, path):
     im = Image.new('RGB', (size, size), '#1D5C7E'); d = ImageDraw.Draw(im)
-    f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', int((size - 2 * pad) * 0.78))
+    f = ImageFont.truetype(FONT, int((size - 2 * pad) * 0.78))
     w = d.textlength('Ψ', font=f); bb = d.textbbox((0, 0), 'Ψ', font=f)
     d.text(((size - w) / 2, (size - (bb[3] - bb[1])) / 2 - bb[1]), 'Ψ', font=f, fill='white')
     im.save(path)

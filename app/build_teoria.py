@@ -11,6 +11,7 @@ Para cada curso con temario en ../temarios/<id>/ genera:
 - La Autoevaluación y sus Soluciones no se incluyen: en la app, los ejercicios cumplen esa función.
 """
 import sys, os, re, json, glob, html as H
+from concurrent.futures import ThreadPoolExecutor
 import markdown
 from PIL import Image
 
@@ -149,8 +150,7 @@ def build(dist):
             open(os.path.join(out, f'u{n:02d}.json'), 'w', encoding='utf-8').write(js)
             size += len(js.encode())
         assert sorted(units) == list(range(1, 17)), f'{cid}: unidades {sorted(units)}'
-        isz = 0
-        for f in sorted(used):
+        def convertir(f):
             src = os.path.join(tdir, 'img', f)
             im = Image.open(src)
             im = im.convert('RGBA') if im.mode in ('RGBA', 'LA', 'P') else im.convert('RGB')
@@ -160,7 +160,9 @@ def build(dist):
                 im = im.resize((MAXW, round(im.height * MAXW / im.width)), Image.LANCZOS)
             dst = os.path.join(out, 'img', os.path.splitext(f)[0] + '.webp')
             im.save(dst, 'WEBP', quality=80, method=6)
-            isz += os.path.getsize(dst)
+            return os.path.getsize(dst)
+        with ThreadPoolExecutor(6) as ex:   # en paralelo: es lo más lento de la compilación
+            isz = sum(ex.map(convertir, sorted(used)))
         print(f'teoría {cid}: 16 unidades, texto {size // 1024} KB, {len(used)} figuras {isz // 1024} KB')
         total += size + isz
     print('teoría total', total // 1024, 'KB')
