@@ -51,7 +51,7 @@ window.SP_CATALOG = {
     { id: 'tept', t: 'Trastorno de Estrés Postraumático', area: 'clin', estado: 'ok', color: 3, hue: 330 },
     { id: 'emdr', t: 'EMDR: fundamentos y protocolo básico', area: 'trauma', estado: 'ok', color: 4, hue: 262 },
     { id: 'emdr-avanzado', t: 'EMDR en casos complejos', area: 'trauma', estado: 'ok', color: 2, hue: 190 },
-    { id: 'apego-adulto', t: 'Apego en la vida adulta: vínculos y relaciones', area: 'trauma', estado: 'soon' },
+    { id: 'apego-adulto', t: 'Apego en la vida adulta: vínculos y relaciones', area: 'trauma', estado: 'ok', color: 1, hue: 15 },
     { id: 'abuso-infantil', t: 'Abuso sexual en la infancia: detectar e intervenir', area: 'trauma', estado: 'soon' },
     { id: 'violencia-sexual-adultos', t: 'Violencia sexual en la edad adulta: intervención', area: 'trauma', estado: 'soon' },
     { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'soon' },

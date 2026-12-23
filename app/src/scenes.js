@@ -2971,6 +2971,75 @@
       + xg(288, 165, `<circle cx="0" cy="0" r="82" fill="#fff" stroke="${XC.K}" stroke-width="9"/><path d="M36 -52L14 14L-14 -14Z" fill="${XC.A}"/><path d="M-36 52L14 14L-14 -14Z" fill="${XC.P}"/>` + xl('M0 -74V-64M0 64V74M-74 0H-64M64 0H74', XC.K, 7))
       + xg(95, 480, xr(-52, -64, 104, 128, '#fff', 8) + `<rect x="-52" y="-64" width="104" height="128" rx="8" stroke="${XC.V}" stroke-width="7"/>` + [-32, 4, 40].map(y => xl(`M-36 ${y}L-28 ${y + 8}L-16 ${y - 8}`, XC.G, 6) + xl(`M0 ${y}H34`, XC.K, 6)).join(''))) }),
   };
+  // Apego en la vida adulta
+  const persona = (x, y, c, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})">` + xc(0, -40, 19, c) + `<path d="M-34 44V20A34 34 0 0 1 34 20V44Z" fill="${c}"/></g>`;
+  const corazon = (x, y, c, s, r) => `<path transform="translate(${x} ${y}) rotate(${r || 0}) scale(${s || 1})" d="M0 34C-34 10 -42 -8 -28 -22C-17 -33 -5 -28 0 -14C5 -28 17 -33 28 -22C42 -8 34 10 0 34Z" fill="${c}"/>`;
+  const AA = {
+    // 1 · Qué es el apego en la vida adulta: puerto con faro y dos personas unidas
+    1: () => ({ tint: '#EAF2F7', road: 'rope', svg: svg(xbg('#EAF2F7')
+      + xg(288, 165, `<path d="M-18 -66H18L30 70H-30Z" fill="${XC.A}"/>` + xr(-24, -30, 48, 18, '#fff', 1) + xr(-28, 18, 56, 18, '#fff', 1) + xr(-22, -92, 44, 28, XC.Y, 5) + xl('M38 -82L92 -100M38 -74L96 -66M-38 -82L-92 -100M-38 -74L-96 -66', XC.Y, 7) + xl('M-96 84Q-72 66 -48 84T0 84T48 84T96 84', XC.P, 9))
+      + xg(95, 480, persona(-36, 6, XC.P) + persona(36, 6, XC.G) + corazon(0, -48, XC.A, .55))) }),
+    // 2 · Dos dimensiones, no cuatro cajas: mapa de dos ejes y dos mandos
+    2: () => ({ tint: '#F3F0F8', road: 'dots', svg: svg(xbg('#F3F0F8')
+      + xg(288, 165, xl('M-90 0H90M0 -90V90', XC.K, 7) + [[-58, 50, XC.G], [-30, 28, XC.G], [-64, 18, XC.G], [-20, 58, XC.G], [-46, -52, XC.V], [-24, -26, XC.V], [38, 52, XC.Y], [62, 30, XC.Y], [26, 22, XC.Y], [50, -48, XC.A], [28, -66, XC.A], [10, -14, XC.P]].map(([x, y, c]) => xc(x, y, 9, c)).join(''))
+      + xg(95, 480, xl('M-64 -24H64M-64 28H64', XC.K, 8) + xc(22, -24, 17, XC.A) + xc(-26, 28, 17, XC.V))) }),
+    // 3 · Evaluar el apego adulto: entrevista grabada y cuestionario
+    3: () => ({ tint: '#EFF5EE', road: 'pegs', svg: svg(xbg('#EFF5EE')
+      + pers(238, 205, 1.4, XC.P, .5) + pers(342, 205, 1.4, XC.A, .5) + bubble(212, 88, 70, 48, XC.P, .45) + bubble(304, 74, 74, 62, XC.A, .45, 'r')
+      + xg(95, 480, xr(-54, -66, 108, 132, '#fff', 8) + `<rect x="-54" y="-66" width="108" height="132" rx="8" stroke="${XC.V}" stroke-width="7"/>` + [-36, 0, 36].map((y, j) => [-32, -11, 11, 32].map((x, i) => xc(x, y, 7, i === [2, 0, 3][j] ? XC.A : '#C9D3DA')).join('')).join(''))) }),
+    // 4 · ¿La infancia es el destino?: río con afluentes y brote
+    4: () => ({ tint: '#E9F4F4', road: 'water', svg: svg(xbg('#E9F4F4')
+      + xg(288, 165, xl('M-96 -70Q-50 -60 -30 -10T40 30T96 40', XC.P, 20) + xl('M10 -90Q16 -40 4 14', XC.G, 12) + xl('M-80 80Q-40 70 -6 18', XC.Y, 12) + xl('M76 -76Q64 -20 46 30', XC.A, 12))
+      + xg(95, 480, xl('M0 56V-14', XC.G, 9) + `<path d="M0 10Q-50 10 -54 -34Q-8 -34 0 10Z" fill="${XC.G}"/><path d="M0 -8Q6 -54 52 -52Q50 -10 0 -8Z" fill="${XC.G}"/><path d="M-44 56Q0 30 44 56Z" fill="${XC.K}"/>`)) }),
+    // 5 · Neurobiología del vínculo: cabeza con corazón y manos que calman
+    5: () => ({ tint: '#FBEFEF', road: 'axon', svg: svg(xbg('#FBEFEF')
+      + xg(288, 165, `<path d="M-40 90V48Q-78 30 -76 -20Q-72 -86 0 -90Q70 -88 74 -26L90 6L72 14V44Q70 62 46 60H34V90Z" fill="${XC.P}"/>` + corazon(-2, -22, XC.A, 1.05))
+      + xg(95, 480, xl('M-70 0H-46L-34 -36L-14 34L0 0', XC.A, 8) + xl('M0 0Q18 -16 34 0T70 0', XC.G, 8))) }),
+    // 6 · Pérdida, ruptura y dependencia: corazón partido y hoja que cae
+    6: () => ({ tint: '#F2F0F4', road: 'crumbs', svg: svg(xbg('#F2F0F4')
+      + xg(288, 165, `<path d="M-10 74C-78 26 -94 -14 -66 -44C-44 -66 -20 -56 -10 -28L-24 -4L-2 14L-18 38Z" fill="${XC.A}"/><path d="M14 74C82 26 98 -14 70 -44C48 -66 24 -56 14 -28L0 -4L22 14L6 38Z" fill="${XC.V}"/>`)
+      + xg(95, 480, `<path d="M-40 34Q-52 -34 34 -46Q44 34 -40 34Z" fill="${XC.Y}"/>` + xl('M-54 48L18 -28M-24 16L-22 -14M-8 0L20 4', XC.K, 5) + xl('M-8 58Q22 40 50 58', XC.K, 5))) }),
+    // 7 · Las emociones del vínculo: caras distintas y nube con lluvia
+    7: () => ({ tint: '#FDF6E3', road: 'wave', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, [[-50, -46, XC.Y, 'M-14 8Q0 20 14 8'], [46, -46, XC.A, 'M-14 14H14'], [-50, 48, XC.P, 'M-14 16Q0 2 14 16'], [46, 48, XC.V, 'M-12 14Q-6 6 0 14T12 14']].map(([x, y, c, d]) => `<g transform="translate(${x} ${y})">` + xc(0, 0, 40, c) + xc(-14, -10, 5, '#fff') + xc(14, -10, 5, '#fff') + xl(d, '#fff', 6) + '</g>').join(''))
+      + xg(95, 480, xc(-26, -20, 26, XC.P) + xc(12, -32, 32, XC.P) + xc(40, -12, 22, XC.P) + xr(-48, -20, 110, 28, XC.P, 14) + xl('M-26 26L-34 48M6 26L-2 48M38 26L30 48', XC.G, 7))) }),
+    // 8 · El apego en la pareja: ciclo de dos personas y dos tazas
+    8: () => ({ tint: '#FBEEE8', road: 'talk', svg: svg(xbg('#FBEEE8')
+      + xg(288, 165, persona(-56, 6, XC.P, 1.05) + persona(56, 6, XC.A, 1.05) + xl('M-40 -74Q0 -104 40 -74M40 76Q0 104 -40 76', XC.G, 8) + `<path d="M50 -62L26 -68L44 -88Z" fill="${XC.G}"/><path d="M-50 64L-26 70L-44 90Z" fill="${XC.G}"/>`)
+      + xg(95, 480, `<path d="M-66 -10H-14V22Q-14 44 -40 44T-66 22Z" fill="${XC.V}"/><path d="M10 -10H62V22Q62 44 36 44T10 22Z" fill="${XC.Y}"/>` + xl('M-14 0Q4 4 -14 22M62 0Q80 4 62 22', XC.K, 6) + xl('M-40 -24Q-48 -36 -40 -48M36 -24Q28 -36 36 -48', XC.K, 5))) }),
+    // 9 · Vínculos dañinos I: señales de aviso y lupa
+    9: () => ({ tint: '#FAF1E4', road: 'bars', svg: svg(xbg('#FAF1E4')
+      + xg(288, 165, `<path d="M0 -88L92 70H-92Z" fill="${XC.Y}" stroke="${XC.K}" stroke-width="9"/>` + xl('M0 -34V22', XC.K, 14) + xc(0, 48, 9, XC.K))
+      + xg(95, 480, `<circle cx="-10" cy="-10" r="38" fill="#fff" stroke="${XC.P}" stroke-width="10"/>` + xl('M18 20L52 56', XC.P, 14) + xl('M-26 -4L-14 8L8 -20', XC.A, 8))) }),
+    // 10 · Vínculos dañinos II: puerta con obstáculos y cadena
+    10: () => ({ tint: '#EEF0F6', road: 'chain', svg: svg(xbg('#EEF0F6')
+      + xg(288, 165, xr(-46, -92, 92, 170, XC.P, 4) + xr(-30, -76, 60, 60, '#fff', 4) + xc(28, 6, 7, XC.Y) + xr(-92, 48, 48, 32, XC.A, 3) + xr(-20, 48, 48, 32, XC.K, 3) + xr(46, 48, 48, 32, XC.A, 3) + xr(-60, 18, 40, 28, XC.V, 3))
+      + xg(95, 480, `<rect x="-70" y="-18" width="62" height="36" rx="18" stroke="${XC.K}" stroke-width="10"/><rect x="10" y="-18" width="62" height="36" rx="18" stroke="${XC.K}" stroke-width="10"/>` + xl('M-12 -28L-4 -44M2 -26V-46M14 -28L22 -42', XC.Y, 6))) }),
+    // 11 · Vínculos dañinos III: escalera con luz y teléfono de ayuda
+    11: () => ({ tint: '#EDF6EF', road: 'beam', svg: svg(xbg('#EDF6EF')
+      + xg(288, 165, [XC.A, XC.Y, XC.G, XC.P, XC.V].map((c, i) => xr(-92 + i * 36, 78 - (i + 1) * 26, 34, (i + 1) * 26, c, 3)).join('') + xc(66, -84, 17, XC.Y) + xl('M66 -114V-108M96 -84H90M36 -84H42M88 -106L84 -102M44 -106L48 -102', XC.Y, 6))
+      + xg(95, 480, `<path d="M-44 -46Q-30 -60 -18 -44L-8 -26Q-4 -16 -16 -8Q-6 18 18 30Q28 18 38 24L56 36Q68 48 54 58Q30 74 -8 44Q-58 2 -44 -46Z" fill="${XC.V}"/>` + xl('M14 -42Q42 -36 46 -6M12 -20Q24 -18 26 -4', XC.G, 7))) }),
+    // 12 · Apego, trauma y TEPT: flechas en los dos sentidos y calendario
+    12: () => ({ tint: '#F0F3F7', road: 'ecg', svg: svg(xbg('#F0F3F7')
+      + xg(288, 165, xc(-60, 0, 32, XC.G) + xc(60, 0, 32, XC.A) + xl('M-44 -44Q0 -86 40 -50', XC.K, 6) + `<path d="M52 -38L28 -44L46 -64Z" fill="${XC.K}"/>` + xl('M44 44Q0 86 -36 52', XC.K, 13) + `<path d="M-54 36L-24 42L-48 70Z" fill="${XC.K}"/>`)
+      + xg(95, 480, xl('M-66 0H-40L-26 -40L-4 40L12 -16L20 0H66', XC.A, 8))) }),
+    // 13 · Disociación, defensas y sistema nervioso: escudo y capas
+    13: () => ({ tint: '#EFEDF7', road: 'nerve', svg: svg(xbg('#EFEDF7')
+      + xg(288, 165, `<path d="M0 -92Q42 -64 82 -64Q86 44 0 92Q-86 44 -82 -64Q-42 -64 0 -92Z" fill="${XC.V}"/>` + persona(0, 14, '#fff', .95))
+      + xg(95, 480, xc(-24, 6, 34, XC.P) + `<circle cx="8" cy="0" r="34" fill="${XC.G}" opacity=".7"/><circle cx="36" cy="-8" r="34" stroke="${XC.K}" stroke-width="5" stroke-dasharray="10 10"/>`)) }),
+    // 14 · PARCUVE y los modelos integradores: puzle y lista de preguntas
+    14: () => ({ tint: '#F6F3E9', road: 'spread', svg: svg(xbg('#F6F3E9')
+      + xg(288, 165, xr(-82, -82, 78, 78, XC.P, 6) + xr(4, -82, 78, 78, XC.Y, 6) + xr(-82, 4, 78, 78, XC.G, 6) + `<g transform="translate(16 18) rotate(12)">${xr(0, 0, 78, 78, XC.A, 6)}</g>` + xc(0, -43, 14, XC.P) + xc(-43, 0, 14, XC.G))
+      + xg(95, 480, `<circle cx="0" cy="0" r="52" fill="#fff" stroke="${XC.V}" stroke-width="8"/>` + xt(0, 23, '¿?', XC.V, 58))) }),
+    // 15 · Técnicas expresivas, de partes y con defensas: dos sillas y lápices
+    15: () => ({ tint: '#FCF1E9', road: 'ink', svg: svg(xbg('#FCF1E9')
+      + xg(288, 165, xl('M-84 -70V76M-84 6H-26V76', XC.P, 12) + xl('M84 -70V76M84 6H26V76', XC.A, 12) + xl('M-8 -30H8M-14 -46H14', XC.G, 7))
+      + xg(95, 480, [[-34, -14, XC.A], [0, 0, XC.G], [34, 14, XC.V]].map(([x, a, c]) => `<g transform="translate(${x} 0) rotate(${a})">` + xr(-11, -34, 22, 84, c, 3) + `<path d="M-11 -34L0 -62L11 -34Z" fill="${XC.Y}"/></g>`).join(''))) }),
+    // 16 · Terapia con mirada de apego: dos butacas a distancia ajustable y brújula
+    16: () => ({ tint: '#EBF5F1', road: 'trail', svg: svg(xbg('#EBF5F1')
+      + xg(288, 165, `<path d="M-94 -40Q-94 -62 -74 -62T-54 -40V10H-24V56H-94Z" fill="${XC.P}"/><path d="M94 -40Q94 -62 74 -62T54 -40V10H24V56H94Z" fill="${XC.G}"/>` + xl('M-84 58V76M-34 58V76M84 58V76M34 58V76', XC.K, 8) + xl('M-30 -30H30M-18 -42L-32 -30L-18 -18M18 -42L32 -30L18 -18', XC.A, 7))
+      + xg(95, 480, `<circle cx="0" cy="0" r="52" fill="#fff" stroke="${XC.K}" stroke-width="8"/><path d="M24 -34L9 9L-9 -9Z" fill="${XC.A}"/><path d="M-24 34L9 9L-9 -9Z" fill="${XC.P}"/>`)) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3004,5 +3073,6 @@
     'trabajo': n => cache['tr' + n] || (cache['tr' + n] = XO[n] ? XO[n]() : null),
     'infantil': n => cache['in' + n] || (cache['in' + n] = XI[n] ? XI[n]() : null),
     'emdr': n => cache['em' + n] || (cache['em' + n] = EM[n] ? EM[n]() : null),
-    'emdr-avanzado': n => cache['ea' + n] || (cache['ea' + n] = EA[n] ? EA[n]() : null) };
+    'emdr-avanzado': n => cache['ea' + n] || (cache['ea' + n] = EA[n] ? EA[n]() : null),
+    'apego-adulto': n => cache['av' + n] || (cache['av' + n] = AA[n] ? AA[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
