@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "EMDR en casos complejos · SAIMAP Psicología",
+  "cover_title": "EMDR en<br>casos complejos",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades para continuar donde termina el protocolo básico: cómo conceptualizar un caso difícil, TEPT complejo y disociación, dosificar el recuerdo, creencias negativas, las primeras semanas tras un trauma, el hospital y los grupos, el duelo, el trauma entre generaciones, la infancia y la adolescencia, y las variantes más recientes. Con una escalera de la evidencia para saber cuánto se sabe de cada tema, recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "EMDR en casos complejos · SAIMAP Psicología",
+  "pdf": "EMDR-en-Casos-Complejos_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-caso.md",
+    "02a-complejo.md",
+    "02b-procesar.md",
+    "03-pronto-y-grupo.md",
+    "04-perdida-y-cambio.md",
+    "05-infancia.md",
+    "06-innovar.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-caso.md",
+    "02a-complejo.md",
+    "02b-procesar.md",
+    "03-pronto-y-grupo.md",
+    "04-perdida-y-cambio.md",
+    "05-infancia.md",
+    "06-innovar.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
