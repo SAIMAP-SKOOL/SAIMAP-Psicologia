@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "Ansiedad, Estrés y Salud · SAIMAP Psicología",
+  "cover_title": "Ansiedad,<br>Estrés y Salud",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades sobre la alarma que nos protege y lo que ocurre cuando no se apaga: qué es el estrés, qué le hace al cuerpo y cómo afecta el trabajo; miedo, ansiedad y sus trastornos; cómo se evalúan; emociones, corazón y cáncer sin mitos; sesgos del pensamiento y personalidad; terapias, fármacos, relajación y atención plena. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Ansiedad, Estrés y Salud · SAIMAP Psicología",
+  "pdf": "Ansiedad-Estres-y-Salud_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01a-tension.md",
+    "01b-trabajo-cuerpo.md",
+    "02a-miedo.md",
+    "02b-trastornos.md",
+    "03-emociones.md",
+    "04-mente.md",
+    "05-ayudar.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01a-tension.md",
+    "01b-trabajo-cuerpo.md",
+    "02a-miedo.md",
+    "02b-trastornos.md",
+    "03-emociones.md",
+    "04-mente.md",
+    "05-ayudar.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
