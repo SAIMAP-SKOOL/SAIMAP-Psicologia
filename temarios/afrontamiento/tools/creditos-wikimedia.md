@@ -1,0 +1,9 @@
+# Imágenes de Wikimedia Commons (afrontamiento)
+
+- wm-selye.jpg · «Dr. Hans Selye 1956.jpg» · Chris Lund, a través de Library and Archives Canada · Dominio público · https://commons.wikimedia.org/wiki/File:Dr._Hans_Selye_1956.jpg · Reducida
+- wm-alzheimer.jpg · «Alzheimer's disease brain comparison.jpg» · Garrondo, a partir de ADEAR (National Institute on Aging) · Dominio público · https://commons.wikimedia.org/wiki/File:Alzheimer%27s_disease_brain_comparison.jpg · Reducida
+- wm-kubler-ross.jpg · «Elisabeth Kubler-Ross ©Lynn Gilbert.jpg» · Lynn Gilbert · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · https://commons.wikimedia.org/wiki/File:Elisabeth_Kubler-Ross_%C2%A9Lynn_Gilbert.jpg · Reducida; se distribuye con la misma licencia
+- wm-uci.jpg · «20250808 Intensive care unit bed.jpg» · Ismael Olea · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · https://commons.wikimedia.org/wiki/File:20250808_Intensive_care_unit_bed.jpg · Reducida
+- wm-payasos.jpg · «Medical clown Hilary Chaplain at Shaare Zedek hospital No.120 - Flickr - U.S. Embassy Tel Aviv.jpg» · U.S. Embassy Tel Aviv · CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) · https://commons.wikimedia.org/wiki/File:Medical_clown_Hilary_Chaplain_at_Shaare_Zedek_hospital_No.120_-_Flickr_-_U.S._Embassy_Tel_Aviv.jpg · Recortada; se distribuye con la misma licencia
+- wm-playa.jpg · «Beach accessibility mobi-mat and wheelchair ramp.jpg» · Jengod · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · https://commons.wikimedia.org/wiki/File:Beach_accessibility_mobi-mat_and_wheelchair_ramp.jpg · Reducida; se distribuye con la misma licencia
+- wm-saunders.jpg · «Cicely Saunders (4x5 cropped).jpg» · History of Modern Biomedicine Research Group · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · https://commons.wikimedia.org/wiki/File:Cicely_Saunders_%284x5_cropped%29.jpg · Reducida; se distribuye con la misma licencia

@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "Afrontamiento de la Enfermedad Crónica, Severa y Mortal · SAIMAP Psicología",
+  "cover_title": "Afrontamiento de la<br>Enfermedad<br>Crónica, Severa<br>y Mortal",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades sobre cómo se vive con una enfermedad que no se va, que amenaza la vida o que la termina: estrés, formas de hacer frente, emociones y trauma médico; corazón, cáncer, diabetes y enfermedades neurológicas; dolor y duelo; hospital, ánimo, discapacidad, soledad y familia que cuida; terapias que ayudan, cuidados paliativos y trabajo del psicólogo. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Afrontamiento de la Enfermedad · SAIMAP Psicología",
+  "pdf": "Afrontamiento-de-la-Enfermedad_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01a-estres.md",
+    "01b-emociones.md",
+    "02-diagnosticos.md",
+    "03-proceso.md",
+    "04-convivir.md",
+    "05-aliviar.md",
+    "06-terapeuta.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01a-estres.md",
+    "01b-emociones.md",
+    "02-diagnosticos.md",
+    "03-proceso.md",
+    "04-convivir.md",
+    "05-aliviar.md",
+    "06-terapeuta.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
