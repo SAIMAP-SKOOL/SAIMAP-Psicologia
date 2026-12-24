@@ -3174,6 +3174,73 @@
       + xg(288, 165, xc(0, -66, 22, XC.P) + `<path d="M-26 -36H26L32 34H-32Z" fill="${XC.P}"/>` + xl('M-26 -26Q-62 6 -66 44M26 -26Q62 6 66 44M-76 72Q-30 30 22 72M76 72Q30 30 -22 72', XC.P, 17) + xl('M-96 -40Q-84 -56 -72 -40T-48 -40M48 -40Q60 -56 72 -40T96 -40', XC.G, 7))
       + xg(95, 480, xl('M0 -52V52M-26 54H26M-50 -36H50', XC.K, 7) + `<path d="M-74 4H-26Q-30 24 -50 24T-74 4Z" fill="${XC.A}"/><path d="M26 4H74Q70 24 50 24T26 4Z" fill="${XC.G}"/>` + xl('M-50 -36L-70 4M-50 -36L-30 4M50 -36L30 4M50 -36L70 4', XC.K, 3))) }),
   };
+  // ---------- escenarios de Sexualidad y Sexología Clínica ----------
+  const SX = {
+    // 1 · Sexualidad: qué abarca y cómo se estudia: libro abierto y lupa
+    1: () => ({ tint: '#EDF3F8', road: 'ink', svg: svg(xbg('#EDF3F8')
+      + xg(288, 165, `<path d="M0 -46Q-46 -72 -98 -54V54Q-46 36 0 62Z" fill="${XC.P}"/><path d="M0 -46Q46 -72 98 -54V54Q46 36 0 62Z" fill="${XC.V}"/>` + xl('M-78 -28Q-46 -38 -20 -26M-78 0Q-46 -10 -20 2M20 -26Q46 -38 78 -28M20 2Q46 -10 78 0', '#fff', 6))
+      + xg(95, 480, `<circle cx="-10" cy="-12" r="38" fill="#fff" stroke="${XC.G}" stroke-width="10"/>` + xl('M18 18L54 56', XC.G, 14) + corazon(-10, -10, XC.A, .7))) }),
+    // 2 · Diversidad sexual: abanico de colores y tres siluetas
+    2: () => ({ tint: '#F4F0F8', road: 'prism', svg: svg(xbg('#F4F0F8')
+      + xg(288, 165, [XC.A, XC.Y, XC.G, XC.P, XC.V].map((c, i) => `<path d="M0 70L-24 -72Q0 -88 24 -72Z" transform="rotate(${-60 + i * 30} 0 70)" fill="${c}"/>`).join('') + xc(0, 70, 13, XC.K), .86)
+      + xg(95, 480, [[-40, XC.P], [0, XC.A], [40, XC.G]].map(([x, c]) => xc(x, -22, 15, c) + `<path d="M${x - 20} 44V20A20 20 0 0 1 ${x + 20} 20V44Z" fill="${c}"/>`).join(''))) }),
+    // 3 · Bienestar, derechos y educación: pizarra y balanza
+    3: () => ({ tint: '#EBF5F1', road: 'grid', svg: svg(xbg('#EBF5F1')
+      + xg(288, 165, xr(-98, -72, 196, 122, XC.K, 7) + xr(-88, -62, 176, 102, XC.G, 3) + corazon(-44, -12, '#fff', 1) + xl('M8 -34H68M8 -10H68M8 14H44', '#fff', 7) + xl('M-60 54L-76 92M60 54L76 92', XC.K, 8))
+      + xg(95, 480, xl('M0 -52V52M-26 54H26M-50 -36H50', XC.K, 7) + `<path d="M-74 4H-26Q-30 24 -50 24T-74 4Z" fill="${XC.P}"/><path d="M26 4H74Q70 24 50 24T26 4Z" fill="${XC.P}"/>` + xl('M-50 -36L-70 4M-50 -36L-30 4M50 -36L30 4M50 -36L70 4', XC.K, 3))) }),
+    // 4 · El cuerpo sexual por dentro y por fuera: lámina de anatomía y célula
+    4: () => ({ tint: '#FBF1EA', road: 'vessel', svg: svg(xbg('#FBF1EA')
+      + xg(288, 165, xr(-70, -92, 140, 184, '#fff', 8) + `<rect x="-70" y="-92" width="140" height="184" rx="8" stroke="${XC.P}" stroke-width="8"/>` + xc(0, -52, 17, XC.A) + `<path d="M-32 66V4A32 32 0 0 1 32 4V66Z" fill="${XC.A}"/>` + xl('M38 -52H54M40 10H54M40 44H54M-38 26H-54', XC.K, 6))
+      + xg(95, 480, xc(0, 0, 46, XC.Y) + xc(-8, -6, 20, XC.V) + xc(-12, -10, 7, '#fff') + xc(24, 18, 6, XC.A) + xc(10, 30, 4, XC.A) + xc(28, -16, 5, XC.A))) }),
+    // 5 · Mapas de la respuesta sexual: curva en una gráfica y rueda de flechas
+    5: () => ({ tint: '#F1F3FA', road: 'wave', svg: svg(xbg('#F1F3FA')
+      + xg(288, 165, xl('M-96 -80V72H98', XC.K, 8) + xl('M-86 62Q-60 -4 -26 -10T14 -28Q26 -84 40 -40T88 60', XC.A, 10))
+      + xg(95, 480, xl('M-42 -14A44 44 0 0 1 28 -34M44 0A44 44 0 0 1 14 42M-10 43A44 44 0 0 1 -44 8', XC.P, 9) + `<path d="M22 -52L46 -28L16 -20ZM30 54L-4 50L14 28ZM-60 14L-46 -14L-28 12Z" fill="${XC.G}"/>`)) }),
+    // 6 · Qué enciende y qué frena el deseo: semáforo y dos pedales
+    6: () => ({ tint: '#FDF5E4', road: 'street', svg: svg(xbg('#FDF5E4')
+      + xg(288, 165, xr(-42, -96, 84, 168, XC.K, 16) + xc(0, -62, 21, XC.A) + xc(0, -12, 21, XC.Y) + xc(0, 38, 21, XC.G) + xl('M0 74V104', XC.K, 13))
+      + xg(95, 480, xr(-56, -34, 44, 60, XC.A, 8) + xr(14, -46, 34, 84, XC.G, 8) + xl('M-48 -18H-20M-48 -2H-20M-48 14H-20M22 -28H40M22 -10H40M22 8H40', '#fff', 5) + xl('M-34 28V56M31 40V56', XC.K, 8))) }),
+    // 7 · Qué hace el cuerpo durante el sexo: pulso y cerebro con señal
+    7: () => ({ tint: '#FBEDEF', road: 'ecg', svg: svg(xbg('#FBEDEF')
+      + xg(288, 165, corazon(0, -6, XC.A, 2.4) + xl('M-98 4H-40L-24 -34L2 34L18 4H98', XC.K, 8))
+      + xg(95, 480, xc(-22, -14, 26, XC.V) + xc(16, -18, 28, XC.V) + xc(28, 12, 22, XC.V) + xc(-20, 14, 26, XC.V) + xl('M-2 -40Q8 -14 -4 6T2 34M-34 -10Q-20 -4 -22 12M20 -14Q30 -4 22 10', '#fff', 5) + xl('M6 40V62', XC.K, 9))) }),
+    // 8 · La mente y la pareja: dos bocadillos y nudo
+    8: () => ({ tint: '#EEF4F3', road: 'talk', svg: svg(xbg('#EEF4F3')
+      + xg(288, 165, xr(-98, -72, 116, 74, XC.P, 16) + `<path d="M-70 -4L-78 28L-40 -2Z" fill="${XC.P}"/>` + xr(-14, -8, 112, 74, XC.A, 16) + `<path d="M70 60L80 92L42 64Z" fill="${XC.A}"/>` + xl('M-76 -44H-6M-76 -24H-30M10 20H74M10 40H50', '#fff', 7))
+      + xg(95, 480, xl('M-60 0H-34C-6 0 -6 -40 16 -40S34 0 6 12S-26 40 -4 44S22 6 34 0H60', XC.Y, 11))) }),
+    // 9 · Edad, salud y sustancias: calendario y frasco
+    9: () => ({ tint: '#F3F5EA', road: 'crumbs', svg: svg(xbg('#F3F5EA')
+      + xg(288, 165, xr(-80, -70, 160, 146, '#fff', 9) + `<rect x="-80" y="-70" width="160" height="146" rx="9" stroke="${XC.G}" stroke-width="8"/>` + xr(-80, -70, 160, 36, XC.G, 8) + xl('M-44 -88V-56M44 -88V-56', XC.K, 9) + [0, 1, 2, 3, 4, 5, 6, 7].map(i => xc(-48 + (i % 4) * 32, -6 + Math.floor(i / 4) * 40, 9, i === 5 ? XC.A : XC.P)).join(''))
+      + xg(95, 480, xr(-32, -30, 64, 84, XC.V, 9) + xr(-26, -52, 52, 20, XC.K, 5) + xr(-32, -6, 64, 34, '#fff', 1) + xl('M0 0V22M-11 11H11', XC.A, 7))) }),
+    // 10 · Reconocer y evaluar una disfunción: portapapeles y embudo
+    10: () => ({ tint: '#F0F4EC', road: 'ruler', svg: svg(xbg('#F0F4EC')
+      + xg(288, 165, xr(-66, -80, 132, 168, XC.K, 9) + xr(-54, -64, 108, 142, '#fff', 4) + xr(-26, -96, 52, 28, XC.Y, 7) + [0, 1, 2].map(i => xl(`M-42 ${-34 + i * 42}L-34 ${-26 + i * 42}L-22 ${-44 + i * 42}`, XC.G, 7) + xl(`M-6 ${-34 + i * 42}H40`, XC.P, 7)).join(''))
+      + xg(95, 480, `<path d="M-52 -44H52L12 8V50L-12 36V8Z" fill="${XC.A}"/>` + xc(-24, -62, 6, XC.P) + xc(0, -66, 6, XC.Y) + xc(24, -62, 6, XC.G))) }),
+    // 11 · Cuando el deseo falta o desborda: termómetro y vaso que rebosa
+    11: () => ({ tint: '#FCF2E6', road: 'beam', svg: svg(xbg('#FCF2E6')
+      + xg(288, 165, xr(-22, -92, 44, 140, '#fff', 22) + `<rect x="-22" y="-92" width="44" height="140" rx="22" stroke="${XC.K}" stroke-width="7"/>` + xc(0, 62, 34, XC.A) + xl('M0 54V-20', XC.A, 18) + xl('M34 -66H54M34 -36H46M34 -6H54M34 24H46', XC.K, 6))
+      + xg(95, 480, `<path d="M-38 -26H38L28 52H-28Z" fill="${XC.P}"/>` + xl('M-46 -30Q-24 -44 0 -30T46 -30', XC.G, 9) + xl('M-46 -28V4M46 -28V18', XC.G, 8))) }),
+    // 12 · Dificultades de erección y eyaculación: reloj y corazón con aviso
+    12: () => ({ tint: '#ECF3F9', road: 'dots', svg: svg(xbg('#ECF3F9')
+      + xg(288, 165, `<circle cx="0" cy="0" r="74" fill="#fff" stroke="${XC.P}" stroke-width="11"/>` + xl('M0 0V-46M0 0L32 20', XC.K, 9) + [0, 90, 180, 270].map(a => `<g transform="rotate(${a})">${xl('M0 -60V-52', XC.P, 7)}</g>`).join('') + xr(-12, -106, 24, 20, XC.P, 4))
+      + xg(95, 480, corazon(-8, 0, XC.A, 1.4) + `<path d="M36 -56L64 -8H8Z" fill="${XC.Y}"/>` + xl('M36 -40V-26', XC.K, 7) + xc(36, -16, 4, XC.K))) }),
+    // 13 · Orgasmo y dolor: círculo que se abre y manos que acompañan
+    13: () => ({ tint: '#F7EEF3', road: 'ribbon', svg: svg(xbg('#F7EEF3')
+      + xg(288, 165, xl('M-64 -34A74 74 0 1 0 40 -60', XC.V, 13) + `<path d="M22 -88L78 -76L38 -34Z" fill="${XC.G}"/>` + xl('M12 -26L-12 6H12L-12 40', XC.A, 10))
+      + xg(95, 480, `<path d="M-58 30Q-30 6 -4 24H26Q38 26 32 36H4" stroke="${XC.P}" stroke-width="11"/>` + xl('M30 32L56 14', XC.P, 11) + corazon(4, -26, XC.A, .9))) }),
+    // 14 · Terapia sexual: escalera de cuatro peldaños y dos butacas
+    14: () => ({ tint: '#EDF6EF', road: 'chain', svg: svg(xbg('#EDF6EF')
+      + xg(288, 165, xr(-96, 50, 44, 38, XC.G, 3) + xr(-48, 20, 44, 68, XC.P, 3) + xr(0, -10, 44, 98, XC.V, 3) + xr(48, -40, 44, 128, XC.A, 3) + xl('M-90 10L-20 -40L58 -82', XC.K, 6) + `<path d="M50 -96L82 -92L62 -66Z" fill="${XC.K}"/>`)
+      + xg(95, 480, `<path d="M-60 -16Q-60 -34 -44 -34T-28 -16V10H-10V34H-60Z" fill="${XC.Y}"/><path d="M60 -16Q60 -34 44 -34T28 -16V10H10V34H60Z" fill="${XC.P}"/>` + xl('M-54 36V50M-16 36V50M54 36V50M16 36V50', XC.K, 6))) }),
+    // 15 · Anticoncepción: blíster y paraguas
+    15: () => ({ tint: '#EAF2F7', road: 'water', svg: svg(xbg('#EAF2F7')
+      + xg(288, 165, xr(-92, -56, 184, 116, XC.P, 14) + Array.from({ length: 21 }, (_, i) => xc(-69 + (i % 7) * 23, -28 + Math.floor(i / 7) * 30, 8, i < 5 ? XC.K : i < 14 ? '#fff' : XC.Y)).join(''))
+      + xg(95, 480, `<path d="M-58 0Q-54 -52 0 -52T58 0Q44 -12 29 0Q15 -12 0 0Q-15 -12 -29 0Q-44 -12 -58 0Z" fill="${XC.G}"/>` + xl('M0 0V42Q0 56 13 56T25 44', XC.K, 7))) }),
+    // 16 · Infecciones y VIH: escudo con microbios y lazo
+    16: () => ({ tint: '#FBEFEA', road: 'dna', svg: svg(xbg('#FBEFEA')
+      + xg(288, 165, `<path d="M0 -84L68 -58V4Q62 62 0 90Q-62 62 -68 4V-58Z" fill="${XC.G}"/>` + xl('M-30 2L-6 28L36 -26', '#fff', 13) + [[-92, -64], [94, -40], [-90, 56]].map(([x, y]) => xl(`M${x - 17} ${y}H${x + 17}M${x} ${y - 17}V${y + 17}M${x - 12} ${y - 12}L${x + 12} ${y + 12}M${x + 12} ${y - 12}L${x - 12} ${y + 12}`, XC.V, 4) + xc(x, y, 11, XC.V)).join(''))
+      + xg(95, 480, xl('M-26 58L14 -20Q26 -50 0 -52T-14 -20L26 58', XC.A, 15))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3210,5 +3277,6 @@
     'emdr-avanzado': n => cache['ea' + n] || (cache['ea' + n] = EA[n] ? EA[n]() : null),
     'apego-adulto': n => cache['av' + n] || (cache['av' + n] = AA[n] ? AA[n]() : null),
     'afrontamiento': n => cache['af' + n] || (cache['af' + n] = AF[n] ? AF[n]() : null),
-    'ansiedad': n => cache['ae' + n] || (cache['ae' + n] = AE[n] ? AE[n]() : null) };
+    'ansiedad': n => cache['ae' + n] || (cache['ae' + n] = AE[n] ? AE[n]() : null),
+    'sexologia': n => cache['sx' + n] || (cache['sx' + n] = SX[n] ? SX[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
