@@ -3308,6 +3308,72 @@
       + xg(288, 165, xr(-98, -78, 196, 100, XC.K, 7) + xr(-88, -68, 176, 80, XC.G, 3) + xl('M-68 -44H-14M-68 -20H-34', '#fff', 7) + xc(42, -28, 22, XC.Y) + xl('M30 -26Q42 -10 54 -26', XC.K, 5) + [[-60, XC.P], [0, XC.A], [60, XC.V]].map(([x, c]) => xc(x, 52, 14, c) + `<path d="M${x - 22} 96V88A22 18 0 0 1 ${x + 22} 88V96Z" fill="${c}"/>`).join(''))
       + xg(95, 480, xl('M-18 -26V-42H18V-26', XC.K, 8) + xr(-54, -26, 108, 74, XC.A, 9) + xl('M-54 8H54', '#fff', 5) + xr(-9, 0, 18, 16, XC.Y, 3))) }),
   };
+  const IE = {
+    // 1 · Un nombre para dos ideas: etiqueta compartida y dos cajas
+    1: () => ({ tint: '#EEF3F8', road: 'ink', svg: svg(xbg('#EEF3F8')
+      + xg(288, 165, xr(-60, -88, 120, 46, XC.K, 8) + xl('M-36 -65H36', '#fff', 8) + xl('M-30 -42L-54 -6M30 -42L54 -6', XC.K, 7) + xr(-98, -4, 86, 80, XC.P, 9) + xr(12, -4, 86, 80, XC.A, 9) + xl('M-76 36L-60 52L-32 20', '#fff', 9) + xc(42, 26, 6, '#fff') + xc(68, 26, 6, '#fff') + xl('M38 48Q55 62 72 48', '#fff', 7))
+      + xg(95, 480, corazon(-4, -4, XC.A, 1.7) + xc(-4, 0, 13, '#fff'))) }),
+    // 2 · Lo que se prometió de más: megáfono y porción de tarta
+    2: () => ({ tint: '#FBF3E8', road: 'talk', svg: svg(xbg('#FBF3E8')
+      + xg(288, 165, `<path d="M-92 -22H-56L44 -76V76L-56 22H-92Z" fill="${XC.A}"/>` + xr(-76, 22, 28, 56, XC.K, 5) + xl('M64 -34Q82 0 64 34M82 -56Q112 0 82 56', XC.Y, 9))
+      + xg(95, 480, xc(0, 0, 48, XC.P) + `<path d="M0 0V-48A48 48 0 0 1 45.6 -14.8Z" fill="${XC.Y}"/>`)) }),
+    // 3 · De Darwin a la guardería: hoja con ramas y cubos infantiles
+    3: () => ({ tint: '#EDF6F0', road: 'trail', svg: svg(xbg('#EDF6F0')
+      + xg(288, 165, xl('M0 90V20M0 20Q-4 -20 -56 -40M0 20Q4 -20 56 -40M0 30V-70', XC.K, 9) + xc(-62, -46, 24, XC.G) + xc(62, -46, 24, XC.Y) + xc(0, -78, 24, XC.A) + xl('M-70 -42Q-62 -34 -54 -42M54 -42Q62 -34 70 -42M-8 -74Q0 -66 8 -74', '#fff', 5))
+      + xg(95, 480, xr(-54, 2, 50, 50, XC.P, 6) + xr(4, 2, 50, 50, XC.A, 6) + xr(-25, -52, 50, 50, XC.Y, 6))) }),
+    // 4 · Cada cultura tiene sus normas: globo y máscaras
+    4: () => ({ tint: '#F0F3FA', road: 'ribbon', svg: svg(xbg('#F0F3FA')
+      + xg(288, 165, xc(0, 0, 84, XC.P) + xl('M-84 0H84M0 -84V84M-60 -56Q0 -26 60 -56M-60 56Q0 26 60 56M0 -84Q-62 0 0 84M0 -84Q62 0 0 84', '#fff', 5))
+      + xg(95, 480, `<path d="M-50 -40Q0 -56 50 -40V4Q44 54 0 58Q-44 54 -50 4Z" fill="${XC.Y}"/>` + xl('M-28 -10H-12M12 -10H28M-22 22Q0 40 22 22', XC.K, 8))) }),
+    // 5 · Qué ocurre cuando nos emocionamos: corazón con pulso y chispa
+    5: () => ({ tint: '#FBEFEC', road: 'wave', svg: svg(xbg('#FBEFEC')
+      + xg(288, 165, corazon(0, -6, XC.A, 3) + xl('M-104 6H-44L-26 -28L-4 36L14 6H104', '#fff', 9))
+      + xg(95, 480, `<path d="M8 -54L-32 10H-4L-12 54L32 -12H4Z" fill="${XC.Y}"/>`)) }),
+    // 6 · Poner orden y poner nombre: mapa de dos ejes y etiqueta
+    6: () => ({ tint: '#F6F0F7', road: 'grid', svg: svg(xbg('#F6F0F7')
+      + xg(288, 165, xr(-88, -88, 84, 84, XC.A, 8) + xr(4, -88, 84, 84, XC.Y, 8) + xr(-88, 4, 84, 84, XC.P, 8) + xr(4, 4, 84, 84, XC.G, 8) + xc(-46, -46, 13, '#fff') + xc(52, -30, 13, '#fff') + xc(-30, 52, 13, '#fff') + xc(40, 36, 13, '#fff'))
+      + xg(95, 480, `<path d="M-56 0L-24 -32H56V32H-24Z" fill="${XC.V}"/>` + xc(-28, 0, 8, '#fff') + xl('M-4 -10H40M-4 10H26', '#fff', 6))) }),
+    // 7 · Explicaciones para un sobresalto: perro y signo de interrogación
+    7: () => ({ tint: '#EFF4EC', road: 'crumbs', svg: svg(xbg('#EFF4EC')
+      + xg(288, 165, `<path d="M-54 -34Q-54 -70 -10 -70T48 -30L84 -18Q94 6 70 16L34 20L28 84H-70L-58 10Z" fill="${XC.K}"/><path d="M-54 -60L-86 -12L-58 14L-34 -40Z" fill="${XC.A}"/>` + xc(18, -32, 8, '#fff') + xl('M-66 48H30', XC.Y, 12))
+      + xg(95, 480, `<path d="M-28 -16Q-28 -46 0 -46T28 -16Q28 0 12 10T0 28" stroke="${XC.P}" stroke-width="13"/>` + xc(0, 50, 9, XC.P))) }),
+    // 8 · El cerebro sin leyendas: cerebro en red y lupa
+    8: () => ({ tint: '#F3F1F9', road: 'axon', svg: svg(xbg('#F3F1F9')
+      + xg(288, 165, `<path d="M-18 -82Q-60 -92 -72 -56Q-106 -40 -92 -4Q-104 34 -66 48Q-48 84 -8 66Q30 90 62 58Q104 46 92 4Q104 -40 68 -54Q50 -92 -18 -82Z" fill="${XC.V}"/>` + xl('M-50 -30L0 -46L46 -22L0 6L-50 -30M0 6L-44 32M0 6L50 32L46 -22M-44 32L50 32', '#fff', 5) + [[-50, -30], [0, -46], [46, -22], [0, 6], [-44, 32], [50, 32]].map(([x, y]) => xc(x, y, 11, XC.Y)).join(''))
+      + xg(95, 480, `<circle cx="-10" cy="-12" r="36" fill="#fff" stroke="${XC.P}" stroke-width="10"/>` + xl('M18 18L52 54', XC.P, 14))) }),
+    // 9 · Cuatro cosas que se pueden hacer bien: escalera y ojo
+    9: () => ({ tint: '#EDF6F4', road: 'spread', svg: svg(xbg('#EDF6F4')
+      + xg(288, 165, [XC.G, XC.Y, XC.V, XC.P].map((c, i) => xr(-96 + i * 49, 40 - i * 40, 45, 46 + i * 40, c, 6)).join('') + xl('M-84 6L46 -100M46 -100L20 -98M46 -100L42 -74', XC.K, 7))
+      + xg(95, 480, `<path d="M-58 0Q0 -56 58 0Q0 56 -58 0Z" fill="#fff" stroke="${XC.P}" stroke-width="8"/>` + xc(0, 0, 18, XC.A))) }),
+    // 10 · Una mezcla de rasgos y talentos: tres círculos y espejo
+    10: () => ({ tint: '#FDF6E3', road: 'prism', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, `<g opacity=".8">` + xc(-36, 28, 58, XC.P) + xc(36, 28, 58, XC.A) + xc(0, -36, 58, XC.Y) + '</g>')
+      + xg(95, 480, `<ellipse cx="0" cy="-16" rx="32" ry="40" fill="#fff" stroke="${XC.V}" stroke-width="9"/>` + xl('M0 28V60', XC.V, 13) + xl('M-12 -28L8 -44', XC.V, 6))) }),
+    // 11 · Preguntar a la propia persona: cuestionario y bocadillo
+    11: () => ({ tint: '#EAF2F8', road: 'ruler', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, xr(-70, -88, 140, 176, '#fff', 8) + `<rect x="-70" y="-88" width="140" height="176" rx="8" stroke="${XC.G}" stroke-width="8"/>` + [0, 1, 2, 3].map(i => xr(-50, -66 + i * 38, 20, 20, i % 2 ? XC.A : XC.P, 4) + xl(`M-14 ${-56 + i * 38}H48`, XC.K, 6)).join(''))
+      + xg(95, 480, `<path d="M-54 -40H54V26H4L-22 52V26H-54Z" fill="${XC.Y}"/>` + xc(-24, -8, 7, XC.K) + xc(0, -8, 7, XC.K) + xc(24, -8, 7, XC.K))) }),
+    // 12 · Resolver problemas emocionales: piezas que encajan y cronómetro
+    12: () => ({ tint: '#F7F3EA', road: 'chain', svg: svg(xbg('#F7F3EA')
+      + xg(288, 165, xr(-92, -46, 88, 92, XC.P, 6) + xr(6, -46, 88, 92, XC.A, 6) + xc(4, 0, 20, XC.P) + xc(-48, -46, 17, XC.P) + xc(50, 46, 17, XC.A) + xl('M-68 10Q-48 28 -28 10M36 16Q54 0 72 16', '#fff', 7) + xc(-62, -12, 6, '#fff') + xc(-34, -12, 6, '#fff') + xc(42, -12, 6, '#fff') + xc(66, -12, 6, '#fff'))
+      + xg(95, 480, `<circle cx="0" cy="6" r="42" fill="#fff" stroke="${XC.G}" stroke-width="9"/>` + xl('M0 6V-20M0 6L16 16', XC.K, 7) + xl('M-12 -54H12', XC.K, 9))) }),
+    // 13 · Regular lo que sentimos: mandos deslizantes y termómetro
+    13: () => ({ tint: '#EBF5EF', road: 'rope', svg: svg(xbg('#EBF5EF')
+      + xg(288, 165, [[-60, -30, XC.A], [0, 24, XC.P], [60, -54, XC.G]].map(([x, y, c]) => xl(`M${x} -84V84`, XC.K, 8) + xr(x - 24, y - 14, 48, 28, c, 8)).join(''))
+      + xg(95, 480, xl('M0 -46V20', XC.A, 22) + xc(0, 36, 22, XC.A) + xl('M0 -20V30', '#fff', 7) + xl('M22 -40H38M22 -20H38M22 0H38', XC.K, 5))) }),
+    // 14 · En la consulta y en la oficina: dos butacas y maletín
+    14: () => ({ tint: '#F5F0EA', road: 'talk', svg: svg(xbg('#F5F0EA')
+      + xg(288, 165, [[-56, XC.P], [56, XC.V]].map(([x, c]) => xc(x, -48, 20, XC.Y) + xr(x - 32, -22, 64, 60, c, 14) + xr(x - 42, 14, 84, 32, c, 10) + xl(`M${x - 28} 48V72M${x + 28} 48V72`, XC.K, 8)).join('') + `<path d="M-24 -98H24V-72H6L0 -62L-6 -72H-24Z" fill="${XC.A}"/>`)
+      + xg(95, 480, xl('M-18 -26V-42H18V-26', XC.K, 8) + xr(-54, -26, 108, 74, XC.G, 9) + xl('M-54 8H54', '#fff', 5) + xr(-9, 0, 18, 16, XC.Y, 3))) }),
+    // 15 · Emociones en el aula: pizarra con caras y lápiz
+    15: () => ({ tint: '#EFF4EC', road: 'bars', svg: svg(xbg('#EFF4EC')
+      + xg(288, 165, xr(-100, -76, 200, 130, XC.K, 8) + xr(-90, -66, 180, 110, XC.G, 4) + [[-54, XC.Y, 'M-66 -4Q-54 8 -42 -4'], [0, '#fff', 'M-12 0H12'], [54, XC.A, 'M42 4Q54 -8 66 4']].map(([x, c, d]) => xc(x, -10, 25, c) + xc(x - 8, -18, 4, XC.K) + xc(x + 8, -18, 4, XC.K) + xl(d, XC.K, 5)).join('') + xl('M-60 54L-74 92M60 54L74 92', XC.K, 9))
+      + xg(95, 480, `<g transform="rotate(40)">${xr(-13, -56, 26, 84, XC.Y, 3) + xr(-13, -62, 26, 16, XC.A, 4)}<path d="M-13 28H13L0 56Z" fill="${XC.K}"/></g>`)) }),
+    // 16 · Fuera del laboratorio: camino al horizonte y robot
+    16: () => ({ tint: '#E9EDF7', road: 'night', svg: svg(xbg('#E9EDF7')
+      + xg(288, 165, xc(0, -30, 40, XC.Y) + `<path d="M-104 84V10Q-60 -26 -14 6Q30 -30 104 6V84Z" fill="${XC.G}"/><path d="M-34 84Q-20 40 10 34Q30 28 16 6H26Q50 30 30 42Q8 54 28 84Z" fill="#fff"/>`)
+      + xg(95, 480, xl('M0 -40V-56', XC.K, 6) + xc(0, -58, 8, XC.A) + xr(-46, -40, 92, 74, XC.P, 14) + xc(-18, -10, 9, '#fff') + xc(18, -10, 9, '#fff') + xl('M-18 16H18', '#fff', 7) + xr(-24, 40, 48, 14, XC.K, 5))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3346,5 +3412,6 @@
     'afrontamiento': n => cache['af' + n] || (cache['af' + n] = AF[n] ? AF[n]() : null),
     'ansiedad': n => cache['ae' + n] || (cache['ae' + n] = AE[n] ? AE[n]() : null),
     'sexologia': n => cache['sx' + n] || (cache['sx' + n] = SX[n] ? SX[n]() : null),
-    'positiva': n => cache['pv' + n] || (cache['pv' + n] = PV[n] ? PV[n]() : null) };
+    'positiva': n => cache['pv' + n] || (cache['pv' + n] = PV[n] ? PV[n]() : null),
+    'inteligencia-emocional': n => cache['ie' + n] || (cache['ie' + n] = IE[n] ? IE[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
