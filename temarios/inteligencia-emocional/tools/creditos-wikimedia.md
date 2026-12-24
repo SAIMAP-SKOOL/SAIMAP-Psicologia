@@ -1,0 +1,9 @@
+# Imágenes de Wikimedia Commons (inteligencia-emocional)
+
+- wm-gardner.png · «Howard Gardner (2013) (cropped).png» · Citizen University · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · https://commons.wikimedia.org/wiki/File:Howard_Gardner_%282013%29_%28cropped%29.png · Ninguno
+- wm-salovey.jpg · «Yale University President Peter Salovey… (cropped).jpg» · Departamento de Defensa de EE. UU. · Dominio público · https://commons.wikimedia.org/wiki/File:Yale_University_President_Peter_Salovey_at_the_Yale_University_Reserve_Officers%27_Training_Corps_Commissioning_Ceremony_in_New_Haven,_Conn,_May_23,_2016_%28cropped%29.jpg · Recortada y reducida
+- wm-darwin.jpg · «Expression of the Emotions Figure 18.png» · T. W. Wood, en Darwin (1872) · Dominio público · https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_18.png · Reducida
+- wm-lebrun.jpg · «A frightened and an angry face… Wellcome V0009326.jpg» · A partir de Charles Le Brun; Wellcome Collection · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · https://commons.wikimedia.org/wiki/File:A_frightened_and_an_angry_face,_left_and_right_respectively._Wellcome_V0009326.jpg · Reducida
+- wm-james.jpg · «William James b1842c.jpg» · Notman Studios · Dominio público · https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg · Reducida
+- wm-amigdala-rm.png · «MRI Location Amygdala up.png» · Amber Rieder, Jenna Traynor y Geoffrey B. Hall · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · https://commons.wikimedia.org/wiki/File:MRI_Location_Amygdala_up.png · Ninguno
+- wm-fmri.jpg · «FMRI BOLD activation in an emotional Stroop task.jpg» · Shima Ovaysikia, Khalid A. Tahir, Jason L. Chan y Joseph F. X. DeSouza · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) · https://commons.wikimedia.org/wiki/File:FMRI_BOLD_activation_in_an_emotional_Stroop_task.jpg · Reducida

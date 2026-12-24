@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "title": "Inteligencia Emocional · SAIMAP Psicología",
+  "cover_title": "Inteligencia<br>Emocional",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades sobre qué es la inteligencia emocional, cómo se mide y qué se ha prometido de más: emociones, cultura y cerebro, modelos de capacidad y de rasgo, cuestionarios y pruebas, regulación, salud, consulta, trabajo y escuela. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Inteligencia Emocional · SAIMAP Psicología",
+  "pdf": "Inteligencia-Emocional_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-idea.md",
+    "02-raices.md",
+    "03a-emocion.md",
+    "03b-explicar.md",
+    "04a-modelos.md",
+    "04b-medir.md",
+    "05-salud.md",
+    "06-aprender.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-idea.md",
+    "02-raices.md",
+    "03a-emocion.md",
+    "03b-explicar.md",
+    "04a-modelos.md",
+    "04b-medir.md",
+    "05-salud.md",
+    "06-aprender.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
