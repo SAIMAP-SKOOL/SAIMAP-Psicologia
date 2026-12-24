@@ -3107,6 +3107,73 @@
       + xg(288, 165, `<path d="M-94 -40Q-94 -62 -74 -62T-54 -40V10H-20V56H-94Z" fill="${XC.V}"/><path d="M94 -40Q94 -62 74 -62T54 -40V10H20V56H94Z" fill="${XC.P}"/>` + xl('M-84 58V76M-30 58V76M84 58V76M30 58V76', XC.K, 8) + corazon(0, -44, XC.A, .7))
       + xg(95, 480, `<circle cx="0" cy="0" r="52" fill="#fff" stroke="${XC.K}" stroke-width="8"/><path d="M24 -34L9 9L-9 -9Z" fill="${XC.A}"/><path d="M-24 34L9 9L-9 -9Z" fill="${XC.G}"/>`)) }),
   };
+  // ---------- escenarios de Ansiedad, Estrés y Salud ----------
+  const AE = {
+    // 1 · Qué es estar estresado: puente cargado y muelle
+    1: () => ({ tint: '#EDF3F8', road: 'spine', svg: svg(xbg('#EDF3F8')
+      + xg(288, 165, xl('M-100 40Q0 -10 100 40', XC.P, 12) + xl('M-100 40V82M100 40V82M-50 24V82M50 24V82', XC.P, 7) + xr(-46, -42, 40, 40, XC.A, 5) + xr(4, -42, 40, 40, XC.Y, 5) + xr(-22, -86, 40, 40, XC.V, 5))
+      + xg(95, 480, xl('M-30 52H30M-30 -52H30M-26 40L26 26L-26 12L26 -2L-26 -16L26 -30L-26 -42', XC.K, 7))) }),
+    // 2 · Lo que nos pasa y lo que hacemos: paraguas bajo la lluvia y brújula
+    2: () => ({ tint: '#EAF2F7', road: 'water', svg: svg(xbg('#EAF2F7')
+      + xg(288, 165, `<path d="M-92 -4Q-86 -84 0 -84T92 -4Q70 -22 46 -4Q24 -22 0 -4Q-24 -22 -46 -4Q-70 -22 -92 -4Z" fill="${XC.A}"/>` + xl('M0 -4V70Q0 90 20 90T38 72', XC.K, 9) + xl('M-84 26L-92 50M-52 34L-60 58M66 26L58 50M92 38L84 62M-70 -92L-76 -76M74 -96L68 -80', XC.P, 7))
+      + xg(95, 480, `<circle cx="0" cy="0" r="50" fill="#fff" stroke="${XC.P}" stroke-width="8"/><path d="M22 -32L9 9L-9 -9Z" fill="${XC.A}"/><path d="M-22 32L9 9L-9 -9Z" fill="${XC.G}"/>`)) }),
+    // 3 · Cuando el trabajo enferma: escritorio con pila de papeles y cerilla gastada
+    3: () => ({ tint: '#F6F1E7', road: 'grid', svg: svg(xbg('#F6F1E7')
+      + xg(288, 165, xr(-100, 40, 200, 14, XC.K, 4) + xl('M-84 54V92M84 54V92', XC.K, 9) + xr(-86, -34, 92, 62, XC.P, 7) + xr(-78, -26, 76, 46, '#fff', 3) + xl('M-40 28V40', XC.P, 10) + [0, 1, 2, 3, 4, 5].map(i => xr(26 + (i % 2) * 6, 26 - i * 16, 56, 12, [XC.A, XC.Y, XC.G][i % 3], 2)).join(''))
+      + xg(95, 480, xl('M-8 58L10 -20', XC.Y, 10) + xl('M10 -20L20 -48', XC.K, 11) + xl('M34 -46Q46 -58 36 -72', XC.K, 5))) }),
+    // 4 · El cuerpo en guardia: riñón con glándula suprarrenal y escudo
+    4: () => ({ tint: '#FBEFEA', road: 'vessel', svg: svg(xbg('#FBEFEA')
+      + xg(288, 165, `<path d="M-20 -44C-78 -52 -92 22 -58 66C-30 98 14 82 12 52C10 34 -14 32 -14 14C-14 -4 12 -6 10 -22C8 -38 -4 -42 -20 -44Z" fill="${XC.A}"/><path d="M-66 -46Q-48 -96 -14 -80Q14 -66 8 -46Q-28 -62 -66 -46Z" fill="${XC.Y}"/>` + xl('M20 12H54V92', XC.V, 9) + xc(52, -52, 8, XC.P) + xc(78, -28, 8, XC.P) + xc(80, -74, 8, XC.P))
+      + xg(95, 480, `<path d="M0 -56L48 -38V4Q44 44 0 62Q-44 44 -48 4V-38Z" fill="${XC.P}"/>` + xl('M-20 2L-4 20L24 -16', '#fff', 9))) }),
+    // 5 · Miedo y ansiedad: campana de alarma y signo de interrogación
+    5: () => ({ tint: '#FDF5E4', road: 'beam', svg: svg(xbg('#FDF5E4')
+      + xg(288, 165, `<path d="M-58 40V-16A58 58 0 0 1 58 -16V40L78 62H-78Z" fill="${XC.Y}"/>` + xc(0, 78, 14, XC.K) + xc(0, -82, 10, XC.K) + xl('M-84 -50Q-104 -14 -86 22M84 -50Q104 -14 86 22', XC.A, 8))
+      + xg(95, 480, `<path d="M-52 -46H52V26H10L-10 52V26H-52Z" fill="${XC.P}"/>` + xt(0, 10, '?', '#fff', 52))) }),
+    // 6 · De dónde sale la ansiedad: raíces de un árbol y dos engranajes
+    6: () => ({ tint: '#EFF5EC', road: 'vine', svg: svg(xbg('#EFF5EC')
+      + xg(288, 165, `<path d="M-14 34H14L10 -20H-10Z" fill="${XC.K}"/>` + xc(-32, -46, 34, XC.G) + xc(32, -46, 34, XC.G) + xc(0, -74, 34, XC.G) + xl('M0 34V88M-6 36Q-14 62 -50 64M-50 64L-76 84M6 36Q14 62 50 64M50 64L76 84M-26 58L-34 88M26 58L34 88', XC.K, 7))
+      + xg(95, 480, [0, 45, 90, 135].map(a => `<g transform="translate(-18 -10) rotate(${a})">${xl('M-38 0H38', XC.V, 12)}</g>`).join('') + xc(-18, -10, 28, XC.V) + xc(-18, -10, 11, '#fff') + [0, 45, 90, 135].map(a => `<g transform="translate(38 36) rotate(${a})">${xl('M-24 0H24', XC.Y, 9)}</g>`).join('') + xc(38, 36, 17, XC.Y) + xc(38, 36, 7, '#fff'))) }),
+    // 7 · Pánico, agorafobia y fobias: ascensor y araña
+    7: () => ({ tint: '#F2F0F7', road: 'ruler', svg: svg(xbg('#F2F0F7')
+      + xg(288, 165, xr(-62, -92, 124, 176, XC.K, 6) + xr(-50, -66, 47, 142, XC.P, 2) + xr(3, -66, 47, 142, XC.P, 2) + `<path d="M-22 -86L-14 -74H-30ZM22 -74L14 -86H30Z" fill="${XC.Y}"/>` + xc(84, 0, 8, XC.A) + xc(84, 26, 8, XC.G))
+      + xg(95, 480, xl('M0 -76V-20', XC.K, 4) + xl('M-14 -6Q-40 -30 -56 -6M-16 4Q-44 -6 -56 22M-14 12Q-36 16 -44 44M14 -6Q40 -30 56 -6M16 4Q44 -6 56 22M14 12Q36 16 44 44', XC.K, 6) + xc(0, 4, 20, XC.V) + xc(0, -16, 11, XC.V))) }),
+    // 8 · Preocuparse, exponerse, separarse: nube de pensamientos y maleta
+    8: () => ({ tint: '#EEF4F3', road: 'talk', svg: svg(xbg('#EEF4F3')
+      + xg(288, 165, xc(-44, -24, 38, XC.P) + xc(4, -48, 46, XC.P) + xc(52, -22, 36, XC.P) + xr(-76, -24, 156, 40, XC.P, 20) + xl('M-44 -22Q-20 -56 0 -22T44 -22Q28 6 4 -14T-36 -4', '#fff', 7) + xc(-46, 40, 13, XC.P) + xc(-68, 68, 8, XC.P))
+      + xg(95, 480, xr(-52, -24, 104, 72, XC.A, 9) + xl('M-20 -26V-46H20V-26', XC.K, 8) + xl('M-28 -22V46M28 -22V46', XC.K, 6))) }),
+    // 9 · Medir lo que no se ve: cuestionario y lupa
+    9: () => ({ tint: '#F0F4EC', road: 'ruler', svg: svg(xbg('#F0F4EC')
+      + xg(288, 165, xr(-66, -88, 132, 176, '#fff', 8) + `<rect x="-66" y="-88" width="132" height="176" rx="8" stroke="${XC.P}" stroke-width="8"/>` + [0, 1, 2, 3].map(i => xl(`M-48 ${-56 + i * 36}H-6`, XC.K, 6) + [0, 1, 2].map(j => xc(16 + j * 18, -56 + i * 36, 6, j === (i * 2 + 1) % 3 ? XC.A : XC.Y)).join('')).join(''))
+      + xg(95, 480, `<circle cx="-10" cy="-12" r="38" fill="#fff" stroke="${XC.G}" stroke-width="10"/>` + xl('M18 18L54 56', XC.G, 14) + xl('M-32 -8H-20L-12 -28L-2 8L6 -8H14', XC.A, 6))) }),
+    // 10 · Anatomía de una emoción: máscaras de teatro y ondas
+    10: () => ({ tint: '#FCF2E6', road: 'wave', svg: svg(xbg('#FCF2E6')
+      + xg(288, 165, `<path d="M-96 -70Q-50 -52 -4 -70V-8Q-8 44 -50 56Q-92 44 -96 -8Z" fill="${XC.Y}"/><path d="M4 -44Q50 -26 96 -44V18Q92 70 50 82Q8 70 4 18Z" fill="${XC.V}"/>` + xl('M-74 -26H-62M-38 -26H-26M-76 10Q-50 38 -24 10M26 0H38M62 0H74M26 50Q50 24 74 50', '#fff', 8))
+      + xg(95, 480, xl('M-60 -24Q-40 -54 -20 -24T20 -24T60 -24', XC.A, 8) + xl('M-60 8Q-40 -22 -20 8T20 8T60 8', XC.P, 8) + xl('M-60 40Q-40 10 -20 40T20 40T60 40', XC.G, 8))) }),
+    // 11 · De la ira a la vergüenza: volcán y espejo
+    11: () => ({ tint: '#FBEDEA', road: 'trail', svg: svg(xbg('#FBEDEA')
+      + xg(288, 165, `<path d="M-100 88L-30 -30H30L100 88Z" fill="${XC.K}"/><path d="M-30 -30H30L42 -8Q26 6 16 -8Q4 24 -10 -4Q-24 14 -42 -8Z" fill="${XC.A}"/>` + xl('M0 -46V-92M-20 -48Q-26 -76 -52 -80M20 -48Q26 -76 52 -80', XC.Y, 9))
+      + xg(95, 480, `<ellipse cx="0" cy="-18" rx="36" ry="44" fill="#fff" stroke="${XC.V}" stroke-width="9"/>` + xl('M0 28V62', XC.V, 13) + xc(-12, -24, 5, XC.K) + xc(12, -24, 5, XC.K) + xl('M-12 4Q0 -8 12 4', XC.K, 6))) }),
+    // 12 · ¿Enferman las emociones?: corazón con latido y carta escrita
+    12: () => ({ tint: '#FBEDEF', road: 'ecg', svg: svg(xbg('#FBEDEF')
+      + xg(288, 165, corazon(0, 0, XC.A, 2.5) + xl('M-60 0H-28L-14 -30L8 28L22 0H60', '#fff', 8))
+      + xg(95, 480, xr(-54, -36, 88, 84, '#fff', 5) + `<rect x="-54" y="-36" width="88" height="84" rx="5" stroke="${XC.P}" stroke-width="7"/>` + xl('M-38 -14H16M-38 6H16M-38 26H-8', XC.P, 5) + xl('M8 30L52 -42', XC.Y, 11))) }),
+    // 13 · La mente que busca peligros: foco sobre una figura y laberinto
+    13: () => ({ tint: '#EFEEF6', road: 'maze', svg: svg(xbg('#EFEEF6')
+      + xg(288, 165, `<path d="M-84 -78L22 88H98L-52 -96Z" fill="${XC.Y}"/><path d="M-104 -84L-70 -108L-46 -78L-80 -54Z" fill="${XC.K}"/><path d="M52 6L82 58H22Z" fill="${XC.A}"/>` + xl('M52 26V40', '#fff', 7) + xc(52, 50, 4, '#fff') + xc(-62, 62, 11, XC.P) + xc(-28, 78, 11, XC.P) + xc(66, -52, 11, XC.P))
+      + xg(95, 480, xl('M-54 54V-54H54V54H-26V-26H26V26H2', XC.V, 9))) }),
+    // 14 · Formas de ser ante el estrés: junco que se dobla y piezas distintas
+    14: () => ({ tint: '#EDF6EF', road: 'crumbs', svg: svg(xbg('#EDF6EF')
+      + xg(288, 165, xl('M-50 88Q-50 -10 40 -58M-20 88Q-16 14 66 -22M10 88Q18 40 84 18', XC.G, 9) + `<ellipse cx="50" cy="-66" rx="26" ry="11" transform="rotate(-28 50 -66)" fill="${XC.K}"/><ellipse cx="78" cy="-28" rx="24" ry="10" transform="rotate(-22 78 -28)" fill="${XC.K}"/>` + xl('M-104 -60Q-76 -76 -50 -60T-4 -64M-104 -30Q-84 -42 -62 -30', XC.P, 8))
+      + xg(95, 480, xc(-30, -22, 25, XC.A) + xr(6, -46, 48, 48, XC.P, 6) + `<path d="M-30 14L-4 58H-56Z" fill="${XC.Y}"/><path d="M30 10L56 36L30 62L4 36Z" fill="${XC.V}"/>`)) }),
+    // 15 · Tratar la ansiedad con pruebas: escalera hacia lo temido y pastilla
+    15: () => ({ tint: '#ECF3F9', road: 'chain', svg: svg(xbg('#ECF3F9')
+      + xg(288, 165, xr(-96, 52, 44, 36, XC.G, 3) + xr(-50, 24, 44, 64, XC.Y, 3) + xr(-4, -4, 44, 92, XC.A, 3) + xr(42, -32, 44, 120, XC.V, 3) + xl('M64 -34V-92', XC.K, 7) + `<path d="M66 -94L104 -78L66 -62Z" fill="${XC.P}"/>` + xc(-74, 14, 11, XC.K) + `<path d="M-92 50V44A18 18 0 0 1 -56 44V50Z" fill="${XC.K}"/>`)
+      + xg(95, 480, `<g transform="rotate(-35)"><path d="M0 -24H-34A24 24 0 0 0 -34 24H0Z" fill="${XC.A}"/><path d="M0 -24H34A24 24 0 0 1 34 24H0Z" fill="${XC.P}"/></g>`)) }),
+    // 16 · Calmar el cuerpo y decidir bien: persona en calma y balanza
+    16: () => ({ tint: '#EDF5F3', road: 'beam', svg: svg(xbg('#EDF5F3')
+      + xg(288, 165, xc(0, -66, 22, XC.P) + `<path d="M-26 -36H26L32 34H-32Z" fill="${XC.P}"/>` + xl('M-26 -26Q-62 6 -66 44M26 -26Q62 6 66 44M-76 72Q-30 30 22 72M76 72Q30 30 -22 72', XC.P, 17) + xl('M-96 -40Q-84 -56 -72 -40T-48 -40M48 -40Q60 -56 72 -40T96 -40', XC.G, 7))
+      + xg(95, 480, xl('M0 -52V52M-26 54H26M-50 -36H50', XC.K, 7) + `<path d="M-74 4H-26Q-30 24 -50 24T-74 4Z" fill="${XC.A}"/><path d="M26 4H74Q70 24 50 24T26 4Z" fill="${XC.G}"/>` + xl('M-50 -36L-70 4M-50 -36L-30 4M50 -36L30 4M50 -36L70 4', XC.K, 3))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3142,5 +3209,6 @@
     'emdr': n => cache['em' + n] || (cache['em' + n] = EM[n] ? EM[n]() : null),
     'emdr-avanzado': n => cache['ea' + n] || (cache['ea' + n] = EA[n] ? EA[n]() : null),
     'apego-adulto': n => cache['av' + n] || (cache['av' + n] = AA[n] ? AA[n]() : null),
-    'afrontamiento': n => cache['af' + n] || (cache['af' + n] = AF[n] ? AF[n]() : null) };
+    'afrontamiento': n => cache['af' + n] || (cache['af' + n] = AF[n] ? AF[n]() : null),
+    'ansiedad': n => cache['ae' + n] || (cache['ae' + n] = AE[n] ? AE[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
