@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "title": "Psicología Positiva · SAIMAP Psicología",
+  "cover_title": "Psicología<br>Positiva",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades sobre qué hace que una vida vaya bien y qué se ha prometido de más: emociones agradables, felicidad y bienestar, autodeterminación y flujo, fortalezas y virtudes, salud positiva, cuestionarios, ejercicios y programas clínicos, escolares y laborales. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Psicología Positiva · SAIMAP Psicología",
+  "pdf": "Psicologia-Positiva_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-origen.md",
+    "02-emociones.md",
+    "03a-felicidad.md",
+    "03b-crecer.md",
+    "04a-saber.md",
+    "04b-cuidar.md",
+    "05-salud.md",
+    "06-practica.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-origen.md",
+    "02-emociones.md",
+    "03a-felicidad.md",
+    "03b-crecer.md",
+    "04a-saber.md",
+    "04b-cuidar.md",
+    "05-salud.md",
+    "06-practica.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
