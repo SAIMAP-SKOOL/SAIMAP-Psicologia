@@ -1,0 +1,76 @@
+{
+  "lang": "es",
+  "title": "Sexualidad y Sexología Clínica · SAIMAP Psicología",
+  "cover_title": "Sexualidad y<br>Sexología Clínica",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades para entender la sexualidad sin mitos ni vergüenza: diversidad, derechos y educación; el cuerpo, el deseo y la respuesta sexual; lo que la facilita y lo que la dificulta; cómo se evalúan y se tratan las dificultades de deseo, erección, eyaculación, orgasmo y dolor; anticoncepción, infecciones y VIH hoy. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Sexualidad y Sexología Clínica · SAIMAP Psicología",
+  "pdf": "Sexualidad-y-Sexologia-Clinica_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-entender.md",
+    "02a-cuerpo.md",
+    "02b-deseo.md",
+    "03-factores.md",
+    "04a-evaluar.md",
+    "04b-funcion.md",
+    "05-terapia.md",
+    "06-cuidarse.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-entender.md",
+    "02a-cuerpo.md",
+    "02b-deseo.md",
+    "03-factores.md",
+    "04a-evaluar.md",
+    "04b-funcion.md",
+    "05-terapia.md",
+    "06-cuidarse.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
