@@ -3040,6 +3040,73 @@
       + xg(288, 165, `<path d="M-94 -40Q-94 -62 -74 -62T-54 -40V10H-24V56H-94Z" fill="${XC.P}"/><path d="M94 -40Q94 -62 74 -62T54 -40V10H24V56H94Z" fill="${XC.G}"/>` + xl('M-84 58V76M-34 58V76M84 58V76M34 58V76', XC.K, 8) + xl('M-30 -30H30M-18 -42L-32 -30L-18 -18M18 -42L32 -30L18 -18', XC.A, 7))
       + xg(95, 480, `<circle cx="0" cy="0" r="52" fill="#fff" stroke="${XC.K}" stroke-width="8"/><path d="M24 -34L9 9L-9 -9Z" fill="${XC.A}"/><path d="M-24 34L9 9L-9 -9Z" fill="${XC.P}"/>`)) }),
   };
+  // ---------- Afrontamiento de la Enfermedad Crónica, Severa y Mortal ----------
+  const AF = {
+    // 1 · El cuerpo bajo presión: balanza cargada y latido
+    1: () => ({ tint: '#FBEFEA', road: 'ecg', svg: svg(xbg('#FBEFEA')
+      + xg(288, 165, xl('M0 -70V74M-46 78H46', XC.K, 9) + xl('M-80 -34L80 -62', XC.K, 9) + `<path d="M-110 14H-50Q-54 40 -80 40T-110 14Z" fill="${XC.A}"/><path d="M50 -14H110Q106 12 80 12T50 -14Z" fill="${XC.G}"/>` + xl('M-80 -34L-106 12M-80 -34L-54 12M80 -62L54 -16M80 -62L106 -16', XC.K, 4) + xr(-98, -14, 36, 26, XC.A, 4))
+      + xg(95, 480, xl('M-66 0H-36L-22 -34L-2 36L14 -14L22 0H66', XC.P, 8))) }),
+    // 2 · Hacer frente: persona ante la montaña y dos caminos
+    2: () => ({ tint: '#EDF3F8', road: 'trail', svg: svg(xbg('#EDF3F8')
+      + xg(288, 165, `<path d="M-96 80L-20 -70L22 -4L46 -36L100 80Z" fill="${XC.P}"/><path d="M-20 -70L-42 -26L-22 -38L-6 -22L2 -34Z" fill="#fff"/>` + xl('M-10 80Q-46 46 -8 22T-16 -22', XC.Y, 7))
+      + xg(95, 480, xl('M0 58V-50', XC.K, 9) + `<path d="M0 -48H44L60 -34L44 -20H0Z" fill="${XC.A}"/><path d="M0 -10H-44L-60 4L-44 18H0Z" fill="${XC.G}"/>`)) }),
+    // 3 · Lo que se siente al enfermar: corazón con lluvia y sol
+    3: () => ({ tint: '#FDF6E3', road: 'wave', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, corazon(0, 10, XC.A, 1.9) + xc(62, -66, 24, XC.Y) + xl('M62 -106V-100M102 -66H96M90 -94L86 -90', XC.Y, 6) + xl('M-70 -86L-78 -66M-44 -94L-52 -74M-92 -56L-100 -36', XC.P, 7))
+      + xg(95, 480, xc(-26, 0, 34, XC.V) + xl('M-42 14Q-26 2 -10 14', '#fff', 6) + xc(-38, -8, 4, '#fff') + xc(-14, -8, 4, '#fff') + xc(40, 0, 34, XC.G) + xl('M24 10Q40 22 56 10', '#fff', 6) + xc(28, -8, 4, '#fff') + xc(52, -8, 4, '#fff'))) }),
+    // 4 · Cuando la medicina deja huella: monitor y huella
+    4: () => ({ tint: '#EEF0F6', road: 'nerve', svg: svg(xbg('#EEF0F6')
+      + xg(288, 165, xr(-88, -74, 176, 116, XC.K, 12) + xr(-76, -62, 152, 92, '#fff', 6) + xl('M-68 -14H-34L-22 -44L-2 18L14 -26L24 -14H68', XC.A, 7) + xl('M0 44V72M-40 76H40', XC.K, 10))
+      + xg(95, 480, xl('M-34 34Q-44 -44 0 -44T34 34M-16 44Q-24 -22 0 -22T16 44M0 2V48', XC.V, 8))) }),
+    // 5 · Cronicidad y corazón: corazón y calendario
+    5: () => ({ tint: '#FBEDEC', road: 'ecg', svg: svg(xbg('#FBEDEC')
+      + xg(288, 165, corazon(0, 4, XC.A, 2.5) + xl('M-62 6H-26L-12 -24L10 32L24 6H62', '#fff', 8))
+      + xg(95, 480, xr(-50, -44, 100, 96, '#fff', 8) + `<rect x="-50" y="-44" width="100" height="96" rx="8" stroke="${XC.P}" stroke-width="7"/>` + xr(-50, -44, 100, 26, XC.P, 6) + [-26, 0, 26].map(x => xc(x, 6, 7, XC.G) + xc(x, 32, 7, XC.Y)).join(''))) }),
+    // 6 · Vivir con cáncer: lazo y planta que rebrota
+    6: () => ({ tint: '#F3F0F8', road: 'rope', svg: svg(xbg('#F3F0F8')
+      + xg(288, 165, xl('M-44 84L26 -34Q44 -80 0 -84Q-44 -80 -26 -34L44 84', XC.V, 24))
+      + xg(95, 480, xl('M0 56V-20', XC.G, 9) + `<path d="M0 18Q-48 16 -54 -26Q-8 -26 0 18Z" fill="${XC.G}"/><path d="M0 -6Q4 -50 50 -50Q50 -10 0 -6Z" fill="${XC.G}"/><path d="M-44 58Q0 30 44 58Z" fill="${XC.K}"/>`)) }),
+    // 7 · Otras enfermedades largas: gota, neurona y pastillero
+    7: () => ({ tint: '#EAF4F4', road: 'axon', svg: svg(xbg('#EAF4F4')
+      + xg(288, 165, `<path d="M-46 -86C-84 -30 -92 -8 -92 14A46 46 0 0 0 0 14C0 -8 -8 -30 -46 -86Z" fill="${XC.A}"/>` + xl('M56 -6L88 -44M56 -6L96 6M56 -6L30 -48M56 -6V74M56 40L82 62M56 40L30 66', XC.V, 8) + xc(56, -6, 18, XC.V))
+      + xg(95, 480, xr(-64, -26, 128, 52, XC.P, 10) + [-42, -14, 14, 42].map((x, i) => xr(x - 10, -14, 20, 28, i === 1 ? XC.Y : '#fff', 4)).join(''))) }),
+    // 8 · El recorrido de quien enferma: camino con señales
+    8: () => ({ tint: '#F6F3E9', road: 'crumbs', svg: svg(xbg('#F6F3E9')
+      + xg(288, 165, xl('M-84 84Q-90 30 -20 30T40 -20T-10 -76', XC.K, 9) + xc(-84, 84, 13, XC.G) + xc(-20, 30, 13, XC.Y) + xc(40, -20, 13, XC.A) + xl('M-10 -76V-116', XC.K, 7) + `<path d="M-8 -118L30 -103L-8 -88Z" fill="${XC.P}"/>`)
+      + xg(95, 480, `<circle cx="-10" cy="-10" r="36" fill="#fff" stroke="${XC.P}" stroke-width="10"/>` + xl('M16 18L50 54', XC.P, 14) + xt(-10, 6, '?', XC.A, 46))) }),
+    // 9 · Entender y aliviar el dolor: rayo, alarma y manos que calman
+    9: () => ({ tint: '#FCF1E9', road: 'nerve', svg: svg(xbg('#FCF1E9')
+      + xg(288, 165, `<path d="M16 -96L-54 12H-8L-24 92L56 -22H8Z" fill="${XC.A}"/>` + xl('M-80 -52Q-98 -8 -80 38M84 -42Q102 0 84 46', XC.Y, 8))
+      + xg(95, 480, `<path d="M-40 24V-8A40 40 0 0 1 40 -8V24L54 40H-54Z" fill="${XC.Y}"/>` + xc(0, 50, 10, XC.K) + xc(0, -52, 7, XC.K))) }),
+    // 10 · Perder a alguien: silla vacía y vela
+    10: () => ({ tint: '#F0F1F4', road: 'trail', svg: svg(xbg('#F0F1F4')
+      + xg(288, 165, xl('M-80 -84V84M-80 10H12V84', XC.P, 13) + xl('M-80 -60H-52M-80 -30H-52', XC.P, 7) + `<path d="M62 -76Q92 -40 62 -24Q34 -40 62 -76Z" fill="${XC.Y}"/>` + xr(48, -18, 28, 100, XC.V, 4))
+      + xg(95, 480, `<path d="M-40 34Q-52 -34 34 -46Q44 34 -40 34Z" fill="${XC.G}"/>` + xl('M-54 48L18 -28M-24 16L-22 -14M-8 0L20 4', XC.K, 5))) }),
+    // 11 · Estar ingresado: cama y ventana
+    11: () => ({ tint: '#E9F2F7', road: 'grid', svg: svg(xbg('#E9F2F7')
+      + xg(288, 165, xr(-66, -96, 78, 74, '#fff', 4) + `<rect x="-66" y="-96" width="78" height="74" rx="4" stroke="${XC.K}" stroke-width="7"/>` + xc(-28, -60, 15, XC.Y) + xl('M-94 -2V84M94 34V84M-94 58H94', XC.K, 9) + xr(-88, 24, 178, 30, XC.P, 8) + xr(-84, 4, 44, 22, '#fff', 8))
+      + xg(95, 480, `<path d="M-17 -52H17V-17H52V17H17V52H-17V17H-52V-17H-17Z" fill="${XC.G}"/>`)) }),
+    // 12 · Vivir bien con limitaciones: silla de ruedas y rampa
+    12: () => ({ tint: '#EDF6EF', road: 'ruler', svg: svg(xbg('#EDF6EF')
+      + xg(288, 165, xc(-14, -74, 17, XC.P) + xl('M-14 -48V8H36L56 50', XC.P, 13) + xl('M-14 -26H24', XC.P, 9) + `<circle cx="-12" cy="34" r="42" stroke="${XC.K}" stroke-width="9"/>` + xc(60, 62, 11, XC.K))
+      + xg(95, 480, `<path d="M-66 40L58 -22V40Z" fill="${XC.G}"/>` + xl('M-60 6L52 -50M-60 6V36M52 -50V-20', XC.K, 6))) }),
+    // 13 · Vínculos y cuidados: dos personas y taza compartida
+    13: () => ({ tint: '#FBEEE8', road: 'talk', svg: svg(xbg('#FBEEE8')
+      + xg(288, 165, persona(-50, 8, XC.G, 1.1) + persona(50, 8, XC.P, 1.1) + corazon(0, -76, XC.A, .7))
+      + xg(95, 480, `<path d="M-46 -16H26V22Q26 48 -10 48T-46 22Z" fill="${XC.V}"/>` + xl('M28 -4Q56 0 28 26', XC.V, 8) + xl('M-24 -30Q-34 -44 -24 -58M4 -30Q-6 -44 4 -58', XC.K, 5))) }),
+    // 14 · Herramientas para vivir mejor: caja de herramientas y zapatilla
+    14: () => ({ tint: '#F1F5EA', road: 'pegs', svg: svg(xbg('#F1F5EA')
+      + xg(288, 165, xr(-90, -14, 180, 90, XC.P, 10) + xl('M-32 -18V-44H32V-18', XC.K, 11) + xr(-90, 14, 180, 12, XC.K, 0) + xr(-14, 6, 28, 30, XC.Y, 5) + xl('M-70 -30V-74M66 -30V-70', XC.G, 9) + xc(-70, -80, 13, XC.A) + xc(66, -76, 13, XC.V))
+      + xg(95, 480, `<path d="M-58 -30H-18Q-8 0 36 6Q58 10 58 32H-58Z" fill="${XC.A}"/>` + xr(-60, 32, 120, 12, XC.K, 5) + xl('M-12 -12L-24 -2M2 0L-10 10', '#fff', 5))) }),
+    // 15 · El final de la vida: puesta de sol y manos juntas
+    15: () => ({ tint: '#FCF3E4', road: 'water', svg: svg(xbg('#FCF3E4')
+      + xg(288, 165, `<path d="M-58 20A58 58 0 0 1 58 20Z" fill="${XC.Y}"/>` + xl('M0 -62V-84M-62 -34L-78 -48M62 -34L78 -48', XC.Y, 8) + xl('M-96 28H96', XC.A, 9) + xl('M-70 50H70M-44 72H44', XC.P, 8))
+      + xg(95, 480, `<path d="M-62 20Q-40 -20 -6 -4L10 4Q18 14 4 18L-18 16" stroke="${XC.G}" stroke-width="13"/><path d="M62 34Q40 48 8 36L-18 30" stroke="${XC.V}" stroke-width="13"/>`)) }),
+    // 16 · El terapeuta ante la enfermedad: dos butacas y brújula
+    16: () => ({ tint: '#EBF5F1', road: 'beam', svg: svg(xbg('#EBF5F1')
+      + xg(288, 165, `<path d="M-94 -40Q-94 -62 -74 -62T-54 -40V10H-20V56H-94Z" fill="${XC.V}"/><path d="M94 -40Q94 -62 74 -62T54 -40V10H20V56H94Z" fill="${XC.P}"/>` + xl('M-84 58V76M-30 58V76M84 58V76M30 58V76', XC.K, 8) + corazon(0, -44, XC.A, .7))
+      + xg(95, 480, `<circle cx="0" cy="0" r="52" fill="#fff" stroke="${XC.K}" stroke-width="8"/><path d="M24 -34L9 9L-9 -9Z" fill="${XC.A}"/><path d="M-24 34L9 9L-9 -9Z" fill="${XC.G}"/>`)) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3074,5 +3141,6 @@
     'infantil': n => cache['in' + n] || (cache['in' + n] = XI[n] ? XI[n]() : null),
     'emdr': n => cache['em' + n] || (cache['em' + n] = EM[n] ? EM[n]() : null),
     'emdr-avanzado': n => cache['ea' + n] || (cache['ea' + n] = EA[n] ? EA[n]() : null),
-    'apego-adulto': n => cache['av' + n] || (cache['av' + n] = AA[n] ? AA[n]() : null) };
+    'apego-adulto': n => cache['av' + n] || (cache['av' + n] = AA[n] ? AA[n]() : null),
+    'afrontamiento': n => cache['af' + n] || (cache['af' + n] = AF[n] ? AF[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
