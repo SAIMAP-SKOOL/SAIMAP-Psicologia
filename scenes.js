@@ -3374,6 +3374,74 @@
       + xg(288, 165, xc(0, -30, 40, XC.Y) + `<path d="M-104 84V10Q-60 -26 -14 6Q30 -30 104 6V84Z" fill="${XC.G}"/><path d="M-34 84Q-20 40 10 34Q30 28 16 6H26Q50 30 30 42Q8 54 28 84Z" fill="#fff"/>`)
       + xg(95, 480, xl('M0 -40V-56', XC.K, 6) + xc(0, -58, 8, XC.A) + xr(-46, -40, 92, 74, XC.P, 14) + xc(-18, -10, 9, '#fff') + xc(18, -10, 9, '#fff') + xl('M-18 16H18', '#fff', 7) + xr(-24, 40, 48, 14, XC.K, 5))) }),
   };
+  // Psicoterapias Sistémica y de Pareja: dos motivos por unidad, con los ayudantes xg/xc/xr/xl
+  const sip = (x, y, c, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})">` + xc(0, -34, 17, c) + `<path d="M-26 34V8Q-26 -12 0 -12T26 8V34Z" fill="${c}"/></g>`;
+  const SI = {
+    // 1 · De las máquinas a las familias: termostato y engranaje
+    1: () => ({ tint: '#EAF2F8', road: 'ruler', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, xc(0, 0, 86, XC.P) + xc(0, 0, 66, '#fff') + [-120, -80, -40, 0, 40, 80, 120].map(a => `<g transform="rotate(${a})">` + xl('M0 -58V-46', XC.K, 6) + '</g>').join('') + `<g transform="rotate(40)">` + xl('M0 0V-40', XC.A, 9) + '</g>' + xc(0, 0, 11, XC.K))
+      + xg(95, 480, [0, 45, 90, 135].map(a => `<g transform="rotate(${a})">${xr(-9, -50, 18, 100, XC.Y, 4)}</g>`).join('') + xc(0, 0, 36, XC.Y) + xc(0, 0, 14, '#fff'))) }),
+    // 2 · La familia vista como un conjunto vivo: móvil colgante y brote
+    2: () => ({ tint: '#EDF6F4', road: 'vine', svg: svg(xbg('#EDF6F4')
+      + xg(288, 165, xl('M0 -96V-60M-78 -60H78M-78 -60V-14M0 -60V22M78 -60V-14', XC.K, 6) + xc(-78, 10, 26, XC.A) + xr(-26, 22, 52, 52, XC.P, 8) + `<path d="M78 -14L108 38H48Z" fill="${XC.G}"/>`)
+      + xg(95, 480, xl('M0 52V-10', XC.G, 9) + `<path d="M0 -4Q-46 -6 -48 -48Q-6 -46 0 -4ZM0 14Q44 12 46 -28Q4 -28 0 14Z" fill="${XC.G}"/>` + xl('M-34 54H34', XC.K, 10))) }),
+    // 3 · Lo que decimos y lo que hacemos al decirlo: dos bocadillos y mano
+    3: () => ({ tint: '#FDF6E3', road: 'talk', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, `<path d="M-96 -80H34V0H-40L-66 28V0H-96Z" fill="${XC.P}"/><path d="M-30 14H96V84H72V110L46 84H-30Z" fill="${XC.A}"/>` + xl('M-76 -54H14M-76 -28H-16', '#fff', 7) + xl('M2 58Q32 30 64 58', '#fff', 7))
+      + xg(95, 480, [-27, -9, 9, 27].map((x, i) => xl(`M${x} 6V${[-34, -48, -46, -30][i]}`, XC.Y, 15)).join('') + xr(-35, -8, 70, 54, XC.Y, 18) + xl('M-30 26L-52 4', XC.Y, 15))) }),
+    // 4 · Círculos en lugar de culpables: flechas en círculo y dominó
+    4: () => ({ tint: '#EBF5EF', road: 'chain', svg: svg(xbg('#EBF5EF')
+      + xg(288, 165, xl('M-66 -34A74 74 0 0 1 60 -44', XC.P, 14) + xl('M70 -24A74 74 0 0 1 8 74', XC.A, 14) + xl('M-22 71A74 74 0 0 1 -74 -10', XC.G, 14) + xl('M34 -48L62 -42L64 -70', XC.P, 11) + xl('M32 50L6 74L34 92', XC.A, 11) + xl('M-94 12L-74 -12L-52 8', XC.G, 11))
+      + xg(95, 480, [0, 1, 2].map(i => `<g transform="translate(${-40 + i * 36} 0) rotate(${26 - i * 13})">${xr(-11, -44, 22, 84, XC.V, 4) + xc(0, -22, 5, '#fff') + xc(0, 18, 5, '#fff')}</g>`).join(''))) }),
+    // 5 · El doble vínculo: cruce de señales y nudo
+    5: () => ({ tint: '#F9EEEA', road: 'rope', svg: svg(xbg('#F9EEEA')
+      + xg(288, 165, xl('M0 -88V94', XC.K, 9) + `<path d="M4 -78H72L96 -56L72 -34H4Z" fill="${XC.A}"/><path d="M-4 -20H-72L-96 2L-72 24H-4Z" fill="${XC.P}"/>` + xl('M24 -56H62M-24 2H-62', '#fff', 7))
+      + xg(95, 480, xl('M-60 24Q-20 -60 12 -14T-16 26T60 -26', XC.Y, 13) + xl('M-60 -26Q-34 6 -10 6', XC.Y, 13) + xl('M26 24H60', XC.Y, 13))) }),
+    // 6 · Etapas, rutas distintas y ambiente en casa: casa y nube con sol
+    6: () => ({ tint: '#EFF4EC', road: 'crumbs', svg: svg(xbg('#EFF4EC')
+      + xg(288, 165, `<path d="M-96 -10L0 -92L96 -10Z" fill="${XC.A}"/>` + xr(-74, -10, 148, 98, XC.Y, 4) + xr(-18, 30, 36, 58, XC.K, 4) + xr(-58, 14, 28, 28, '#fff', 3) + xr(30, 14, 28, 28, '#fff', 3))
+      + xg(95, 480, xc(20, -22, 24, XC.Y) + `<path d="M-46 36Q-66 34 -62 14Q-58 -4 -38 -2Q-28 -28 0 -18Q18 -12 18 4Q44 0 46 20Q46 36 30 36Z" fill="${XC.P}"/>`)) }),
+    // 7 · Mapas, cuestionarios y miradas: genograma y lupa
+    7: () => ({ tint: '#EAF2F8', road: 'grid', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, xl('M-50 -62H50M0 -62V0M-60 0H60M-60 0V34M0 0V34M60 0V34', XC.K, 6) + xr(-74, -86, 48, 48, XC.P, 3) + xc(50, -62, 25, XC.A) + xr(-82, 34, 44, 44, XC.P, 3) + xc(0, 56, 23, XC.A) + xc(0, 56, 13, '#fff') + xr(38, 34, 44, 44, XC.P, 3))
+      + xg(95, 480, `<circle cx="-10" cy="-12" r="36" fill="#fff" stroke="${XC.V}" stroke-width="10"/>` + xl('M18 18L52 54', XC.V, 14))) }),
+    // 8 · La conversación que ya es tratamiento: tres butacas y signo de pregunta
+    8: () => ({ tint: '#F5F0EA', road: 'talk', svg: svg(xbg('#F5F0EA')
+      + xg(288, 165, [[-66, 20, XC.P], [66, 20, XC.G], [0, -48, XC.V]].map(([x, y, c]) => sip(x, y, c, 1.05)).join('') + xl('M-34 60Q0 80 34 60M-60 -30L-34 -54M60 -30L34 -54', XC.Y, 7))
+      + xg(95, 480, `<path d="M-28 -16Q-28 -46 0 -46T28 -16Q28 0 12 10T0 28" stroke="${XC.A}" stroke-width="13"/>` + xc(0, 50, 9, XC.A))) }),
+    // 9 · Cambiar el sentido de lo que ocurre: marco que cambia y caleidoscopio
+    9: () => ({ tint: '#F3F1F9', road: 'prism', svg: svg(xbg('#F3F1F9')
+      + xg(288, 165, `<rect x="-88" y="-72" width="130" height="110" rx="6" stroke="${XC.K}" stroke-width="10"/><g transform="rotate(12)"><rect x="-30" y="-46" width="124" height="112" rx="6" fill="#fff" stroke="${XC.Y}" stroke-width="12"/><path d="M-16 54L20 4L42 30L58 14L82 54Z" fill="${XC.G}"/></g>` + xc(56, -8, 12, XC.A))
+      + xg(95, 480, [XC.P, XC.A, XC.G, XC.Y, XC.V, XC.P].map((c, i) => `<g transform="rotate(${i * 60})"><path d="M0 0L-20 -46L20 -46Z" fill="${c}"/></g>`).join(''))) }),
+    // 10 · Tareas, historias y escenas: teatro y libro
+    10: () => ({ tint: '#F9EEEA', road: 'ribbon', svg: svg(xbg('#F9EEEA')
+      + xg(288, 165, xr(-100, -90, 200, 24, XC.K, 4) + `<path d="M-96 -66H-30Q-34 20 -78 76H-96ZM96 -66H30Q34 20 78 76H96Z" fill="${XC.A}"/>` + sip(-20, 42, XC.P, .8) + sip(26, 42, XC.G, .8) + xr(-100, 74, 200, 16, XC.Y, 3))
+      + xg(95, 480, `<path d="M0 -30Q-30 -48 -62 -34V34Q-30 20 0 38Q30 20 62 34V-34Q30 -48 0 -30Z" fill="${XC.P}"/>` + xl('M0 -26V32M-46 -14Q-30 -20 -14 -12M14 -12Q30 -20 46 -14', '#fff', 5))) }),
+    // 11 · De Palo Alto a Milán: espejo unidireccional y triángulo
+    11: () => ({ tint: '#EDF6F4', road: 'street', svg: svg(xbg('#EDF6F4')
+      + xg(288, 165, xr(-8, -92, 16, 184, XC.K, 3) + sip(-60, -4, XC.P, 1.1) + sip(48, -30, XC.G, .85) + sip(84, 34, XC.V, .85) + xl('M-30 -40H-14', XC.Y, 7) + xl('M14 -72H96', XC.Y, 7))
+      + xg(95, 480, `<path d="M0 -44L50 38H-50Z" stroke="${XC.K}" stroke-width="8"/>` + xc(0, -44, 17, XC.A) + xc(50, 38, 17, XC.P) + xc(-50, 38, 17, XC.Y))) }),
+    // 12 · Breves, colaborativas y en red: escala de diez y red
+    12: () => ({ tint: '#FDF6E3', road: 'spread', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, [0, 1, 2, 3, 4].map(i => xr(-100 + i * 41, 60 - i * 34, 35, 28 + i * 34, [XC.P, XC.G, XC.Y, XC.A, XC.V][i], 5)).join('') + xl('M-84 26L62 -96M62 -96L34 -94M62 -96L58 -68', XC.K, 7))
+      + xg(95, 480, xl('M0 0L-46 -32M0 0L44 -36M0 0L-34 44M0 0L48 30M-46 -32L44 -36M-34 44L48 30', XC.K, 5) + xc(0, 0, 17, XC.A) + xc(-46, -32, 13, XC.P) + xc(44, -36, 13, XC.G) + xc(-34, 44, 13, XC.Y) + xc(48, 30, 13, XC.V))) }),
+    // 13 · ¿Funciona? Gráfico de bosque y balanza
+    13: () => ({ tint: '#EAF2F8', road: 'bars', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, xl('M0 -92V72', XC.K, 6) + [[-62, XC.G, 30], [-24, XC.P, 40], [14, XC.P, 26]].map(([y, c, w], i) => xl(`M${-40 - w + i * 14} ${y}H${-40 + w + i * 14}`, c, 7) + xr(-51 + i * 14, y - 11, 22, 22, c, 2)).join('') + `<path d="M-66 56L-34 38L-2 56L-34 74Z" fill="${XC.A}"/>` + xl('M-96 88H96', XC.K, 6))
+      + xg(95, 480, xl('M0 -46V44M-26 46H26M-48 -28H48', XC.K, 8) + `<path d="M-70 0H-26Q-30 22 -48 22T-70 0ZM26 0H70Q66 22 48 22T26 0Z" fill="${XC.Y}"/>` + xl('M-48 -28L-66 0M-48 -28L-30 0M48 -28L30 0M48 -28L66 0', XC.K, 4))) }),
+    // 14 · Qué sostiene y qué desgasta una relación: puente entre dos y gotas
+    14: () => ({ tint: '#F9EEEA', road: 'water', svg: svg(xbg('#F9EEEA')
+      + xg(288, 165, sip(-74, -8, XC.P, 1) + sip(74, -8, XC.A, 1) + xr(-104, 28, 60, 60, XC.K, 4) + xr(44, 28, 60, 60, XC.K, 4) + xl('M-50 34Q0 -2 50 34', XC.Y, 12) + xl('M-24 24V50M0 18V50M24 24V50M-44 52H44', XC.Y, 6))
+      + xg(95, 480, [[-28, 6, XC.P, 1], [22, -14, XC.V, 1.1], [18, 42, XC.P, .7]].map(([x, y, c, s]) => `<path transform="translate(${x} ${y}) scale(${s})" d="M0 -34Q24 -2 24 10A24 24 0 0 1 -24 10Q-24 -2 0 -34Z" fill="${c}"/>`).join(''))) }),
+    // 15 · Tratamientos de pareja con respaldo: dos butacas y anillos
+    15: () => ({ tint: '#EBF5EF', road: 'pegs', svg: svg(xbg('#EBF5EF')
+      + xg(288, 165, [[-56, XC.G], [56, XC.P]].map(([x, c]) => xc(x, -48, 20, XC.Y) + xr(x - 32, -22, 64, 60, c, 14) + xr(x - 42, 14, 84, 32, c, 10) + xl(`M${x - 28} 48V72M${x + 28} 48V72`, XC.K, 8)).join('') + `<path d="M0 -70Q-22 -90 -20 -104Q-10 -116 0 -102Q10 -116 20 -104Q22 -90 0 -70Z" fill="${XC.A}"/>`)
+      + xg(95, 480, `<circle cx="-18" cy="0" r="32" stroke="${XC.Y}" stroke-width="11"/><circle cx="20" cy="0" r="32" stroke="${XC.V}" stroke-width="11"/>`)) }),
+    // 16 · Cuando hay miedo, engaño, ruptura o enfermedad: paraguas y teléfono
+    16: () => ({ tint: '#E9EDF7', road: 'night', svg: svg(xbg('#E9EDF7')
+      + xg(288, 165, `<path d="M-96 0Q-88 -84 0 -88Q88 -84 96 0Q72 -18 48 0Q24 -18 0 0Q-24 -18 -48 0Q-72 -18 -96 0Z" fill="${XC.P}"/>` + xl('M0 -4V70Q0 92 20 90T38 70', XC.K, 9) + sip(-48, 60, XC.G, .8) + xl('M-70 -104L-78 -86M0 -116V-102M70 -104L78 -86', XC.V, 6))
+      + xg(95, 480, xr(-28, -54, 56, 108, XC.K, 10) + xr(-21, -40, 42, 74, '#fff', 3) + xl('M0 -22V16M-19 -3H19', XC.A, 11) + xc(0, 44, 5, '#fff'))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3413,5 +3481,6 @@
     'ansiedad': n => cache['ae' + n] || (cache['ae' + n] = AE[n] ? AE[n]() : null),
     'sexologia': n => cache['sx' + n] || (cache['sx' + n] = SX[n] ? SX[n]() : null),
     'positiva': n => cache['pv' + n] || (cache['pv' + n] = PV[n] ? PV[n]() : null),
-    'inteligencia-emocional': n => cache['ie' + n] || (cache['ie' + n] = IE[n] ? IE[n]() : null) };
+    'inteligencia-emocional': n => cache['ie' + n] || (cache['ie' + n] = IE[n] ? IE[n]() : null),
+    'sistemica': n => cache['si' + n] || (cache['si' + n] = SI[n] ? SI[n]() : null) };
 })(typeof window !== 'undefined' ? window : globalThis);
