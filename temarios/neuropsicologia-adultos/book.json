@@ -1,0 +1,80 @@
+{
+ "lang": "es",
+ "title": "Neuropsicología Clínica en Adultos · SAIMAP Psicología",
+ "cover_title": "Neuropsicología Clínica<br>en Adultos",
+ "subtitle": "Temario SAIMAP · Psicología",
+ "blurb": "16 unidades para entender qué cambia cuando se lesiona un cerebro adulto y qué se puede hacer: de dónde viene la disciplina, qué muestran las imágenes, cómo se evalúa; afasias, amnesias, agnosias y síndromes frontales; ictus, traumatismos y demencias; y cómo se rehabilita y se acompaña. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+ "tags": [
+  "4.º curso · optativa",
+  "16 unidades",
+  "Basado en la evidencia"
+ ],
+ "tag_colors": [
+  "#2D5A7B",
+  "#5FA47A",
+  "#C8553D"
+ ],
+ "toc_title": "Índice",
+ "footer": "Neuropsicología Clínica en Adultos · SAIMAP Psicología",
+ "pdf": "Neuropsicologia-Clinica-en-Adultos_SAIMAP.pdf",
+ "colors": {
+  "P": "#2D5A7B",
+  "A": "#C8553D",
+  "TINT": "#E6EEF4",
+  "STRIPE": [
+   "#5FA47A",
+   "#2D5A7B",
+   "#7A5BA8",
+   "#E0A83A"
+  ]
+ },
+ "files": [
+  "00-intro.md",
+  "01-origenes.md",
+  "02a-ictus-tce.md",
+  "02b-otras-causas.md",
+  "03-evaluar.md",
+  "04a-lenguaje.md",
+  "04b-leer.md",
+  "05a-recordar-reconocer.md",
+  "05b-actuar-decidir.md",
+  "06-demencias.md",
+  "07-rehabilitar.md",
+  "08-apendices.md"
+ ],
+ "unit_files": [
+  "01-origenes.md",
+  "02a-ictus-tce.md",
+  "02b-otras-causas.md",
+  "03-evaluar.md",
+  "04a-lenguaje.md",
+  "04b-leer.md",
+  "05a-recordar-reconocer.md",
+  "05b-actuar-decidir.md",
+  "06-demencias.md",
+  "07-rehabilitar.md"
+ ],
+ "boxes": {
+  "consenso": [
+   "Consenso y debate"
+  ],
+  "mito": [
+   "Mito frecuente"
+  ],
+  "pir": [
+   "Clave PIR"
+  ],
+  "claves": [
+   "Conceptos clave"
+  ],
+  "test": [
+   "Autoevaluación"
+  ],
+  "answers": [
+   "Soluciones"
+  ],
+  "ejemplo": [
+   "Ejemplo resuelto"
+  ]
+ }
+}
