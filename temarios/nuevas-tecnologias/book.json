@@ -1,0 +1,70 @@
+{
+ "lang": "es",
+ "title": "Nuevas Tecnologías Aplicadas a la Psicología · SAIMAP Psicología",
+ "cover_title": "Nuevas Tecnologías<br>Aplicadas a la Psicología",
+ "subtitle": "Temario SAIMAP · Psicología",
+ "blurb": "16 unidades para usar la tecnología con criterio: qué funciona y comparado con qué, cómo atender a distancia, cómo proteger los datos y actuar en una crisis; aplicaciones, relojes y sensores; realidad virtual e inteligencia artificial. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+ "tags": [
+  "4.º curso · optativa",
+  "16 unidades",
+  "Basado en la evidencia"
+ ],
+ "tag_colors": [
+  "#2D5A7B",
+  "#5FA47A",
+  "#C8553D"
+ ],
+ "toc_title": "Índice",
+ "footer": "Nuevas Tecnologías Aplicadas a la Psicología · SAIMAP Psicología",
+ "pdf": "Nuevas-Tecnologias-Aplicadas-a-la-Psicologia_SAIMAP.pdf",
+ "colors": {
+  "P": "#2D5A7B",
+  "A": "#C8553D",
+  "TINT": "#E6EEF4",
+  "STRIPE": [
+   "#5FA47A",
+   "#2D5A7B",
+   "#7A5BA8",
+   "#E0A83A"
+  ]
+ },
+ "files": [
+  "00-intro.md",
+  "01-criterio.md",
+  "02a-distancia.md",
+  "02b-distancia.md",
+  "03-movil.md",
+  "04-virtual-ia.md",
+  "05-apendices.md"
+ ],
+ "unit_files": [
+  "01-criterio.md",
+  "02a-distancia.md",
+  "02b-distancia.md",
+  "03-movil.md",
+  "04-virtual-ia.md"
+ ],
+ "boxes": {
+  "consenso": [
+   "Consenso y debate"
+  ],
+  "mito": [
+   "Mito frecuente"
+  ],
+  "pir": [
+   "Clave PIR"
+  ],
+  "claves": [
+   "Conceptos clave"
+  ],
+  "test": [
+   "Autoevaluación"
+  ],
+  "answers": [
+   "Soluciones"
+  ],
+  "ejemplo": [
+   "Ejemplo resuelto"
+  ]
+ }
+}
