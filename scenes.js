@@ -3509,6 +3509,74 @@
       + xg(288, 165, `<path d="M20 -92L74 -28L20 50L-34 -28Z" fill="${XC.P}"/><path d="M20 -92L74 -28H20Z" fill="${XC.Y}"/><path d="M20 50L-34 -28H20Z" fill="${XC.A}"/>` + xl('M20 50Q-10 70 -30 62T-70 84T-100 74', XC.K, 6) + [[-28, 62], [-68, 82]].map(([x, y]) => `<path d="M${x} ${y}L${x - 14} ${y - 12}V${y + 12}ZM${x} ${y}L${x + 14} ${y - 12}V${y + 12}Z" fill="${XC.G}"/>`).join(''))
       + xg(95, 480, xr(-50, 4, 46, 46, XC.G, 6) + xr(4, 4, 46, 46, XC.V, 6) + xr(-23, -48, 46, 46, XC.A, 6) + xc(-27, 27, 10, '#fff') + xl('M18 27H36M27 18V36', '#fff', 6) + `<path d="M0 -38L11 -16H-11Z" fill="#fff"/>`)) }),
   };
+  // ===== Neuropsicología Clínica Infantil =====
+  const nbrain = (c, c2) => `<path d="M-70 10Q-84 -30 -50 -52Q-24 -78 12 -66Q52 -70 66 -36Q90 -8 66 20Q56 42 26 38Q6 50 -20 40Q-58 46 -70 10Z" fill="${c}"/>` + xl('M-46 -10Q-26 -34 -4 -16M8 -44Q26 -22 46 -34M-30 18Q-6 2 14 18M34 4Q46 -8 58 2', c2 || '#fff', 6);
+  const NN = {
+    // 1 · Un niño no es un adulto pequeño: regla de altura con dos figuras y lupa
+    1: () => ({ tint: '#EEF3F8', road: 'ruler', svg: svg(xbg('#EEF3F8')
+      + pers(262, 200, 2.5, XC.P, .5) + pers(338, 226, 1.4, XC.A, .5) + xg(376, 166, xl('M0 -84V84M-12 -84H0M-8 -42H0M-12 0H0M-8 42H0M-12 84H0', XC.K, 5))
+      + xg(95, 480, `<circle cx="-10" cy="-12" r="38" fill="#fff" stroke="${XC.V}" stroke-width="10"/>` + xl('M18 18L52 52', XC.V, 14) + xt(-10, 4, '?', XC.A, 46))) }),
+    // 2 · Cómo se construye un cerebro: cerebro con andamio y ladrillos
+    2: () => ({ tint: '#FBF3E6', road: 'axon', svg: svg(xbg('#FBF3E6')
+      + xg(285, 160, nbrain(XC.A)) + xg(285, 170, xl('M-96 -84V92M96 -84V92M-96 -40H-74M74 -40H96M-96 64H96M-96 92L-60 64M96 92L60 64', XC.K, 6))
+      + xg(95, 480, [[-60, 20], [-14, 20], [32, 20], [-38, -8], [8, -8], [-14, -36]].map(([x, y], i) => xr(x, y, 42, 24, [XC.Y, XC.P, XC.G][i % 3], 4)).join(''))) }),
+    // 3 · Plasticidad y períodos sensibles: ventana abierta y brote
+    3: () => ({ tint: '#EDF4F1', road: 'vine', svg: svg(xbg('#EDF4F1')
+      + xg(290, 165, xr(-60, -80, 120, 160, '#fff', 6) + xc(18, -34, 22, XC.Y) + `<rect x="-60" y="-80" width="120" height="160" rx="6" stroke="${XC.P}" stroke-width="9"/><path d="M-60 -80L-98 -58V98L-60 80Z" fill="${XC.P}"/><path d="M60 -80L98 -58V98L60 80Z" fill="${XC.P}"/>` + xl('M-60 0H60', XC.P, 6))
+      + xg(95, 480, `<path d="M0 50V-10" stroke="${XC.G}" stroke-width="7"/><path d="M0 4Q-44 -6 -44 -44Q-4 -40 0 4Z" fill="${XC.G}"/><path d="M0 -10Q34 -24 38 -58Q4 -50 0 -10Z" fill="${XC.G}"/>` + xr(-34, 46, 68, 16, XC.A, 6))) }),
+    // 4 · Cómo crecen las funciones: huellas que suben y cubos
+    4: () => ({ tint: '#F4EFF8', road: 'crumbs', svg: svg(xbg('#F4EFF8')
+      + [[228, 250, .8], [268, 214, .95], [306, 166, 1.1], [342, 106, 1.3]].map(([x, y, s], i) => xg(x, y, `<ellipse rx="13" ry="20" fill="${[XC.G, XC.Y, XC.A, XC.V][i]}"/>` + [-12, -4, 4, 12].map((q, j) => xc(q, -28 + Math.abs(j - 1.2) * 3, 4.5, [XC.G, XC.Y, XC.A, XC.V][i])).join(''), s, 28)).join('')
+      + xg(95, 480, xr(-54, 0, 50, 50, XC.P, 7) + xr(4, 0, 50, 50, XC.A, 7) + xr(-25, -56, 50, 50, XC.Y, 7) + xt(-29, 36, 'A', '#fff', 30) + xt(29, 36, 'B', '#fff', 30) + xt(0, -20, '1', '#fff', 30))) }),
+    // 5 · Evaluar a un niño: cuaderno con dibujo y lápices
+    5: () => ({ tint: '#FCF5E4', road: 'dots', svg: svg(xbg('#FCF5E4')
+      + xg(290, 165, xr(-76, -88, 152, 176, '#fff', 8) + `<rect x="-76" y="-88" width="152" height="176" rx="8" stroke="${XC.P}" stroke-width="7"/>` + xc(44, -56, 15, XC.Y) + xl('M-44 62V8L0 -32L44 8V62ZM-12 62V30H12V62', XC.A, 6))
+      + xg(95, 480, [-30, 0, 30].map((x, i) => `<g transform="rotate(${x * .6})">` + xr(x - 9, -46, 18, 84, [XC.G, XC.V, XC.A][i], 3) + `<path d="M${x - 9} -46L${x} -66L${x + 9} -46Z" fill="${XC.K}"/></g>`).join(''))) }),
+    // 6 · Interpretar y contar: curva normal con marca e informe
+    6: () => ({ tint: '#EAF3F6', road: 'bars', svg: svg(xbg('#EAF3F6')
+      + xg(285, 170, `<path d="M-100 60C-50 60 -44 -70 0 -70C44 -70 50 60 100 60Z" fill="${XC.P}"/>` + xl('M-108 60H108', XC.K, 6) + xl('M-40 82V20', XC.A, 7) + xl('M-62 82H-18', XC.A, 7))
+      + xg(95, 480, xr(-40, -56, 80, 108, '#fff', 7) + `<rect x="-40" y="-56" width="80" height="108" rx="7" stroke="${XC.V}" stroke-width="7"/>` + xl('M-22 -32H22M-22 -10H22M-22 12H4', XC.K, 6) + xl('M6 30L16 40L34 18', XC.G, 7))) }),
+    // 7 · Mirar el cerebro infantil: escáner con cerebro y trazado
+    7: () => ({ tint: '#E9EFF7', road: 'scan', svg: svg(xbg('#E9EFF7')
+      + xg(288, 165, `<circle r="92" fill="#fff" stroke="${XC.P}" stroke-width="16"/>` + nbrain(XC.V))
+      + xg(95, 480, xr(-70, -44, 140, 88, XC.K, 10) + xl('M-58 0H-34L-24 -24L-10 26L4 -14L14 0H58', XC.Y, 6))) }),
+    // 8 · Nacer antes o nacer difícil: incubadora con bebé y calendario
+    8: () => ({ tint: '#FBF0EA', road: 'ecg', svg: svg(xbg('#FBF0EA')
+      + xg(285, 165, `<path d="M-90 20V-30Q-90 -74 -46 -74H46Q90 -74 90 -30V20Z" fill="#fff" stroke="${XC.P}" stroke-width="8"/>` + xc(-42, -8, 19, XC.A) + `<path d="M-22 12Q-18 -20 20 -16Q58 -14 62 12Z" fill="${XC.Y}"/>` + xr(-96, 20, 192, 22, XC.P, 6) + xl('M-60 42V88M60 42V88', XC.K, 9))
+      + xg(95, 480, xr(-50, -44, 100, 92, '#fff', 8) + `<rect x="-50" y="-44" width="100" height="92" rx="8" stroke="${XC.G}" stroke-width="7"/>` + xr(-50, -44, 100, 22, XC.G, 6) + xt(0, 30, '37', XC.K, 42))) }),
+    // 9 · Lo que llega al cerebro: gota sobre papel y copa tachada
+    9: () => ({ tint: '#F3EFF7', road: 'water', svg: svg(xbg('#F3EFF7')
+      + xg(290, 165, `<path d="M0 -92Q44 -30 44 6A44 44 0 0 1 -44 6Q-44 -30 0 -92Z" fill="${XC.A}"/>` + xr(-80, 66, 160, 30, '#fff', 5) + [-48, -16, 16, 48].map(x => xc(x, 81, 10, XC.A)).join(''))
+      + xg(95, 480, `<path d="M-26 -46H26L20 -8Q0 14 -20 -8Z" fill="${XC.V}"/>` + xl('M0 6V38M-20 40H20', XC.V, 7) + `<circle r="62" stroke="${XC.K}" stroke-width="9"/>` + xl('M-44 -44L44 44', XC.K, 9))) }),
+    // 10 · Síndromes con nombre: cromosomas y hélice
+    10: () => ({ tint: '#ECEEF8', road: 'dna', svg: svg(xbg('#ECEEF8')
+      + `<g opacity=".5">${chromosome(236, 130, 1.2, -14, XC.P)}${chromosome(294, 176, 1.2, 10, XC.A)}${chromosome(350, 122, 1.2, 22, XC.V)}</g>`
+      + `<g opacity=".5">${helix(40, 540, 150, -.95, 18, XC.G, XC.Y, true)}</g>`) }),
+    // 11 · Discapacidad intelectual y lenguaje: bocadillo con pictogramas y piezas que encajan
+    11: () => ({ tint: '#EDF5F1', road: 'talk', svg: svg(xbg('#EDF5F1')
+      + bubble(200, 86, 176, 112, XC.P, .5) + xg(288, 142, xr(-68, -24, 40, 48, '#fff', 6) + xr(-20, -24, 40, 48, '#fff', 6) + xr(28, -24, 40, 48, '#fff', 6) + xc(-48, 0, 11, XC.Y) + `<path d="M-12 12L0 -14L12 12Z" fill="${XC.A}"/>` + xr(38, -10, 20, 20, XC.G, 4))
+      + xg(95, 480, [0, 1, 2].map(i => xr(-60 + i * 8, 24 - i * 34, 120 - i * 16, 28, [XC.V, XC.G, XC.Y][i], 6)).join('') + pers(0, -62, .8, XC.A, 1))) }),
+    // 12 · TDAH, movimiento y tics: ojo que parpadea, chispa y bicicleta
+    12: () => ({ tint: '#FCF5E4', road: 'wave', svg: svg(xbg('#FCF5E4')
+      + xg(285, 150, `<path d="M20 -80L-34 6H2L-16 84L44 -20H8Z" fill="${XC.Y}" stroke="${XC.K}" stroke-width="5"/>` + xl('M-84 -40Q-64 -60 -52 -34M-92 10Q-70 -8 -58 14M64 -50Q84 -66 92 -40M62 24Q82 8 94 32', XC.A, 7))
+      + xg(95, 485, `<circle cx="-38" cy="18" r="26" stroke="${XC.P}" stroke-width="7"/><circle cx="40" cy="18" r="26" stroke="${XC.P}" stroke-width="7"/>` + xl('M-38 18L-16 -22H24L0 18ZM0 18L-22 -34H-32M40 18L22 -34H36', XC.G, 7))) }),
+    // 13 · Autismo: cesta de Sally con canica e infinito
+    13: () => ({ tint: '#F4EFF8', road: 'ribbon', svg: svg(xbg('#F4EFF8')
+      + xg(285, 170, `<path d="M-70 0H70L54 66H-54Z" fill="${XC.Y}"/>` + xl('M-50 0Q-46 -66 0 -66Q46 -66 50 0', XC.K, 8) + xl('M-60 24H60M-56 46H56', '#fff', 5) + xc(-94, 52, 14, XC.A))
+      + xg(95, 480, xl('M0 0C-24 -40 -66 -40 -66 0C-66 40 -24 40 0 0C24 -40 66 -40 66 0C66 40 24 40 0 0', XC.V, 14))) }),
+    // 14 · Leer, escribir y calcular: libro abierto con letras y ábaco
+    14: () => ({ tint: '#EEF3F8', road: 'pegs', svg: svg(xbg('#EEF3F8')
+      + xg(285, 180, `<path d="M0 -50Q-44 -74 -92 -56V52Q-44 36 0 58Q44 36 92 52V-56Q44 -74 0 -50Z" fill="#fff" stroke="${XC.P}" stroke-width="8"/>` + xl('M0 -50V58', XC.P, 6) + xt(-46, 14, 'm', XC.A, 50) + xt(46, 14, 'a', XC.G, 50)) + xg(285, 90, xt(-34, 0, 's', XC.V, 32) + xt(24, -10, 'o', XC.Y, 32))
+      + xg(95, 480, `<rect x="-56" y="-50" width="112" height="100" rx="8" stroke="${XC.K}" stroke-width="8"/>` + [-26, 0, 26].map((y, i) => xl(`M-52 ${y}H52`, XC.K, 4) + [0, 1, 2, 3].map(j => xc(-38 + j * 19 + (j > i ? 18 : 0), y, 9, [XC.A, XC.G, XC.V][i])).join('')).join(''))) }),
+    // 15 · Daño cerebral adquirido: casco y botiquín
+    15: () => ({ tint: '#FBF0EA', road: 'nerve', svg: svg(xbg('#FBF0EA')
+      + xg(285, 165, `<path d="M-90 30Q-94 -74 4 -76Q92 -74 94 22Z" fill="${XC.A}"/>` + xl('M-50 -30Q-40 -50 -20 -56M0 -26Q4 -46 20 -56M44 -20Q46 -36 54 -44', '#fff', 10) + xl('M-90 30H94', XC.K, 9) + xl('M-60 34Q-40 88 -4 84Q24 80 40 34', XC.K, 6))
+      + xg(95, 480, xr(-58, -34, 116, 82, '#fff', 10) + `<rect x="-58" y="-34" width="116" height="82" rx="10" stroke="${XC.P}" stroke-width="8"/>` + xl('M-22 -36V-52H22V-36', XC.P, 8) + xl('M0 -14V28M-21 7H21', XC.G, 14))) }),
+    // 16 · Rehabilitar creciendo: escalera hacia la meta y mochila
+    16: () => ({ tint: '#EEF6F0', road: 'trail', svg: svg(xbg('#EEF6F0')
+      + xg(285, 175, [0, 1, 2, 3].map(i => xr(-90 + i * 45, 54 - i * 34, 46, 34 + i * 34, [XC.P, XC.G, XC.Y, XC.A][i], 4)).join('') + xl('M66 -50V-108', XC.K, 6) + `<path d="M68 -108L108 -94L68 -78Z" fill="${XC.V}"/>` + pers(-22, 2, .8, XC.K, 1))
+      + xg(95, 480, `<path d="M-46 50V-16Q-46 -58 0 -58Q46 -58 46 -16V50Q46 58 38 58H-38Q-46 58 -46 50Z" fill="${XC.P}"/>` + xr(-30, 6, 60, 38, XC.Y, 8) + xl('M-16 -58Q-14 -76 0 -76Q14 -76 16 -58M-26 -20H26', XC.K, 6))) })
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3540,6 +3608,7 @@
     'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null),
     'metodos': n => cache['mt' + n] || (cache['mt' + n] = XM[n] ? XM[n]() : null),
     'trabajo': n => cache['tr' + n] || (cache['tr' + n] = XO[n] ? XO[n]() : null),
+    'neuropsicologia-infantil': n => cache['ni' + n] || (cache['ni' + n] = NN[n] ? NN[n]() : null),
     'infantil': n => cache['in' + n] || (cache['in' + n] = XI[n] ? XI[n]() : null),
     'emdr': n => cache['em' + n] || (cache['em' + n] = EM[n] ? EM[n]() : null),
     'emdr-avanzado': n => cache['ea' + n] || (cache['ea' + n] = EA[n] ? EA[n]() : null),
