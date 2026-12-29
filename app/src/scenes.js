@@ -3577,6 +3577,74 @@
       + xg(285, 175, [0, 1, 2, 3].map(i => xr(-90 + i * 45, 54 - i * 34, 46, 34 + i * 34, [XC.P, XC.G, XC.Y, XC.A][i], 4)).join('') + xl('M66 -50V-108', XC.K, 6) + `<path d="M68 -108L108 -94L68 -78Z" fill="${XC.V}"/>` + pers(-22, 2, .8, XC.K, 1))
       + xg(95, 480, `<path d="M-46 50V-16Q-46 -58 0 -58Q46 -58 46 -16V50Q46 58 38 58H-38Q-46 58 -46 50Z" fill="${XC.P}"/>` + xr(-30, 6, 60, 38, XC.Y, 8) + xl('M-16 -58Q-14 -76 0 -76Q14 -76 16 -58M-26 -20H26', XC.K, 6))) })
   };
+  // ---------- Neuropsicología Clínica en Adultos ----------
+  const nbr = (c, s) => `<g transform="scale(${s || 1})"><path d="M-80 12Q-94 -28 -62 -50Q-40 -80 4 -74Q52 -80 76 -44Q98 -14 80 14Q72 36 44 34Q40 52 20 50L14 78H-4L-6 46Q-32 58 -50 36Q-76 36 -80 12Z" fill="${c}"/></g>`;
+  const NA = {
+    // 1 · De dónde viene: cerebro con lóbulos y libro antiguo
+    1: () => ({ tint: '#F5F0EA', road: 'ink', svg: svg(xbg('#F5F0EA')
+      + xg(288, 165, nbr(XC.P, 1.15) + xl('M-4 -78Q-16 -34 4 6M-62 10Q-20 -14 38 2', '#fff', 6) + xc(-38, -18, 17, XC.A))
+      + xg(95, 480, `<path d="M0 -26Q-26 -44 -58 -34V34Q-26 24 0 42Q26 24 58 34V-34Q26 -44 0 -26Z" fill="${XC.Y}"/>` + xl('M0 -24V40', XC.K, 6) + xl('M-44 -14Q-28 -18 -14 -10M-44 6Q-28 2 -14 10M14 -10Q28 -18 44 -14M14 10Q28 2 44 6', '#fff', 5))) }),
+    // 2 · Ver el cerebro por dentro: escáner y trazado
+    2: () => ({ tint: '#EAF2F8', road: 'scan', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, xc(0, -6, 92, XC.K) + xc(0, -6, 56, '#fff') + nbr(XC.A, .5) + xr(-96, 66, 192, 20, XC.P, 8))
+      + xg(95, 480, xr(-60, -44, 120, 88, XC.G, 10) + xl('M-46 0H-24L-14 -24L2 26L14 -10L22 0H46', '#fff', 7))) }),
+    // 3 · El ictus y sus huellas: arteria con un trombo y reloj
+    3: () => ({ tint: '#F9EEEA', road: 'vessel', svg: svg(xbg('#F9EEEA')
+      + xg(288, 165, xl('M-20 96V10Q-20 -20 -60 -40L-88 -86M-20 10Q-16 -24 34 -36L84 -84M34 -36L92 -20', XC.A, 25) + xc(6, -27, 20, XC.K) + xc(80, 48, 7, XC.A) + xc(56, 74, 5, XC.A))
+      + xg(95, 480, xc(0, 0, 52, XC.P) + xc(0, 0, 40, '#fff') + xl('M0 0V-26M0 0L20 10', XC.K, 8))) }),
+    // 4 · Traumatismo craneoencefálico: casco de moto y ondas de golpe
+    4: () => ({ tint: '#FDF6E3', road: 'crumbs', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, `<path d="M-82 44Q-98 -76 0 -82Q92 -78 86 10L84 60H26Q8 60 6 42H-82Z" fill="${XC.A}"/><path d="M8 -28H84Q90 -4 85 20H24Q8 16 8 -28Z" fill="${XC.K}"/>` + xl('M-60 -28Q-44 -56 -14 -62', '#fff', 8))
+      + xg(95, 480, [18, 36, 54].map((r, i) => `<circle r="${r}" stroke="${[XC.A, XC.Y, XC.P][i]}" stroke-width="9" fill="none"/>`).join(''))) }),
+    // 5 · Otras causas: virus y placa de mielina
+    5: () => ({ tint: '#EBF5EF', road: 'dots', svg: svg(xbg('#EBF5EF')
+      + xg(288, 165, [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<g transform="rotate(${a})">` + xl('M0 -50V-80', XC.G, 9) + xc(0, -86, 11, XC.G) + '</g>').join('') + xc(0, 0, 57, XC.G) + xc(-18, -14, 12, '#fff') + xc(20, 6, 9, '#fff') + xc(-6, 26, 7, '#fff'))
+      + xg(95, 480, xl('M-66 0H66', XC.K, 7) + xr(-60, -17, 30, 34, XC.Y, 12) + xr(-24, -17, 30, 34, XC.Y, 12) + xr(34, -17, 30, 34, XC.Y, 12) + xc(20, -14, 5, XC.A) + xc(22, 14, 4, XC.A))) }),
+    // 6 · Evaluar a una persona: conversación y hoja con perfil
+    6: () => ({ tint: '#F3F1F9', road: 'ruler', svg: svg(xbg('#F3F1F9')
+      + xg(288, 165, xr(-70, -88, 140, 176, XC.V, 12) + xr(-56, -66, 112, 140, '#fff', 5) + xl('M-42 40L-22 -6L0 14L20 -34L42 -14', XC.P, 7) + [[-42, 40], [-22, -6], [0, 14], [20, -34], [42, -14]].map(([x, y]) => xc(x, y, 8, XC.A)).join('') + xr(-26, -100, 52, 26, XC.K, 7))
+      + xg(95, 480, sip(-32, 12, XC.P, 1.15) + sip(32, 12, XC.G, 1.15) + xc(-10, -46, 6, XC.Y) + xc(8, -46, 6, XC.Y) + xc(26, -46, 6, XC.Y))) }),
+    // 7 · Dos hemisferios: vista superior unida por el cuerpo calloso y dos manos en balanza
+    7: () => ({ tint: '#EAF2F8', road: 'chain', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, `<path d="M-8 -88Q-78 -86 -82 -4Q-80 82 -8 86Z" fill="${XC.P}"/><path d="M8 -88Q78 -86 82 -4Q80 82 8 86Z" fill="${XC.A}"/>` + xr(-22, -16, 44, 32, XC.Y, 8) + xl('M-62 -26Q-44 -40 -30 -26M-64 22Q-46 8 -30 26M62 -26Q44 -40 30 -26M64 22Q46 8 30 26', '#fff', 6))
+      + xg(95, 480, xc(-26, 0, 30, XC.G) + xc(26, 0, 30, XC.V) + xl('M-38 0H-14M14 0H38M26 -12V12', '#fff', 7))) }),
+    // 8 · Las afasias: bocadillos, uno entrecortado
+    8: () => ({ tint: '#FDF6E3', road: 'talk', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, `<path d="M-90 -76H46Q60 -76 60 -62V-10Q60 4 46 4H-40L-66 30V4H-76Q-90 4 -90 -10V-62Q-90 -76 -76 -76Z" fill="${XC.P}"/>` + xl('M-68 -48H-48M-24 -48H-8M20 -48H36M-68 -24H-60M-32 -24H-6', '#fff', 8) + `<path d="M-14 26H82Q94 26 94 38V74Q94 86 82 86H66V104L46 86H-14Q-26 86 -26 74V38Q-26 26 -14 26Z" fill="${XC.G}"/>` + xc(10, 56, 8, '#fff') + xc(34, 56, 8, '#fff') + xc(58, 56, 8, '#fff'))
+      + xg(95, 480, `<path d="M-50 -8Q-24 -34 0 -18Q24 -34 50 -8Q24 34 0 34T-50 -8Z" fill="${XC.A}"/>` + xl('M-42 -6Q-16 2 0 -4Q16 2 42 -6', '#fff', 6))) }),
+    // 9 · Leer, escribir y calcular: página, lápiz y ábaco
+    9: () => ({ tint: '#EDF6F4', road: 'grid', svg: svg(xbg('#EDF6F4')
+      + xg(288, 165, xr(-76, -84, 124, 168, XC.K, 8) + xr(-66, -74, 104, 148, '#fff', 4) + xl('M-50 -48H22M-50 -22H8M-50 4H22M-50 30H-14', XC.P, 7) + `<g transform="translate(46 34) rotate(35)">` + xr(-12, -76, 24, 104, XC.Y, 3) + `<path d="M-12 28H12L0 56Z" fill="${XC.K}"/>` + xr(-12, -88, 24, 16, XC.A, 4) + '</g>')
+      + xg(95, 480, xl('M-54 -48V48M54 -48V48M-54 -28H54M-54 0H54M-54 28H54', XC.K, 6) + [[-34, -28, XC.A], [-14, -28, XC.A], [30, -28, XC.A], [-34, 0, XC.G], [16, 0, XC.G], [36, 0, XC.G], [-8, 28, XC.V], [34, 28, XC.V]].map(([x, y, c]) => xc(x, y, 10, c)).join(''))) }),
+    // 10 · Recordar después de una lesión: fotografías y espejo con estrella
+    10: () => ({ tint: '#F9EEEA', road: 'trail', svg: svg(xbg('#F9EEEA')
+      + xg(288, 165, `<g transform="rotate(-12) translate(-26 -8)">` + xr(-56, -66, 112, 132, XC.K, 5) + xr(-48, -58, 96, 92, XC.P, 3) + sip(0, 10, '#fff', 1) + `</g><g transform="rotate(10) translate(34 22)" opacity=".85">` + xr(-52, -60, 104, 124, XC.Y, 5) + xr(-44, -52, 88, 86, '#fff', 3) + '</g>')
+      + xg(95, 480, xl('M0 -52L14 -18L50 -16L22 8L32 44L0 24L-32 44L-22 8L-50 -16L-14 -18Z', XC.V, 9) + xl('M0 -30L7 -8L28 -6', XC.A, 5))) }),
+    // 11 · Ver, oír y tocar sin reconocer: ojo con llave y oreja
+    11: () => ({ tint: '#EAF2F8', road: 'dots', svg: svg(xbg('#EAF2F8')
+      + xg(288, 165, `<path d="M-98 -20Q0 -106 98 -20Q0 66 -98 -20Z" fill="${XC.P}"/>` + xc(0, -20, 40, '#fff') + xc(0, -20, 26, XC.K) + xc(9, -30, 7, '#fff') + `<circle cx="-44" cy="74" r="15" stroke="${XC.Y}" stroke-width="10" fill="none"/>` + xl('M-28 74H56M34 74V92M52 74V90', XC.Y, 10))
+      + xg(95, 480, xl('M-26 -4Q-30 -48 6 -50Q42 -48 38 -10Q34 12 16 24Q14 50 -8 48', XC.A, 12) + xl('M-6 -8Q-4 -28 8 -28Q22 -26 16 -8Q10 0 4 10', XC.A, 8))) }),
+    // 12 · Espacio, gesto y conciencia: reloj con las horas a un lado y cepillo
+    12: () => ({ tint: '#EBF5EF', road: 'pegs', svg: svg(xbg('#EBF5EF')
+      + xg(288, 165, xc(0, 0, 92, XC.K) + xc(0, 0, 79, '#fff') + `<path d="M0 -79A79 79 0 0 0 0 79Z" fill="#D5DCE0"/>` + [-80, -57, -34, -11, 11, 34, 57, 80].map(a => { const r = a * Math.PI / 180; return xc(f(Math.cos(r) * 60), f(Math.sin(r) * 60), 6, XC.A); }).join('') + xl('M0 0V-42M0 0L30 12', XC.P, 8))
+      + xg(95, 480, `<g transform="rotate(-28)">` + xr(-62, -7, 124, 15, XC.G, 7) + [0, 1, 2, 3].map(i => xr(22 + i * 10, -28, 7, 22, XC.P, 2)).join('') + '</g>')) }),
+    // 13 · Dirigir la conducta: volante y cruce de caminos
+    13: () => ({ tint: '#FDF6E3', road: 'trail', svg: svg(xbg('#FDF6E3')
+      + xg(288, 165, `<circle r="80" stroke="${XC.K}" stroke-width="20" fill="none"/>` + xl('M-74 -8H-24M74 -8H24M0 26V74', XC.K, 16) + xc(0, 2, 31, XC.A) + xl('M-12 2H12', '#fff', 7))
+      + xg(95, 480, xl('M0 -54V54', XC.K, 9) + `<path d="M4 -46H38L54 -32L38 -18H4Z" fill="${XC.G}"/><path d="M-4 -10H-38L-54 4L-38 18H-4Z" fill="${XC.P}"/>`)) }),
+    // 14 · Del olvido cotidiano al alzhéimer: calendario con hojas que vuelan y gafas
+    14: () => ({ tint: '#F3F1F9', road: 'night', svg: svg(xbg('#F3F1F9')
+      + xg(288, 165, xr(-84, -58, 140, 144, XC.V, 10) + xr(-72, -24, 116, 98, '#fff', 4) + xl('M-52 -72V-44M24 -72V-44', XC.K, 11) + [0, 1, 2, 3, 4, 5].map(i => xr(-60 + (i % 3) * 34, -12 + Math.floor(i / 3) * 40, 24, 26, [XC.P, XC.P, '#D5DCE0', XC.Y, '#D5DCE0', '#D5DCE0'][i], 3)).join('') + `<g transform="translate(76 -58) rotate(24)">` + xr(-15, -17, 30, 34, XC.A, 3) + `</g><g transform="translate(94 -4) rotate(-18)">` + xr(-11, -12, 22, 25, XC.Y, 3) + '</g>')
+      + xg(95, 480, `<circle cx="-29" r="22" stroke="${XC.K}" stroke-width="8" fill="#fff"/><circle cx="29" r="22" stroke="${XC.K}" stroke-width="8" fill="#fff"/>` + xl('M-7 -2Q0 -8 7 -2M-51 -4L-62 -14M51 -4L62 -14', XC.K, 7))) }),
+    // 15 · Otras demencias: cuatro siluetas de cerebro y zapatos en marcha
+    15: () => ({ tint: '#EDF1F6', road: 'water', svg: svg(xbg('#EDF1F6')
+      + xg(288, 165, [[-48, -48, XC.P], [48, -48, XC.A], [-48, 44, XC.Y], [48, 44, XC.G]].map(([x, y, c]) => `<g transform="translate(${x} ${y})">${nbr(c, .5)}</g>`).join('') + xc(-72, -52, 8, '#fff') + xc(72, -50, 8, '#fff') + xc(-46, 40, 8, '#fff') + xc(26, 40, 5, '#fff') + xc(56, 34, 5, '#fff') + xc(66, 48, 5, '#fff'))
+      + xg(95, 480, [[-34, 20, 0], [-2, 26, 0], [6, -34, 0], [38, -28, 0]].map(([x, y, a], i) => `<g transform="translate(${x} ${y}) rotate(${14 + a}) scale(.85)"><ellipse rx="11" ry="19" fill="${[XC.V, XC.P, XC.V, XC.P][i]}"/><ellipse cy="28" rx="8" ry="7" fill="${[XC.V, XC.P, XC.V, XC.P][i]}"/></g>`).join(''))) }),
+    // 16 · Rehabilitar y acompañar: dos personas junto a una casa y agenda con marcas
+    16: () => ({ tint: '#EBF5EF', road: 'vine', svg: svg(xbg('#EBF5EF')
+      + xg(288, 165, `<path d="M0 -96L96 -18H72V84H-72V-18H-96Z" fill="${XC.P}"/>` + xr(-52, -14, 104, 98, '#fff', 4) + sip(-22, 50, XC.A, 1.05) + sip(24, 50, XC.G, 1.05))
+      + xg(95, 480, xr(-44, -52, 88, 104, XC.K, 8) + xr(-36, -44, 72, 88, '#fff', 4) + [-24, 0, 24].map((y, i) => xl(`M-26 ${y}L-20 ${y + 7}L-9 ${y - 7}`, XC.G, 6) + xl(`M4 ${y}H26`, [XC.P, XC.A, XC.Y][i], 6)).join(''))) }),
+  };
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3608,6 +3676,7 @@
     'psicometria': n => cache['pm' + n] || (cache['pm' + n] = PM[n] ? PM[n]() : null),
     'metodos': n => cache['mt' + n] || (cache['mt' + n] = XM[n] ? XM[n]() : null),
     'trabajo': n => cache['tr' + n] || (cache['tr' + n] = XO[n] ? XO[n]() : null),
+    'neuropsicologia-adultos': n => cache['na' + n] || (cache['na' + n] = NA[n] ? NA[n]() : null),
     'neuropsicologia-infantil': n => cache['ni' + n] || (cache['ni' + n] = NN[n] ? NN[n]() : null),
     'infantil': n => cache['in' + n] || (cache['in' + n] = XI[n] ? XI[n]() : null),
     'emdr': n => cache['em' + n] || (cache['em' + n] = EM[n] ? EM[n]() : null),
