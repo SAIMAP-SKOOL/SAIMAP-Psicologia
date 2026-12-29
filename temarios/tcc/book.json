@@ -1,0 +1,82 @@
+{
+  "lang": "es",
+  "title": "Tratamientos Cognitivo-Conductuales · SAIMAP Psicología",
+  "cover_title": "Tratamientos<br>Cognitivo-Conductuales",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades para pasar de la teoría al lunes por la mañana: de dónde viene la TCC y por qué ayuda; cómo se escucha, se evalúa y se formula un caso; cómo se prepara una sesión y se aplican las técnicas; qué dicen los ensayos y qué callan; y cómo se tratan la depresión, la ansiedad, las obsesiones, el insomnio o la psicosis, en personas adultas y en la infancia. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Tratamientos Cognitivo-Conductuales · SAIMAP Psicología",
+  "pdf": "Tratamientos-Cognitivo-Conductuales_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01a-raices.md",
+    "01b-cambio.md",
+    "02a-persona.md",
+    "02b-formular.md",
+    "03a-plan.md",
+    "03b-tecnicas.md",
+    "03c-durar.md",
+    "04-evidencia.md",
+    "05a-animo-ansiedad.md",
+    "05b-duda.md",
+    "06-menores.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01a-raices.md",
+    "01b-cambio.md",
+    "02a-persona.md",
+    "02b-formular.md",
+    "03a-plan.md",
+    "03b-tecnicas.md",
+    "03c-durar.md",
+    "04-evidencia.md",
+    "05a-animo-ansiedad.md",
+    "05b-duda.md",
+    "06-menores.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "lang": "es",
+  "title": "Psicoterapias Sistémica y de Pareja · SAIMAP Psicología",
+  "cover_title": "Psicoterapias Sistémica<br>y de Pareja",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "16 unidades para entender a las familias y a las parejas sin buscar culpables: el origen del modelo, la comunicación y sus enredos; cómo se evalúa a una familia, cómo se pregunta y qué se propone; las escuelas, de Palo Alto al diálogo abierto; qué funciona según los ensayos; y cómo se trata a una pareja, y cuándo no. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "4.º curso · optativa",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Psicoterapias Sistémica y de Pareja · SAIMAP Psicología",
+  "pdf": "Psicoterapias-Sistemica-y-de-Pareja_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-mirada.md",
+    "02a-mensajes.md",
+    "02b-trampa.md",
+    "03-familias.md",
+    "04a-preguntar.md",
+    "04b-actuar.md",
+    "05a-modelos.md",
+    "05b-eficacia.md",
+    "06a-pareja.md",
+    "06b-proteger.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-mirada.md",
+    "02a-mensajes.md",
+    "02b-trampa.md",
+    "03-familias.md",
+    "04a-preguntar.md",
+    "04b-actuar.md",
+    "05a-modelos.md",
+    "05b-eficacia.md",
+    "06a-pareja.md",
+    "06b-proteger.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
