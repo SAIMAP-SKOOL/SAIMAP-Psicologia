@@ -1,0 +1,74 @@
+{
+ "lang": "es",
+ "title": "Neuropsicología Clínica Infantil · SAIMAP Psicología",
+ "cover_title": "Neuropsicología Clínica<br>Infantil",
+ "subtitle": "Temario SAIMAP · Psicología",
+ "blurb": "16 unidades para entender un cerebro que crece y ayudar cuando algo se complica: cómo se construye, cómo se evalúa a un niño, qué puede ocurrir antes y alrededor del nacimiento; lenguaje, TDAH, autismo y aprendizaje; daño adquirido y rehabilitación en casa y en la escuela. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+ "tags": [
+  "4.º curso · optativa",
+  "16 unidades",
+  "Basado en la evidencia"
+ ],
+ "tag_colors": [
+  "#2D5A7B",
+  "#5FA47A",
+  "#C8553D"
+ ],
+ "toc_title": "Índice",
+ "footer": "Neuropsicología Clínica Infantil · SAIMAP Psicología",
+ "pdf": "Neuropsicologia-Clinica-Infantil_SAIMAP.pdf",
+ "colors": {
+  "P": "#2D5A7B",
+  "A": "#C8553D",
+  "TINT": "#E6EEF4",
+  "STRIPE": [
+   "#5FA47A",
+   "#2D5A7B",
+   "#7A5BA8",
+   "#E0A83A"
+  ]
+ },
+ "files": [
+  "00-intro.md",
+  "01a-pensar-desarrollo.md",
+  "01b-cambiar-crecer.md",
+  "02-conocer.md",
+  "03-comienzo.md",
+  "04a-distintos.md",
+  "04b-distintos.md",
+  "05-dano-rehabilitar.md",
+  "06-apendices.md"
+ ],
+ "unit_files": [
+  "01a-pensar-desarrollo.md",
+  "01b-cambiar-crecer.md",
+  "02-conocer.md",
+  "03-comienzo.md",
+  "04a-distintos.md",
+  "04b-distintos.md",
+  "05-dano-rehabilitar.md"
+ ],
+ "boxes": {
+  "consenso": [
+   "Consenso y debate"
+  ],
+  "mito": [
+   "Mito frecuente"
+  ],
+  "pir": [
+   "Clave PIR"
+  ],
+  "claves": [
+   "Conceptos clave"
+  ],
+  "test": [
+   "Autoevaluación"
+  ],
+  "answers": [
+   "Soluciones"
+  ],
+  "ejemplo": [
+   "Ejemplo resuelto"
+  ]
+ }
+}
