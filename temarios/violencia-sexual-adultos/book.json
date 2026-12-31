@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "Violencia sexual en la edad adulta: intervención · SAIMAP Psicología",
+  "cover_title": "Violencia sexual<br>en la edad adulta",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Comprender, acompañar e intervenir. 16 unidades sobre la violencia sexual entre personas adultas: qué es consentir y qué dice la ley española, cuánto ocurre y quién agrede, los mitos que culpan a la víctima, el impacto psicológico, la primera atención, los tratamientos con apoyo científico, el trabajo social y el camino judicial, la prevención, las redes de apoyo y el cierre. Con recuadros de consenso y debate, mitos, claves de examen y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Violencia sexual en la edad adulta · SAIMAP Psicología",
+  "pdf": "Violencia-Sexual-en-la-Edad-Adulta_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01a-entender.md",
+    "01b-riesgo.md",
+    "02-entorno.md",
+    "03-impacto.md",
+    "04-tratar.md",
+    "05-justicia.md",
+    "06-prevenir.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01a-entender.md",
+    "01b-riesgo.md",
+    "02-entorno.md",
+    "03-impacto.md",
+    "04-tratar.md",
+    "05-justicia.md",
+    "06-prevenir.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

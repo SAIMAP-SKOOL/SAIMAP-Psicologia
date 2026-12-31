@@ -62,7 +62,7 @@ window.SP_CATALOG = {
     { id: 'emdr-avanzado', t: 'EMDR en casos complejos', area: 'trauma', estado: 'ok', color: 2, hue: 190 },
     { id: 'apego-adulto', t: 'Apego en la vida adulta: vínculos y relaciones', area: 'trauma', estado: 'ok', color: 1, hue: 15 },
     { id: 'abuso-infantil', t: 'Abuso sexual en la infancia: detectar e intervenir', area: 'trauma', estado: 'ok', color: 3, hue: 118 },
-    { id: 'violencia-sexual-adultos', t: 'Violencia sexual en la edad adulta: intervención', area: 'trauma', estado: 'soon' },
+    { id: 'violencia-sexual-adultos', t: 'Violencia sexual en la edad adulta: intervención', area: 'trauma', estado: 'ok', color: 5, hue: 336 },
     { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'soon' },
     { id: 'violencia-genero', t: 'Atención psicológica a mujeres víctimas de violencia de género', area: 'trauma', estado: 'soon' },
     { id: 'adversidad-temprana', t: 'Huellas de la adversidad infantil en la vida adulta', area: 'trauma', estado: 'soon' },
