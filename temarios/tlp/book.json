@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "Trastorno límite de la personalidad: comprender, evaluar y tratar · SAIMAP Psicología",
+  "cover_title": "Trastorno límite<br>de la personalidad",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Comprender, evaluar y tratar. 16 unidades sobre el trastorno límite de la personalidad: su historia y sus criterios, cómo se vive por dentro, los modelos que lo explican, lo que se sabe de los genes, la infancia y el cerebro, su evolución, el riesgo de suicidio, la evaluación, las psicoterapias con ensayos, los fármacos, las crisis, la familia y la recuperación. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Trastorno límite de la personalidad · SAIMAP Psicología",
+  "pdf": "Trastorno-Limite-de-la-Personalidad_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-historia.md",
+    "02-vivir.md",
+    "03a-modelos.md",
+    "03b-origen.md",
+    "04-evolucion.md",
+    "05-evaluar.md",
+    "06-entorno.md",
+    "07-apendices.md"
+  ],
+  "unit_files": [
+    "01-historia.md",
+    "02-vivir.md",
+    "03a-modelos.md",
+    "03b-origen.md",
+    "04-evolucion.md",
+    "05-evaluar.md",
+    "06-entorno.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
