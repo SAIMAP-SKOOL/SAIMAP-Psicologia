@@ -63,7 +63,7 @@ window.SP_CATALOG = {
     { id: 'apego-adulto', t: 'Apego en la vida adulta: vínculos y relaciones', area: 'trauma', estado: 'ok', color: 1, hue: 15 },
     { id: 'abuso-infantil', t: 'Abuso sexual en la infancia: detectar e intervenir', area: 'trauma', estado: 'ok', color: 3, hue: 118 },
     { id: 'violencia-sexual-adultos', t: 'Violencia sexual en la edad adulta: intervención', area: 'trauma', estado: 'ok', color: 5, hue: 336 },
-    { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'soon' },
+    { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'ok', color: 2, hue: 226 },
     { id: 'violencia-genero', t: 'Atención psicológica a mujeres víctimas de violencia de género', area: 'trauma', estado: 'soon' },
     { id: 'adversidad-temprana', t: 'Huellas de la adversidad infantil en la vida adulta', area: 'trauma', estado: 'soon' },
     { id: 'neuro-trauma', t: 'Neurociencia del trauma', area: 'trauma', estado: 'soon' },
