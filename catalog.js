@@ -66,7 +66,7 @@ window.SP_CATALOG = {
     { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'ok', color: 2, hue: 226 },
     { id: 'violencia-genero', t: 'Violencia de género: comprender, evaluar y acompañar', area: 'trauma', estado: 'ok', color: 4, hue: 286 },
     { id: 'adversidad-temprana', t: 'Huellas de la adversidad infantil en la vida adulta', area: 'trauma', estado: 'soon' },
-    { id: 'neuro-trauma', t: 'Neurociencia del trauma', area: 'trauma', estado: 'soon' },
+    { id: 'neuro-trauma', t: 'Neurociencia del trauma: cerebro, cuerpo y vínculos', area: 'trauma', estado: 'ok', color: 3, hue: 89 },
     { id: 'acoso-escolar', t: 'Acoso escolar y ciberacoso', area: 'trauma', estado: 'soon' },
     { id: 'duelo', t: 'Duelo prolongado: evaluación y tratamiento', area: 'trauma', estado: 'soon' },
     { id: 'trauma-complejo', t: 'Trauma complejo y TEPT complejo', area: 'trauma', estado: 'soon' },
