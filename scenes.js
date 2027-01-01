@@ -3980,6 +3980,74 @@
       + xg(95, 480, xc(0, -14, 24, XC.Y) + xl('M0 -56V-50M-40 -36L-34 -31M40 -36L34 -31', XC.Y, 8) + `<path d="M-64 50Q-30 4 0 20T64 50Z" fill="${XC.G}"/>` + xl('M-8 50Q10 38 -2 26', '#fff', 8))) }),
   };
 
+  // Acoso escolar y ciberacoso
+  const AQ = {
+    // 1 · Qué es acoso: uno frente a tres y balanza inclinada
+    1: () => ({ tint: '#EEF3F8', road: 'talk', svg: svg(xbg('#EEF3F8')
+      + xg(288, 165, persona(-76, 30, XC.K, .95) + persona(4, -8, XC.A, .8) + persona(34, 52, XC.A, .8) + persona(64, -8, XC.A, .8) + xl('M-38 30L-18 30', XC.Y, 9))
+      + xg(95, 480, xl('M0 -40V44M-28 48H28M-54 -14L54 -44', XC.K, 9) + xc(-54, 2, 20, XC.A) + xc(54, -28, 11, XC.P))) }),
+    // 2 · Formas: puño, bocadillo con aspas y mochila
+    2: () => ({ tint: '#FAF1E6', road: 'pegs', svg: svg(xbg('#FAF1E6')
+      + xg(288, 165, bubble(-98, -88, 132, 78, XC.A, 1) + xl('M-64 -66L-44 -32M-44 -66L-64 -32M-20 -66L0 -32M0 -66L-20 -32', '#fff', 8) + bubble(-22, 20, 120, 70, XC.P, 1, 'r'))
+      + xg(95, 480, xl('M-18 -46Q0 -72 18 -46', XC.K, 8) + xr(-38, -46, 76, 96, XC.G, 20) + xr(-26, 2, 52, 34, XC.Y, 8) + xl('M-10 14H10', XC.K, 5))) }),
+    // 3 · Cuánto ocurre: cuatro barras con distinto corte y lupa
+    3: () => ({ tint: '#EAF5F1', road: 'bars', svg: svg(xbg('#EAF5F1')
+      + xg(288, 165, [[-78, 40, XC.P], [-34, 78, XC.Y], [10, 120, XC.A], [54, 120, XC.V]].map(([x, h, c]) => xr(x, 70 - h, 34, h, c, 5)).join('') + xl('M-94 76H100', XC.K, 8) + xl('M-90 14H96', XC.K, 4))
+      + xg(95, 480, `<circle cx="-6" cy="-10" r="36" stroke="${XC.K}" stroke-width="10"/>` + xl('M22 18L50 48', XC.K, 14) + xl('M-20 -10H8M-6 -24V4', XC.A, 7))) }),
+    // 4 · Un asunto de grupo: corro de seis papeles y ojo que mira
+    4: () => ({ tint: '#F3EEF8', road: 'dots', svg: svg(xbg('#F3EEF8')
+      + xg(288, 165, [XC.A, XC.Y, XC.Y, XC.G, XC.G, XC.P].map((c, i) => { const a = i * Math.PI / 3 - Math.PI / 2; return persona(f(76 * Math.cos(a)), f(76 * Math.sin(a)) + 6, c, .62); }).join('') + xc(0, 2, 20, XC.K))
+      + xg(95, 480, `<path d="M-56 0Q0 -56 56 0Q0 56 -56 0Z" fill="${XC.P}"/>` + xc(0, 0, 22, '#fff') + xc(0, 0, 11, XC.K))) }),
+    // 5 · La familia: casa con ventanas y dos hermanos
+    5: () => ({ tint: '#FBF0E9', road: 'street', svg: svg(xbg('#FBF0E9')
+      + xg(288, 165, `<path d="M0 -96L100 -18H78V88H-78V-18H-100Z" fill="${XC.A}"/>` + xr(-54, 2, 40, 40, '#fff', 4) + xr(14, 2, 40, 86, XC.K, 4) + xl('M-34 2V42M-54 22H-14', XC.A, 5))
+      + xg(95, 480, persona(-24, 4, XC.P, 1.05) + persona(32, 18, XC.Y, .72))) }),
+    // 6 · Por qué ocurre: cinco niveles y podio
+    6: () => ({ tint: '#EEF6EA', road: 'wave', svg: svg(xbg('#EEF6EA')
+      + xg(288, 165, xc(0, 0, 98, XC.P) + xc(0, 12, 80, XC.G) + xc(0, 24, 62, XC.Y) + xc(0, 36, 44, XC.A) + xc(0, 48, 26, XC.K))
+      + xg(95, 480, xr(-56, 8, 36, 46, XC.P, 4) + xr(-18, -18, 36, 72, XC.A, 4) + xr(20, 20, 36, 34, XC.G, 4) + `<path d="M-18 -30V-58L-7 -46L0 -62L7 -46L18 -58V-30Z" fill="${XC.Y}"/>`)) }),
+    // 7 · Culpa y silencio: círculo que se cierra y boca con cremallera
+    7: () => ({ tint: '#F8ECEF', road: 'chain', svg: svg(xbg('#F8ECEF')
+      + xg(288, 165, xl('M70 -42A82 82 0 1 0 80 22', XC.A, 14) + `<path d="M44 -50L94 -60L82 -10Z" fill="${XC.A}"/>` + persona(0, 12, XC.P, 1.15))
+      + xg(95, 480, xc(0, 0, 50, XC.Y) + xc(-17, -12, 6, XC.K) + xc(17, -12, 6, XC.K) + xl('M-26 20H26', XC.K, 6) + xl('M-18 12V28M-6 12V28M6 12V28M18 12V28', XC.K, 4))) }),
+    // 8 · Lo que deja: nube que se aclara y corazón con tirita
+    8: () => ({ tint: '#E9F0F8', road: 'crumbs', svg: svg(xbg('#E9F0F8')
+      + xg(288, 165, xc(46, -44, 38, XC.Y) + `<path d="M-92 34A32 32 0 0 1 -72 -26A44 44 0 0 1 10 -34A36 36 0 0 1 62 34Z" fill="${XC.P}"/>` + xl('M-60 56L-68 78M-20 56L-28 78', XC.V, 8) + xl('M30 62Q52 44 74 62', XC.G, 8))
+      + xg(95, 480, corazon(0, 0, XC.A, 1.7) + `<g transform="rotate(-32)">` + xr(-34, -11, 68, 22, '#fff', 11) + xc(-7, 0, 3, XC.K) + xc(7, 0, 3, XC.K) + `</g>`)) }),
+    // 9 · Señales: calendario con un día marcado y mapa con cruz
+    9: () => ({ tint: '#F5F3E6', road: 'grid', svg: svg(xbg('#F5F3E6')
+      + xg(288, 165, xr(-84, -74, 168, 156, XC.P, 12) + xr(-72, -40, 144, 110, '#fff', 4) + [-52, -18, 16, 50].map(x => [-22, 10, 42].map(y => xr(x - 8, y - 4, 18, 18, x === 16 && y === 10 ? XC.A : XC.G, 4)).join('')).join('') + xl('M-46 -88V-62M46 -88V-62', XC.K, 9))
+      + xg(95, 480, `<path d="M-56 -36L-18 -50L18 -36L56 -50V38L18 52L-18 38L-56 52Z" fill="${XC.Y}"/>` + xl('M-38 26Q-14 -10 8 10', XC.K, 5) + xl('M20 -18L40 4M40 -18L20 4', XC.A, 8))) }),
+    // 10 · Prevenir: paraguas sobre la clase y planta que crece
+    10: () => ({ tint: '#EBF6EE', road: 'vine', svg: svg(xbg('#EBF6EE')
+      + xg(288, 165, `<path d="M-98 -6A98 84 0 0 1 98 -6Q74 -24 49 -6Q24 -24 0 -6Q-24 -24 -49 -6Q-74 -24 -98 -6Z" fill="${XC.G}"/>` + xl('M0 -10V40', XC.K, 8) + persona(-54, 52, XC.P, .75) + persona(0, 62, XC.A, .75) + persona(54, 52, XC.Y, .75))
+      + xg(95, 480, xl('M0 20V-34', XC.G, 9) + `<path d="M0 -8Q-38 -10 -40 -42Q-4 -42 0 -8ZM0 -24Q34 -28 38 -60Q2 -58 0 -24Z" fill="${XC.G}"/><path d="M-34 14H34L24 56H-24Z" fill="${XC.A}"/>`)) }),
+    // 11 · Actuar: reloj de veinticuatro horas y lista de pasos
+    11: () => ({ tint: '#FAF2E4', road: 'ruler', svg: svg(xbg('#FAF2E4')
+      + xg(288, 165, `<circle r="86" fill="#fff" stroke="${XC.A}" stroke-width="15"/>` + xl('M0 -50V0L36 22', XC.K, 11) + [0, 90, 180, 270].map(a => `<g transform="rotate(${a})">` + xl('M0 -66V-58', XC.P, 8) + `</g>`).join(''))
+      + xg(95, 480, xr(-44, -54, 88, 110, XC.P, 8) + [-30, 0, 30].map(y => xc(-24, y, 7, XC.Y) + xl(`M-8 ${y}H28`, '#fff', 7)).join(''))) }),
+    // 12 · Lo que empeora: señal de prohibido sobre dos sillas y puente roto
+    12: () => ({ tint: '#F9ECE8', road: 'maze', svg: svg(xbg('#F9ECE8')
+      + xg(288, 165, persona(-36, 12, XC.P, 1) + persona(36, 12, XC.Y, 1) + `<circle r="88" stroke="${XC.A}" stroke-width="15"/>` + xl('M-62 -62L62 62', XC.A, 15))
+      + xg(95, 480, xl('M-60 -4Q-44 -38 -12 -34M60 -4Q44 -38 16 -28', XC.K, 9) + xl('M-60 2V42M-34 -18V42M60 2V42M34 -18V42', XC.V, 8) + xl('M-8 -14L2 4L-6 18', XC.A, 7))) }),
+    // 13 · Se conecta: móvil con avisos y flecha de reenviar
+    13: () => ({ tint: '#ECEAF8', road: 'beam', svg: svg(xbg('#ECEAF8')
+      + xg(288, 165, xr(-46, -92, 92, 180, XC.K, 16) + xr(-36, -74, 72, 138, '#fff', 6) + xr(-26, -60, 44, 22, XC.V, 9) + xr(-8, -28, 34, 22, XC.A, 9) + xr(-26, 4, 50, 22, XC.V, 9) + xc(0, 76, 6, '#fff') + xc(48, -86, 22, XC.A))
+      + xg(95, 480, xl('M-46 34Q-42 -14 18 -14', XC.P, 13) + `<path d="M12 -46L56 -14L12 18Z" fill="${XC.P}"/>`)) }),
+    // 14 · En la red: escudo con visto bueno y captura guardada
+    14: () => ({ tint: '#E7F4F5', road: 'water', svg: svg(xbg('#E7F4F5')
+      + xg(288, 165, `<path d="M0 -96L82 -66V-6Q82 62 0 98Q-82 62 -82 -6V-66Z" fill="${XC.G}"/>` + xl('M-36 2L-8 32L40 -28', '#fff', 16))
+      + xg(95, 480, xr(-50, -32, 100, 78, XC.P, 10) + xr(-20, -46, 40, 20, XC.P, 6) + xc(0, 8, 26, '#fff') + xc(0, 8, 15, XC.Y))) }),
+    // 15 · Que nos cuente: coche con dos personas y oreja que escucha
+    15: () => ({ tint: '#F7F1E3', road: 'trail', svg: svg(xbg('#F7F1E3')
+      + xg(288, 165, `<path d="M-62 -8L-36 -58H36L62 -8Z" fill="${XC.P}"/>` + xr(-98, -10, 196, 54, XC.P, 18) + xc(-16, -28, 13, XC.Y) + xc(18, -26, 10, XC.A) + xc(-54, 46, 22, XC.K) + xc(54, 46, 22, XC.K) + bubble(-4, -112, 78, 38, XC.G, 1))
+      + xg(95, 480, xl('M-26 -6C-30 -50 34 -58 38 -14C40 12 14 18 12 38C8 62 -24 58 -24 36', XC.V, 12) + xl('M-4 -8C-4 -28 18 -28 16 -10C14 2 4 4 4 14', XC.V, 8))) }),
+    // 16 · Cine y cierre: claqueta y puerta abierta con luz
+    16: () => ({ tint: '#F2EEF4', road: 'ribbon', svg: svg(xbg('#F2EEF4')
+      + xg(288, 165, xr(-90, -26, 180, 110, XC.K, 10) + `<g transform="rotate(-12 -88 -34)">` + xr(-90, -62, 180, 30, XC.K, 6) + xl('M-62 -58L-76 -36M-26 -58L-40 -36M10 -58L-4 -36M46 -58L32 -36M82 -58L68 -36', '#fff', 9) + `</g><path d="M-20 -2L34 28L-20 58Z" fill="${XC.Y}"/>`)
+      + xg(95, 480, xr(-40, -58, 70, 114, XC.Y, 4) + `<path d="M-40 -58L-4 -40V70L-40 56Z" fill="${XC.G}"/>` + xc(-12, 12, 5, '#fff') + xl('M-54 58H46', XC.K, 7))) }),
+  };
+
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -4019,6 +4087,7 @@
     'apego-adulto': n => cache['av' + n] || (cache['av' + n] = AA[n] ? AA[n]() : null),
     'abuso-infantil': n => cache['ci' + n] || (cache['ci' + n] = CI[n] ? CI[n]() : null),
     'tlp': n => cache['tlp' + n] || (cache['tlp' + n] = TL[n] ? TL[n]() : null),
+    'acoso-escolar': n => cache['aq' + n] || (cache['aq' + n] = AQ[n] ? AQ[n]() : null),
     'violencia-genero': n => cache['vg' + n] || (cache['vg' + n] = VG[n] ? VG[n]() : null),
     'neuro-trauma': n => cache['nt' + n] || (cache['nt' + n] = NT[n] ? NT[n]() : null),
     'violencia-sexual-adultos': n => cache['vsa' + n] || (cache['vsa' + n] = VS[n] ? VS[n]() : null),
