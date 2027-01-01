@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "title": "Neurociencia del trauma: cerebro, cuerpo y vínculos · SAIMAP Psicología",
+  "cover_title": "Neurociencia<br>del trauma",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Cerebro, cuerpo y vínculos. 16 unidades sobre lo que el trauma cambia y lo que no: la alarma y la memoria, los marcadores de imagen, hormonales y genéticos, el trauma relacional e intergeneracional, las defensas, el cuerpo que crece, la intimidad, los tratamientos, el relato y los cuentos, y el trauma complejo. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Neurociencia del trauma · SAIMAP Psicología",
+  "pdf": "Neurociencia-del-Trauma_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-alarma.md",
+    "02-senales.md",
+    "03-vinculos.md",
+    "04-cuerpo.md",
+    "05a-tratar.md",
+    "05b-relatos.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-alarma.md",
+    "02-senales.md",
+    "03-vinculos.md",
+    "04-cuerpo.md",
+    "05a-tratar.md",
+    "05b-relatos.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

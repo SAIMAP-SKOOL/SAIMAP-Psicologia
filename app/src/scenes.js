@@ -3912,6 +3912,74 @@
       + xg(288, 165, xc(0, -18, 46, XC.Y) + [-70, -35, 0, 35, 70].map(a => `<g transform="translate(0 -18) rotate(${a})">` + xl('M0 -60V-80', XC.Y, 9) + `</g>`).join('') + `<path d="M-112 92Q-60 0 0 14Q60 0 112 92Z" fill="${XC.G}"/><path d="M-26 92Q-4 52 -4 18H6Q12 54 40 92Z" fill="#fff"/>`)
       + xg(95, 480, `<circle cx="-26" cy="-16" r="24" stroke="${XC.P}" stroke-width="13"/>` + xl('M-8 2L46 48M24 30L38 14M38 42L50 28', XC.P, 12))) }),
   };
+  const cerebro = (x, y, c, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M-78 18C-96 -2 -88 -40 -58 -46C-48 -74 -8 -82 12 -66C44 -78 84 -50 78 -18C96 2 84 36 56 36H20C14 48 4 52 -6 48L-18 36C-44 44 -70 38 -78 18Z" fill="${c}"/><path d="M14 40L30 40L36 78H18Z" fill="${c}"/><path d="M-58 -46C-46 -44 -38 -36 -38 -24M12 -66C6 -56 8 -44 18 -38M78 -18C64 -22 52 -16 48 -6M-78 18C-62 20 -50 14 -44 4M-10 -14C-20 -4 -16 12 -2 16" stroke="#fff" stroke-width="7" fill="none"/></g>`;
+  const NT = {
+    // 1 · Trauma y cerebro: cerebro con lupa y huellas
+    1: () => ({ tint: '#EAF1F7', road: 'dots', svg: svg(xbg('#EAF1F7')
+      + xg(288, 165, cerebro(-6, -4, XC.P, 1.05) + `<circle cx="34" cy="-8" r="40" stroke="${XC.K}" stroke-width="11"/>` + xl('M62 22L98 62', XC.K, 16))
+      + xg(95, 480, [[-26, 36, -12], [12, 4, 10], [-14, -30, -12], [24, -58, 10]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="11" ry="17" fill="${XC.A}"/><circle cy="23" r="8" fill="${XC.A}"/></g>`).join(''))) }),
+    // 2 · Alarma y freno: campana y pedal o señal de pausa
+    2: () => ({ tint: '#FBF1E5', road: 'ecg', svg: svg(xbg('#FBF1E5')
+      + xg(288, 165, `<path d="M-72 46Q-50 24 -50 -24A50 50 0 0 1 50 -24Q50 24 72 46Z" fill="${XC.Y}"/>` + xc(0, 64, 17, XC.K) + xc(0, -84, 11, XC.K) + xl('M-82 -50Q-96 -26 -86 0M82 -50Q96 -26 86 0', XC.A, 10))
+      + xg(95, 480, xc(0, 0, 54, XC.G) + xr(-22, -26, 15, 52, '#fff', 4) + xr(7, -26, 15, 52, '#fff', 4))) }),
+    // 3 · Memoria: cuadro torcido de fotos y reloj sin agujas
+    3: () => ({ tint: '#F1EEF8', road: 'pegs', svg: svg(xbg('#F1EEF8')
+      + xg(288, 165, `<g transform="translate(-40 -28) rotate(-14)">` + xr(-44, -50, 88, 100, XC.V, 6) + xr(-34, -40, 68, 62, '#fff', 3) + `</g><g transform="translate(42 26) rotate(12)">` + xr(-44, -50, 88, 100, XC.P, 6) + xr(-34, -40, 68, 62, '#fff', 3) + xl('M-26 14L-6 -14L8 4L18 -8L28 14', XC.P, 7) + `</g>`)
+      + xg(95, 480, `<circle r="50" fill="#fff" stroke="${XC.A}" stroke-width="12"/>` + [0, 60, 120, 180, 240, 300].map(a => `<g transform="rotate(${a})">` + xl('M0 -38V-31', XC.K, 6) + `</g>`).join('') + xl('M-10 -8A11 11 0 1 1 3 6V12M3 24V25', XC.A, 8))) }),
+    // 4 · Escáneres: aro de resonancia y red de nodos
+    4: () => ({ tint: '#E8F3F6', road: 'grid', svg: svg(xbg('#E8F3F6')
+      + xg(288, 165, xr(-94, -88, 188, 168, XC.P, 26) + xc(0, -10, 60, '#fff') + xc(0, -10, 46, XC.K) + xr(-30, 2, 60, 16, XC.Y, 8) + xr(-70, 54, 140, 16, XC.G, 8))
+      + xg(95, 480, xl('M-44 -30L0 -48L42 -14L26 36L-30 40L-44 -30L26 36M0 -48L-30 40M42 -14L-44 -30', XC.K, 6) + xc(-44, -30, 14, XC.A) + xc(0, -48, 12, XC.P) + xc(42, -14, 15, XC.G) + xc(26, 36, 12, XC.V) + xc(-30, 40, 14, XC.Y))) }),
+    // 5 · Sangre, genes y pulso: tubo de muestra y corazón con pulso
+    5: () => ({ tint: '#F9ECE8', road: 'dna', svg: svg(xbg('#F9ECE8')
+      + xg(288, 165, `<g transform="rotate(18)">` + xr(-30, -92, 60, 180, '#fff', 28) + `<path d="M-30 -14H30V58A30 30 0 0 1 -30 58Z" fill="${XC.A}"/>` + xr(-38, -104, 76, 24, XC.K, 8) + `</g>` + `<path d="M74 -10C74 -10 54 18 54 32A20 20 0 0 0 94 32C94 18 74 -10 74 -10Z" fill="${XC.P}"/>`)
+      + xg(95, 480, corazon(0, -2, XC.V, 1.9) + xl('M-62 4H-28L-16 -18L2 24L14 -6L22 4H62', XC.K, 6))) }),
+    // 6 · Del grupo a la persona: muchas siluetas y una en color, regla
+    6: () => ({ tint: '#F3F7E8', road: 'bars', svg: svg(xbg('#F3F7E8')
+      + xg(288, 165, [[-70, -40, XC.P], [0, -50, XC.P], [70, -40, XC.P], [-36, 46, XC.P], [40, 50, XC.A]].map(([x, y, c], i) => persona(x, y, c, i === 4 ? 1.15 : .8)).join(''))
+      + xg(95, 480, xl('M-60 36C-34 36 -30 -44 0 -44S34 36 60 36', XC.G, 11) + xl('M-62 52H62', XC.K, 7) + xl('M30 52V6', XC.A, 8) + xc(30, -4, 9, XC.A))) }),
+    // 7 · Crecer con peligro en casa: casa con tormenta y adulto con bebé
+    7: () => ({ tint: '#F6ECF2', road: 'vine', svg: svg(xbg('#F6ECF2')
+      + xg(288, 165, `<path d="M0 -50L84 12H64V88H-64V12H-84Z" fill="${XC.V}"/>` + persona(0, 56, '#fff', .75) + `<path d="M-70 -58A24 24 0 0 1 -54 -98A34 34 0 0 1 8 -102A28 28 0 0 1 48 -58Z" fill="${XC.K}"/>` + xl('M66 -84L52 -58H72L58 -32', XC.Y, 9))
+      + xg(95, 480, persona(-12, 6, XC.P, 1.15) + persona(20, 34, XC.Y, .6))) }),
+    // 8 · Ecos en la vida adulta: dos personas y ondas, puente
+    8: () => ({ tint: '#EAF5F1', road: 'rope', svg: svg(xbg('#EAF5F1')
+      + xg(288, 165, persona(-58, 30, XC.P, 1.2) + persona(58, 30, XC.G, 1.2) + xl('M-18 -16Q-6 -30 -18 -44M-2 -4Q18 -30 -2 -56M18 -16Q6 -30 18 -44', XC.A, 8))
+      + xg(95, 480, xl('M-62 30H62', XC.K, 11) + xl('M-50 30Q0 -56 50 30', XC.Y, 11) + xl('M-24 30V-2M0 30V-12M24 30V-2', XC.K, 6))) }),
+    // 9 · Generaciones: árbol con siluetas y eslabón abierto
+    9: () => ({ tint: '#F5F0E8', road: 'chain', svg: svg(xbg('#F5F0E8')
+      + xg(288, 165, xl('M0 -40V2M-58 40V2H58V40', XC.K, 9) + persona(0, -52, XC.V, .95) + persona(-58, 70, XC.P, .85) + persona(58, 70, XC.G, .85))
+      + xg(95, 480, `<g transform="rotate(-28)"><rect x="-66" y="-19" width="60" height="38" rx="19" stroke="${XC.P}" stroke-width="12"/>` + xl('M26 -19H40A19 19 0 0 1 40 19H22', XC.A, 12) + `</g>`)) }),
+    // 10 · Defensas: escudo y escalones
+    10: () => ({ tint: '#E9EEF8', road: 'maze', svg: svg(xbg('#E9EEF8')
+      + xg(288, 165, `<path d="M0 -96L78 -70V-6Q74 60 0 96Q-74 60 -78 -6V-70Z" fill="${XC.P}"/><path d="M0 -74L58 -54V-6Q54 46 0 74Z" fill="${XC.G}"/>`)
+      + xg(95, 480, `<path d="M-60 -50H-26V-18H8V14H42V50H-60Z" fill="${XC.V}"/>` + xl('M0 -56L48 -56M34 -68L50 -56L34 -44', XC.A, 8))) }),
+    // 11 · El cuerpo que crece: marcas de altura y brote
+    11: () => ({ tint: '#EDF6EA', road: 'ruler', svg: svg(xbg('#EDF6EA')
+      + xg(288, 165, xr(56, -100, 34, 196, XC.Y, 6) + xl('M56 -76H74M56 -46H68M56 -16H74M56 14H68M56 44H74M56 74H68', XC.K, 6) + persona(-60, 52, XC.P, .8) + persona(6, 42, XC.A, 1.2))
+      + xg(95, 480, xl('M0 52V-16', XC.K, 9) + `<path d="M0 -4C-8 -38 -40 -44 -58 -38C-54 -10 -30 2 0 -4Z" fill="${XC.G}"/><path d="M0 -20C6 -52 34 -62 54 -56C52 -28 30 -14 0 -20Z" fill="${XC.P}"/><path d="M-40 52H40L30 72H-30Z" fill="${XC.A}"/>`)) }),
+    // 12 · Intimidad: dos manos o corazones cercanos y llave propia
+    12: () => ({ tint: '#FAF0EA', road: 'ribbon', svg: svg(xbg('#FAF0EA')
+      + xg(288, 165, corazon(-38, -6, XC.A, 2, -10) + corazon(48, 20, XC.P, 1.5, 12) + xl('M-96 78Q0 104 96 78', XC.G, 9))
+      + xg(95, 480, `<circle cx="-24" cy="-22" r="24" stroke="${XC.Y}" stroke-width="14"/>` + xl('M-6 -4L44 46M26 28L40 14M40 42L54 28', XC.Y, 13))) }),
+    // 13 · Tratamientos: dos sillas y piezas
+    13: () => ({ tint: '#EEF1F8', road: 'axon', svg: svg(xbg('#EEF1F8')
+      + xg(288, 165, cerebro(0, -8, XC.G, 1.05) + xr(-16, -44, 32, 82, '#fff', 8) + xr(-41, -19, 82, 32, '#fff', 8))
+      + xg(95, 480, `<path d="M-52 -44H-4V-28A13 13 0 1 1 -4 -4V14H-52Z" fill="${XC.P}"/><path d="M6 -4H54V54H6V38A13 13 0 1 0 6 12Z" fill="${XC.A}"/>`)) }),
+    // 14 · Línea de la vida: cuerda con flores y piedras, cuaderno
+    14: () => ({ tint: '#FAF3E6', road: 'trail', svg: svg(xbg('#FAF3E6')
+      + xg(288, 165, xl('M-100 30C-60 -40 -30 70 10 0S70 -30 100 -60', XC.Y, 11) + [[-62, 0, XC.A], [22, -12, XC.V]].map(([x, y, c]) => [0, 72, 144, 216, 288].map(a => `<circle cx="${f(x + 17 * Math.cos(a * Math.PI / 180))}" cy="${f(y + 17 * Math.sin(a * Math.PI / 180))}" r="12" fill="${c}"/>`).join('') + xc(x, y, 9, '#fff')).join('') + `<ellipse cx="-18" cy="28" rx="24" ry="17" fill="${XC.K}"/><ellipse cx="74" cy="-40" rx="20" ry="15" fill="${XC.K}"/>`)
+      + xg(95, 480, xr(-44, -54, 84, 108, XC.P, 8) + xr(-30, -42, 58, 84, '#fff', 4) + xl('M-18 -22H16M-18 -2H16M-18 18H4', XC.K, 6) + `<path d="M22 54L50 10L62 18L36 60L20 66Z" fill="${XC.A}"/>`)) }),
+    // 15 · Cuentos: libro abierto con faro y bocadillos
+    15: () => ({ tint: '#F1EEF8', road: 'talk', svg: svg(xbg('#F1EEF8')
+      + xg(288, 165, `<path d="M-100 20Q-50 -2 0 26Q50 -2 100 20V88Q50 66 0 94Q-50 66 -100 88Z" fill="${XC.P}"/>` + xl('M0 26V94', '#fff', 6) + `<path d="M-16 22L-9 -62H9L16 22Z" fill="${XC.A}"/>` + xr(-16, -82, 32, 22, XC.K, 4) + `<path d="M18 -74L88 -100V-48Z" fill="${XC.Y}"/><path d="M-18 -74L-88 -100V-48Z" fill="${XC.Y}"/>`)
+      + xg(95, 480, bubble(-60, -56, 96, 56, XC.G, 1) + bubble(-20, 20, 84, 48, XC.V, 1, 'r'))) }),
+    // 16 · Trauma largo: madeja que se desenreda y camino al sol
+    16: () => ({ tint: '#F3F7E8', road: 'spread', svg: svg(xbg('#F3F7E8')
+      + xg(288, 165, xc(-28, 6, 66, XC.A) + xl('M-84 -10C-50 -40 0 -40 32 -14M-90 18C-50 -10 4 -8 36 20M-70 52C-40 24 6 26 26 42M-60 -44C-20 -20 -6 20 -14 68M4 -48C-20 -10 -40 20 -66 42', '#fff', 6) + xl('M34 34C60 60 84 20 104 50', XC.A, 9))
+      + xg(95, 480, xc(0, -14, 24, XC.Y) + xl('M0 -56V-50M-40 -36L-34 -31M40 -36L34 -31', XC.Y, 8) + `<path d="M-64 50Q-30 4 0 20T64 50Z" fill="${XC.G}"/>` + xl('M-8 50Q10 38 -2 26', '#fff', 8))) }),
+  };
+
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -3952,6 +4020,7 @@
     'abuso-infantil': n => cache['ci' + n] || (cache['ci' + n] = CI[n] ? CI[n]() : null),
     'tlp': n => cache['tlp' + n] || (cache['tlp' + n] = TL[n] ? TL[n]() : null),
     'violencia-genero': n => cache['vg' + n] || (cache['vg' + n] = VG[n] ? VG[n]() : null),
+    'neuro-trauma': n => cache['nt' + n] || (cache['nt' + n] = NT[n] ? NT[n]() : null),
     'violencia-sexual-adultos': n => cache['vsa' + n] || (cache['vsa' + n] = VS[n] ? VS[n]() : null),
     'afrontamiento': n => cache['af' + n] || (cache['af' + n] = AF[n] ? AF[n]() : null),
     'ansiedad': n => cache['ae' + n] || (cache['ae' + n] = AE[n] ? AE[n]() : null),
