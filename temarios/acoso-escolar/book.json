@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "title": "Acoso escolar y ciberacoso: entender, detectar y actuar · SAIMAP Psicología",
+  "cover_title": "Acoso escolar<br>y ciberacoso",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Entender, detectar y actuar. 16 unidades sobre el acoso entre compañeros, en el patio y en la pantalla: qué es y qué no lo es, quién participa, la familia, las causas, la culpa y el silencio, las consecuencias, las señales, la prevención, el protocolo, los errores que lo empeoran, el ciberacoso, cómo conseguir que un menor lo cuente y qué películas ayudan. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Acoso escolar y ciberacoso · SAIMAP Psicología",
+  "pdf": "Acoso-Escolar-y-Ciberacoso_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-entender.md",
+    "02-grupo.md",
+    "03-huellas.md",
+    "04-actuar.md",
+    "05a-pantallas.md",
+    "05b-relatos.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-entender.md",
+    "02-grupo.md",
+    "03-huellas.md",
+    "04-actuar.md",
+    "05a-pantallas.md",
+    "05b-relatos.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
