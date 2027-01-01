@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "title": "Violencia de género: comprender, evaluar y acompañar · SAIMAP Psicología",
+  "cover_title": "Violencia<br>de género",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Comprender, evaluar y acompañar a las mujeres que la sufren. 16 unidades sobre la violencia en la pareja: sus formas, cómo empieza y por qué dura, las teorías que la explican, los mitos, sus huellas en la salud, el riesgo y la seguridad, la evaluación, la primera entrevista, el trabajo con la culpa y el trauma y la recuperación. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Violencia de género · SAIMAP Psicología",
+  "pdf": "Violencia-de-Genero_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-reconocer.md",
+    "02a-dinamica.md",
+    "02b-explicar.md",
+    "03-huellas.md",
+    "04-evaluar.md",
+    "05a-acompanar.md",
+    "05b-recuperar.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-reconocer.md",
+    "02a-dinamica.md",
+    "02b-explicar.md",
+    "03-huellas.md",
+    "04-evaluar.md",
+    "05a-acompanar.md",
+    "05b-recuperar.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

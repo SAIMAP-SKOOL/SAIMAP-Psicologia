@@ -64,7 +64,7 @@ window.SP_CATALOG = {
     { id: 'abuso-infantil', t: 'Abuso sexual en la infancia: detectar e intervenir', area: 'trauma', estado: 'ok', color: 3, hue: 118 },
     { id: 'violencia-sexual-adultos', t: 'Violencia sexual en la edad adulta: intervención', area: 'trauma', estado: 'ok', color: 5, hue: 336 },
     { id: 'tlp', t: 'Trastorno límite de la personalidad', area: 'trauma', estado: 'ok', color: 2, hue: 226 },
-    { id: 'violencia-genero', t: 'Atención psicológica a mujeres víctimas de violencia de género', area: 'trauma', estado: 'soon' },
+    { id: 'violencia-genero', t: 'Violencia de género: comprender, evaluar y acompañar', area: 'trauma', estado: 'ok', color: 4, hue: 286 },
     { id: 'adversidad-temprana', t: 'Huellas de la adversidad infantil en la vida adulta', area: 'trauma', estado: 'soon' },
     { id: 'neuro-trauma', t: 'Neurociencia del trauma', area: 'trauma', estado: 'soon' },
     { id: 'acoso-escolar', t: 'Acoso escolar y ciberacoso', area: 'trauma', estado: 'soon' },
