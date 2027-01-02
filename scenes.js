@@ -4185,6 +4185,74 @@
       + xg(95, 480, `<circle r="50" fill="#fff" stroke="${XC.K}" stroke-width="8"/><path d="M0 -36L12 0H-12Z" fill="${XC.A}"/><path d="M0 36L12 0H-12Z" fill="${XC.P}"/>`)) }),
   };
 
+  // Trastornos disociativos
+  const DX = {
+    // 1 · El vínculo: adulto y niño abrazados, y nube de susto
+    1: () => ({ tint: '#FBF2E6', road: 'wave', svg: svg(xbg('#FBF2E6')
+      + xg(288, 165, persona(-24, 0, XC.P, 1.6) + persona(40, 36, XC.A, .8) + xl('M-30 66Q20 92 74 64', XC.P, 11))
+      + xg(95, 480, `<path d="M-14 -56L-46 6H-12L-26 56L40 -12H6L26 -56Z" fill="${XC.Y}"/>`)) }),
+    // 2 · La cascada de defensa: escalones y ventana
+    2: () => ({ tint: '#EEF4F7', road: 'ecg', svg: svg(xbg('#EEF4F7')
+      + xg(288, 165, [[-98, 10, XC.G], [-58, -24, XC.P], [-18, -62, XC.A], [22, -6, XC.V], [62, 38, XC.K]].map(([x, y, c]) => xr(x, y, 34, 88 - y, c, 6)).join(''))
+      + xg(95, 480, xr(-48, -54, 96, 108, XC.P, 6) + xr(-36, -42, 32, 38, '#fff', 3) + xr(4, -42, 32, 38, '#fff', 3) + xr(-36, 6, 32, 38, '#fff', 3) + xr(4, 6, 32, 38, '#fff', 3))) }),
+    // 3 · El cerebro que se desconecta: cerebro y enchufe suelto
+    3: () => ({ tint: '#F3EFF8', road: 'axon', svg: svg(xbg('#F3EFF8')
+      + xg(288, 165, cerebro(0, 0, XC.V, 1.2))
+      + xg(95, 480, xr(-54, -20, 42, 40, XC.A, 8) + xl('M-12 -9H4M-12 9H4', XC.K, 7) + xl('M-54 0H-76', XC.A, 9) + xr(24, -24, 34, 48, XC.P, 8) + xl('M58 0H76', XC.P, 9))) }),
+    // 4 · Un golpe o muchos: una grieta y muchas
+    4: () => ({ tint: '#F9EEEA', road: 'crumbs', svg: svg(xbg('#F9EEEA')
+      + xg(288, 165, xr(-96, -74, 84, 148, XC.G, 12) + xl('M-60 -70L-46 -30L-62 0', '#fff', 7) + xr(12, -74, 84, 148, XC.A, 12) + xl('M30 -70L48 -40L32 -12L56 14L36 42L52 70M88 -50L66 -28L90 -2M90 40L68 30L56 14', '#fff', 7))
+      + xg(95, 480, xc(-38, 0, 20, XC.G) + [[18, -28], [46, -6], [20, 18], [50, 32]].map(([x, y]) => xc(x, y, 13, XC.A)).join(''))) }),
+    // 5 · Una palabra con muchos usos: libro antiguo y nube de ensueño
+    5: () => ({ tint: '#F6F1E3', road: 'ink', svg: svg(xbg('#F6F1E3')
+      + xg(288, 165, `<path d="M0 -50Q-50 -78 -98 -54V62Q-50 38 0 66Q50 38 98 62V-54Q50 -78 0 -50Z" fill="${XC.P}"/>` + xl('M0 -50V66', '#fff', 6) + xl('M-78 -28Q-48 -40 -20 -26M-78 0Q-48 -12 -20 2M20 -26Q48 -40 78 -28M20 2Q48 -12 78 0', '#fff', 5))
+      + xg(95, 480, `<path d="M-50 14A22 22 0 0 1 -36 -26A32 32 0 0 1 22 -32A26 26 0 0 1 52 14Z" fill="${XC.V}"/>` + xc(-34, 34, 9, XC.V) + xc(-50, 52, 6, XC.V))) }),
+    // 6 · Dos manuales: dos libros y una balanza
+    6: () => ({ tint: '#EDF2F8', road: 'grid', svg: svg(xbg('#EDF2F8')
+      + xg(288, 165, `<g transform="rotate(-8 -48 0)">` + xr(-94, -70, 82, 140, XC.P, 8) + xr(-80, -50, 54, 26, '#fff', 4) + `</g><g transform="rotate(8 48 0)">` + xr(12, -70, 82, 140, XC.V, 8) + xr(26, -50, 54, 26, '#fff', 4) + `</g>`)
+      + xg(95, 480, xl('M0 -46V46M-26 50H26M-48 -32H48', XC.K, 7) + `<path d="M-70 4H-26Q-30 24 -48 24T-70 4ZM26 4H70Q66 24 48 24T26 4Z" fill="${XC.G}"/>` + xl('M-48 -32L-66 4M-48 -32L-30 4M48 -32L30 4M48 -32L66 4', XC.K, 3))) }),
+    // 7 · El cuerpo habla o se calla: figura con más y menos
+    7: () => ({ tint: '#F8EFE9', road: 'scan', svg: svg(xbg('#F8EFE9')
+      + xg(288, 165, persona(0, 10, XC.P, 1.7) + xc(-76, -52, 24, XC.A) + xl('M-88 -52H-64M-76 -64V-40', '#fff', 7) + xc(78, -52, 24, XC.G) + xl('M66 -52H90', '#fff', 7))
+      + xg(95, 480, xl('M-34 -44V6Q-34 24 -14 24H40', XC.V, 20) + xl('M-34 -44V-10', XC.V, 26))) }),
+    // 8 · Volver al presente: faro y ancla
+    8: () => ({ tint: '#E8F2F8', road: 'water', svg: svg(xbg('#E8F2F8')
+      + xg(288, 165, `<path d="M-24 -48H24L38 84H-38Z" fill="${XC.A}"/>` + xl('M-28 -8H28M-33 36H33', '#fff', 12) + xr(-22, -82, 44, 34, XC.Y, 4) + `<path d="M-28 -82L0 -106L28 -82Z" fill="${XC.K}"/><path d="M26 -74L104 -98V-34L26 -56ZM-26 -74L-104 -98V-34L-26 -56Z" fill="${XC.Y}" opacity=".6"/>` + xl('M-90 92H90', XC.P, 9))
+      + xg(95, 480, `<circle cy="-42" r="10" stroke="${XC.P}" stroke-width="7"/>` + xl('M0 -32V46M-22 -16H22M-46 10Q-40 46 0 46Q40 46 46 10', XC.P, 9))) }),
+    // 9 · Vivir tras un cristal: figura detrás de un vidrio
+    9: () => ({ tint: '#EAF3F5', road: 'spread', svg: svg(xbg('#EAF3F5')
+      + xg(288, 165, persona(0, 14, XC.V, 1.5) + `<rect x="-88" y="-92" width="176" height="184" rx="10" fill="#fff" opacity=".55"/>` + `<rect x="-88" y="-92" width="176" height="184" rx="10" stroke="${XC.P}" stroke-width="10"/>` + xl('M-62 -30L-22 -70M-62 4L12 -70', '#fff', 8))
+      + xg(95, 480, `<circle r="44" stroke="${XC.A}" stroke-width="9"/><path d="M44 -14L62 10H26Z" fill="${XC.A}"/>` + xc(0, 0, 12, XC.K))) }),
+    // 10 · Huecos en la memoria: álbum con fotos que faltan
+    10: () => ({ tint: '#F5F1E6', road: 'dots', svg: svg(xbg('#F5F1E6')
+      + xg(288, 165, xr(-98, -80, 196, 160, XC.P, 12) + [[-82, -64, 1], [-22, -64, 0], [38, -64, 1], [-82, 10, 0], [-22, 10, 1], [38, 10, 0]].map(([x, y, on]) => on ? xr(x, y, 44, 54, '#fff', 4) + xc(x + 22, y + 22, 9, XC.Y) + xl(`M${x + 9} ${y + 42}H${x + 35}`, XC.G, 6) : `<rect x="${x}" y="${y}" width="44" height="54" rx="4" stroke="#fff" stroke-width="4" stroke-dasharray="7 8"/>`).join(''))
+      + xg(95, 480, xl('M-24 -26C-24 -62 30 -58 26 -24C24 -4 0 -4 0 20', XC.A, 13) + xc(0, 46, 8, XC.A))) }),
+    // 11 · Seguir con la vida y seguir en peligro: figura y sombra
+    11: () => ({ tint: '#F1F4EE', road: 'chain', svg: svg(xbg('#F1F4EE')
+      + xg(288, 165, persona(-46, 4, XC.P, 1.25) + persona(50, 20, XC.A, .95) + `<path d="M0 -92V92" stroke="${XC.K}" stroke-width="7" stroke-dasharray="14 14"/>`)
+      + xg(95, 480, `<path d="M-50 20Q-50 -42 0 -42T50 20Z" fill="${XC.G}"/>` + xr(-60, 16, 120, 15, XC.G, 7))) }),
+    // 12 · Tres niveles: matrioskas
+    12: () => ({ tint: '#FAF0EC', road: 'pegs', svg: svg(xbg('#FAF0EC')
+      + xg(288, 165, [[-64, 1.25, XC.A], [10, .95, XC.P], [66, .65, XC.G]].map(([x, k, c]) => `<g transform="translate(${x} ${f(84 - 84 * k)}) scale(${k})"><path d="M0 -84C34 -84 34 -50 26 -34C50 -14 50 84 0 84S-50 -14 -26 -34C-34 -50 -34 -84 0 -84Z" fill="${c}"/>` + xc(0, -52, 17, '#fff') + xc(0, 24, 15, XC.Y) + `</g>`).join(''))
+      + xg(95, 480, xc(-40, 24, 15, XC.P) + xc(0, 24, 15, XC.P) + xc(40, 24, 15, XC.P) + xc(-20, -12, 15, XC.A) + xc(20, -12, 15, XC.A) + xc(0, -46, 15, XC.Y))) }),
+    // 13 · Identidades que se alternan: espejo partido y lupa
+    13: () => ({ tint: '#EFF0F8', road: 'maze', svg: svg(xbg('#EFF0F8')
+      + xg(288, 165, `<ellipse cy="-14" rx="66" ry="84" fill="#fff" stroke="${XC.K}" stroke-width="10"/>` + persona(0, 2, XC.V, 1) + xl('M-10 -94L14 -46L-22 -8L20 26L2 66', '#fff', 7) + xl('M0 72V98M-30 98H30', XC.K, 10))
+      + xg(95, 480, `<circle cx="-8" cy="-10" r="34" fill="#fff" stroke="${XC.P}" stroke-width="10"/>` + xl('M18 16L48 46', XC.P, 14))) }),
+    // 14 · Metáforas: mesa con sillas y autobús
+    14: () => ({ tint: '#FBF4E2', road: 'street', svg: svg(xbg('#FBF4E2')
+      + xg(288, 165, `<ellipse rx="62" ry="42" fill="${XC.Y}"/>` + [[0, -74, XC.K], [-76, -38, XC.P], [76, -38, XC.A], [-76, 40, XC.G], [76, 40, XC.V], [0, 76, XC.P]].map(([x, y, c]) => xc(x, y, 18, c)).join(''))
+      + xg(95, 480, xr(-60, -32, 120, 66, XC.A, 12) + [-48, -16, 16].map(x => xr(x, -20, 26, 22, '#fff', 4)).join('') + xc(-32, 36, 12, XC.K) + xc(34, 36, 12, XC.K))) }),
+    // 15 · Tratar por fases: camino de tres piedras y volver
+    15: () => ({ tint: '#EAF5EE', road: 'trail', svg: svg(xbg('#EAF5EE')
+      + xg(288, 165, xr(-98, 30, 58, 46, XC.G, 10) + xr(-29, -6, 58, 82, XC.A, 10) + xr(40, -44, 58, 120, XC.P, 10) + xl('M-70 4Q-40 -60 34 -74', XC.K, 7) + `<path d="M54 -78L30 -92L28 -58Z" fill="${XC.K}"/>`)
+      + xg(95, 480, `<path d="M0 -54L48 -36V-2Q48 38 0 56Q-48 38 -48 -2V-36Z" fill="${XC.V}"/>` + xl('M-20 2L-4 18L22 -14', '#fff', 9))) }),
+    // 16 · Un plan de principio a fin: cuenco reparado y corro
+    16: () => ({ tint: '#F3F0F7', road: 'rope', svg: svg(xbg('#F3F0F7')
+      + xg(288, 165, `<path d="M-94 -40H94Q88 64 0 74Q-88 64 -94 -40Z" fill="${XC.P}"/>` + xr(-34, 68, 68, 18, XC.P, 6) + xl('M-44 -38L-18 8L-40 56M-18 8L34 18L58 -36M34 18L42 54', XC.Y, 9))
+      + xg(95, 480, persona(-36, 8, XC.G, .8) + persona(0, -2, XC.A, .9) + persona(36, 8, XC.V, .8))) }),
+  };
+
   const cache = {};
   g.SP_SCENES = { 'bases-biologicas': n => cache[n] || (cache[n] = BB[n] ? BB[n]() : null),
     'estadistica-1': n => cache['e' + n] || (cache['e' + n] = ES[n] ? ES[n]() : null),
@@ -4225,6 +4293,7 @@
     'abuso-infantil': n => cache['ci' + n] || (cache['ci' + n] = CI[n] ? CI[n]() : null),
     'tlp': n => cache['tlp' + n] || (cache['tlp' + n] = TL[n] ? TL[n]() : null),
     'trauma-complejo': n => cache['tx' + n] || (cache['tx' + n] = TX[n] ? TX[n]() : null),
+    'disociacion': n => cache['dx' + n] || (cache['dx' + n] = DX[n] ? DX[n]() : null),
     'duelo': n => cache['du' + n] || (cache['du' + n] = DU[n] ? DU[n]() : null),
     'acoso-escolar': n => cache['aq' + n] || (cache['aq' + n] = AQ[n] ? AQ[n]() : null),
     'violencia-genero': n => cache['vg' + n] || (cache['vg' + n] = VG[n] ? VG[n]() : null),
