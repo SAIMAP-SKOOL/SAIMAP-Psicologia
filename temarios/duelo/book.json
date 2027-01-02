@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "title": "Duelo patológico: comprender, evaluar y acompañar la pérdida · SAIMAP Psicología",
+  "cover_title": "Duelo<br>patológico",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Comprender, evaluar y acompañar la pérdida. 16 unidades: el silencio sobre la muerte, las emociones, qué es un duelo, las etapas y los modelos actuales, los tipos de pérdida, el trastorno de duelo prolongado, el riesgo, la evaluación, el suicidio, la muerte de un hijo, las edades, la red y los ritos, la culpa y la carta, los tratamientos con pruebas y un programa sesión a sesión. Con recuadros de consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Duelo patológico · SAIMAP Psicología",
+  "pdf": "Duelo-Patologico_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-mirar.md",
+    "02-mapas.md",
+    "03-atasco.md",
+    "04-perdidas.md",
+    "05a-acompanar.md",
+    "05b-tratar.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-mirar.md",
+    "02-mapas.md",
+    "03-atasco.md",
+    "04-perdidas.md",
+    "05a-acompanar.md",
+    "05b-tratar.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
