@@ -70,7 +70,7 @@ window.SP_CATALOG = {
     { id: 'acoso-escolar', t: 'Acoso escolar y ciberacoso', area: 'trauma', estado: 'ok', color: 1, hue: 50 },
     { id: 'duelo', t: 'Duelo patológico: evaluar y acompañar', area: 'trauma', estado: 'ok', color: 5, hue: 202 },
     { id: 'trauma-complejo', t: 'Trauma complejo del desarrollo', area: 'trauma', estado: 'ok', color: 3, hue: 152 },
-    { id: 'disociacion', t: 'Trastornos disociativos: evaluación e intervención', area: 'trauma', estado: 'soon' },
+    { id: 'disociacion', t: 'Trastornos disociativos: evaluación e intervención', area: 'trauma', estado: 'ok', color: 4, hue: 246 },
     { id: 'mindfulness', t: 'Mindfulness en la práctica clínica', area: 'trauma', estado: 'soon' },
     { id: 'emergencias', t: 'Intervención psicológica en emergencias y catástrofes', area: 'trauma', estado: 'soon' },
     { id: 'suicidio', t: 'Conducta suicida: prevención e intervención', area: 'trauma', estado: 'soon' },

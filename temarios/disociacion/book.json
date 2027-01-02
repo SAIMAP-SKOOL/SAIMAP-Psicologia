@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "title": "Trastornos disociativos: evaluación e intervención en el trauma complejo · SAIMAP Psicología",
+  "cover_title": "Trastornos<br>disociativos",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Evaluación e intervención en el trauma complejo. 16 unidades: el vínculo y el miedo, la cascada de defensa, el cerebro que se desconecta, trauma simple y complejo, qué es disociar, los diagnósticos, el cuerpo, la irrealidad, la amnesia, la parte que sigue con la vida y la que sigue en peligro, los tres niveles, el trastorno de identidad disociativo, las metáforas de las partes, el tratamiento y un plan completo. Con consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Trastornos disociativos · SAIMAP Psicología",
+  "pdf": "Trastornos-Disociativos_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-apego.md",
+    "02-concepto.md",
+    "03a-cuerpo.md",
+    "03b-mente.md",
+    "04-partes.md",
+    "05-tratar.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-apego.md",
+    "02-concepto.md",
+    "03a-cuerpo.md",
+    "03b-mente.md",
+    "04-partes.md",
+    "05-tratar.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}
