@@ -1,0 +1,72 @@
+{
+  "lang": "es",
+  "title": "Trauma complejo del desarrollo: vínculos, evaluación e intervención · SAIMAP Psicología",
+  "cover_title": "Trauma complejo<br>del desarrollo",
+  "subtitle": "Temario SAIMAP · Psicología",
+  "blurb": "Vínculos, evaluación e intervención. 16 unidades: las emociones que sostienen el desarrollo, el trauma complejo y su diagnóstico, el apego desorganizado, criar con el pasado a cuestas, las competencias parentales, el cerebro que se adapta, las experiencias adversas, Harry Potter y Kung Fu Panda como metáforas, la ECTA, los principios de la intervención, el modelo ODISEA, el videofeedback, el acogimiento y la adopción, y el cuidado de quien cuida. Con consenso y debate, mitos, claves PIR y autoevaluación.",
+  "tags": [
+    "Especialización en trauma",
+    "16 unidades",
+    "Basado en la evidencia"
+  ],
+  "tag_colors": [
+    "#2D5A7B",
+    "#5FA47A",
+    "#C8553D"
+  ],
+  "toc_title": "Índice",
+  "footer": "Trauma complejo del desarrollo · SAIMAP Psicología",
+  "pdf": "Trauma-Complejo-del-Desarrollo_SAIMAP.pdf",
+  "colors": {
+    "P": "#2D5A7B",
+    "A": "#C8553D",
+    "TINT": "#E6EEF4",
+    "STRIPE": [
+      "#5FA47A",
+      "#2D5A7B",
+      "#7A5BA8",
+      "#E0A83A"
+    ]
+  },
+  "files": [
+    "00-intro.md",
+    "01-crecer.md",
+    "02-vinculo.md",
+    "03-cuerpo.md",
+    "04-historias.md",
+    "05a-evaluar.md",
+    "05b-cuidar.md",
+    "06-apendices.md"
+  ],
+  "unit_files": [
+    "01-crecer.md",
+    "02-vinculo.md",
+    "03-cuerpo.md",
+    "04-historias.md",
+    "05a-evaluar.md",
+    "05b-cuidar.md"
+  ],
+  "boxes": {
+    "consenso": [
+      "Consenso y debate"
+    ],
+    "mito": [
+      "Mito frecuente"
+    ],
+    "pir": [
+      "Clave PIR"
+    ],
+    "claves": [
+      "Conceptos clave"
+    ],
+    "test": [
+      "Autoevaluación"
+    ],
+    "answers": [
+      "Soluciones"
+    ],
+    "ejemplo": [
+      "Ejemplo resuelto"
+    ]
+  }
+}

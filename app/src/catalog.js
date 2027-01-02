@@ -69,7 +69,7 @@ window.SP_CATALOG = {
     { id: 'neuro-trauma', t: 'Neurociencia del trauma: cerebro, cuerpo y vínculos', area: 'trauma', estado: 'ok', color: 3, hue: 89 },
     { id: 'acoso-escolar', t: 'Acoso escolar y ciberacoso', area: 'trauma', estado: 'ok', color: 1, hue: 50 },
     { id: 'duelo', t: 'Duelo patológico: evaluar y acompañar', area: 'trauma', estado: 'ok', color: 5, hue: 202 },
-    { id: 'trauma-complejo', t: 'Trauma complejo y TEPT complejo', area: 'trauma', estado: 'soon' },
+    { id: 'trauma-complejo', t: 'Trauma complejo del desarrollo', area: 'trauma', estado: 'ok', color: 3, hue: 152 },
     { id: 'disociacion', t: 'Trastornos disociativos: evaluación e intervención', area: 'trauma', estado: 'soon' },
     { id: 'mindfulness', t: 'Mindfulness en la práctica clínica', area: 'trauma', estado: 'soon' },
     { id: 'emergencias', t: 'Intervención psicológica en emergencias y catástrofes', area: 'trauma', estado: 'soon' },
